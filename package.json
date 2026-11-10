@@ -1,8 +1,8 @@
 {
     "name": "devorabb-vscode-theme",
     "displayName": "DevoraBB",
-    "description": "Custom VS Code theme by BB.",
-    "version": "0.0.4",
+    "description": "Custom VS Code & Zed theme by BB.",
+    "version": "0.0.5",
     "publisher": "berkbb",
     "engines": {
         "vscode": "^1.54.0"
@@ -39,17 +39,17 @@
             {
                 "label": "DevoraBB",
                 "uiTheme": "vs-dark",
-                "path": "./themes/DevoraBB-color-theme.json"
+                "path": "./vscode-themes/DevoraBB-color-theme.json"
             },
             {
                 "label": "DevoraBB Vibrant",
                 "uiTheme": "vs-dark",
-                "path": "./themes/DevoraBB-vibrant-color-theme.json"
+                "path": "./vscode-themes/DevoraBB-vibrant-color-theme.json"
             },
             {
                 "label": "DevoraBB Soft",
                 "uiTheme": "vs-dark",
-                "path": "./themes/DevoraBB-soft-color-theme.json"
+                "path": "./vscode-themes/DevoraBB-soft-color-theme.json"
             }
         ]
     }
