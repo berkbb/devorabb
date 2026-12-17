@@ -2,38 +2,42 @@
     "name": "devorabb-vscode-theme",
     "displayName": "DevoraBB",
     "description": "Custom VS Code & Zed theme by BB.",
-    "version": "0.0.5",
+    "version": "0.0.6",
     "publisher": "berkbb",
     "engines": {
         "vscode": "^1.54.0"
     },
     "homepage": "https://github.com/berkbb/devorabb/blob/main/README.md",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/berkbb/devorabb.git"
-	},
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/berkbb/devorabb.git"
+    },
     "bugs": {
-		"url": "https://github.com/berkbb/devorabb/issues"
-	},
-	"icon": "devoraicon.png",
-	"galleryBanner": {
-		"color": "#343434",
-		"theme": "dark"
-	},
+        "url": "https://github.com/berkbb/devorabb/issues"
+    },
+    "icon": "devoraicon.png",
+    "galleryBanner": {
+        "color": "#181a1f",
+        "theme": "dark"
+    },
     "categories": [
         "Themes"
     ],
     "extensionKind": [
-		"ui",
-		"workspace"
-	],
+        "ui",
+        "workspace"
+    ],
     "keywords": [
-		"berkbb",
-		"devora",
-		"dark",
-		"theme"
-		
-	],
+        "berkbb",
+        "devora",
+        "dark",
+        "light",
+        "theme"
+    ],
+    "scripts": {
+        "build": "python3 scripts/build.py",
+        "test": "python3 scripts/build.py --check"
+    },
     "contributes": {
         "themes": [
             {
@@ -50,6 +54,11 @@
                 "label": "DevoraBB Soft",
                 "uiTheme": "vs-dark",
                 "path": "./vscode-themes/DevoraBB-soft-color-theme.json"
+            },
+            {
+                "label": "DevoraBB Light",
+                "uiTheme": "vs",
+                "path": "./vscode-themes/DevoraBB-light-color-theme.json"
             }
         ]
     }

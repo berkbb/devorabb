@@ -1,5 +1,18 @@
 # Change Log
 
+## [Version 0.0.6 - 17.12.2026]
+
+- **New Light Variant (`DevoraBB Light`):** Added crisp slate light theme (`#f5f7fc` surface, `#0e7490` / `#0891b2` ocean-teal accent) for both VS Code and Zed.
+- **Single-Source-of-Truth Generator & WCAG Validator:** Added `palettes.json` and `scripts/build.py` (`npm run build` / `npm test`) to generate all 4 VS Code themes and the Zed `v0.2.0` family while enforcing WCAG AA contrast and variant parity.
+- **Modern VS Code & Zed UI Coverage:** Added full styling for suggest/hover widgets, quick input, command center, menus, breadcrumbs, sticky scroll, inlay hints, bracket pair colorization, Git decorations, merge conflicts, chat/inline chat panels, and Zed `version_control.*` + `search.active_match_background`.
+- **Expanded Syntax Highlighting:** Added 30 TextMate scopes (Markdown, JSON/YAML, CSS/SCSS, operators, punctuation, properties, decorators, diffs) and separated `property` vs `variable` colors.
+- **Contrast & Parity Fixes:**
+  - Raised comment, line number, input placeholder, status bar, peek view title, and button contrast to WCAG AA across all variants.
+  - Replaced flat gray `#676767` primary buttons with each variant's signature teal accent.
+  - Fixed inverted scrollbar hover opacity (hover now brightens instead of dimming).
+  - Eliminated Standard neon token/gutter/peekView/ANSI leftovers in `DevoraBB Soft` and `DevoraBB Vibrant` (both VS Code and Zed).
+- **Packaging & Docs Hygiene:** Cleaned `package.json` indentation, fixed README license badge link, removed committed `.vsix` binary, ignored `*.vsix`, and excluded preview/build files in `.vscodeignore`.
+
 ## [Version 0.0.5 - 10.11.2026]
 
 - **Zed Editor Support:** Added `extension.toml` and `themes/devorabb.json` adhering to the official Zed theme schema (`https://zed.dev/schema/themes/v0.2.0.json`) for all three variants (`DevoraBB`, `DevoraBB Vibrant`, `DevoraBB Soft`).
