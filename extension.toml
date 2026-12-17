@@ -1,6 +1,6 @@
 id = "devorabb-theme"
 name = "DevoraBB Theme"
-version = "0.0.6"
+version = "0.0.7"
 schema_version = 1
 authors = ["Berk Babadoğan <https://github.com/berkbb>"]
 description = "Custom vivid dark & light theme by BB with Standard, Vibrant, Soft, and Light variants."

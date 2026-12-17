@@ -1,5 +1,9 @@
 # Change Log
 
+## [Version 0.0.7 - 17.12.2026]
+
+- **New Preview Screenshots:** README now shows up-to-date previews of the dark (`main.png`) and light (`main-light.png`) variants.
+
 ## [Version 0.0.6 - 17.12.2026]
 
 - **New Light Variant (`DevoraBB Light`):** Added crisp slate light theme (`#f5f7fc` surface, `#0e7490` / `#0891b2` ocean-teal accent) for both VS Code and Zed.
