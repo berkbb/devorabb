@@ -9,7 +9,9 @@
 
 A custom vivid dark & light theme for **Visual Studio Code** and **Zed** by BB.
 
-![Preview](https://raw.githubusercontent.com/berkbb/devorabb/main/main.jpg)
+![DevoraBB Dark Preview](https://raw.githubusercontent.com/berkbb/devorabb/main/main.png)
+
+![DevoraBB Light Preview](https://raw.githubusercontent.com/berkbb/devorabb/main/main-light.png)
 
 </div>
 
