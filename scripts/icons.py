@@ -1254,7 +1254,8 @@ DEVELOPER_ICONS: dict[str, str] = {"clojure": "clojure", "dlang": "dlang", "elix
 
 MATERIAL_ICON_THEME: dict[str, str] = {
     "objc": "objective-c", "objcpp": "objective-cpp", "cobol": "cobol", "groovy": "groovy", "tex": "tex",
-    "proto": "proto",
+    "proto": "proto", "applescript": "applescript", "asm": "assembly", "cuda": "cuda", "pascal": "pascal",
+    "typst": "typst",
 }
 
 # prefix -> (mapping, vendored data file); vendor_logos.py fills the files, validate() checks them.
