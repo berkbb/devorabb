@@ -1,0 +1,6075 @@
+{
+  "hidesExplorerArrows": false,
+  "iconDefinitions": {
+    "_3d": {
+      "iconPath": "../icons/dark/3d.svg"
+    },
+    "_agent": {
+      "iconPath": "../icons/dark/agent.svg"
+    },
+    "_android": {
+      "iconPath": "../icons/dark/android.svg"
+    },
+    "_applescript": {
+      "iconPath": "../icons/dark/applescript.svg"
+    },
+    "_archive": {
+      "iconPath": "../icons/dark/archive.svg"
+    },
+    "_arkts": {
+      "iconPath": "../icons/dark/arkts.svg"
+    },
+    "_asm": {
+      "iconPath": "../icons/dark/asm.svg"
+    },
+    "_astro": {
+      "iconPath": "../icons/dark/astro.svg"
+    },
+    "_audio": {
+      "iconPath": "../icons/dark/audio.svg"
+    },
+    "_authors": {
+      "iconPath": "../icons/dark/authors.svg"
+    },
+    "_backup": {
+      "iconPath": "../icons/dark/backup.svg"
+    },
+    "_batch": {
+      "iconPath": "../icons/dark/batch.svg"
+    },
+    "_binary": {
+      "iconPath": "../icons/dark/binary.svg"
+    },
+    "_brew": {
+      "iconPath": "../icons/dark/brew.svg"
+    },
+    "_c": {
+      "iconPath": "../icons/dark/c.svg"
+    },
+    "_calendar": {
+      "iconPath": "../icons/dark/calendar.svg"
+    },
+    "_certificate": {
+      "iconPath": "../icons/dark/certificate.svg"
+    },
+    "_changelog": {
+      "iconPath": "../icons/dark/changelog.svg"
+    },
+    "_checksum": {
+      "iconPath": "../icons/dark/checksum.svg"
+    },
+    "_chevron-down": {
+      "iconPath": "../icons/dark/chevron-down.svg"
+    },
+    "_chevron-right": {
+      "iconPath": "../icons/dark/chevron-right.svg"
+    },
+    "_ci": {
+      "iconPath": "../icons/dark/ci.svg"
+    },
+    "_clojure": {
+      "iconPath": "../icons/dark/clojure.svg"
+    },
+    "_cloud": {
+      "iconPath": "../icons/dark/cloud.svg"
+    },
+    "_cobol": {
+      "iconPath": "../icons/dark/cobol.svg"
+    },
+    "_console": {
+      "iconPath": "../icons/dark/console.svg"
+    },
+    "_contact": {
+      "iconPath": "../icons/dark/contact.svg"
+    },
+    "_contributing": {
+      "iconPath": "../icons/dark/contributing.svg"
+    },
+    "_cpp": {
+      "iconPath": "../icons/dark/cpp.svg"
+    },
+    "_crystal": {
+      "iconPath": "../icons/dark/crystal.svg"
+    },
+    "_csharp": {
+      "iconPath": "../icons/dark/csharp.svg"
+    },
+    "_css": {
+      "iconPath": "../icons/dark/css.svg"
+    },
+    "_cuda": {
+      "iconPath": "../icons/dark/cuda.svg"
+    },
+    "_dart": {
+      "iconPath": "../icons/dark/dart.svg"
+    },
+    "_dart-misc": {
+      "iconPath": "../icons/dark/dart-misc.svg"
+    },
+    "_data": {
+      "iconPath": "../icons/dark/data.svg"
+    },
+    "_database": {
+      "iconPath": "../icons/dark/database.svg"
+    },
+    "_design": {
+      "iconPath": "../icons/dark/design.svg"
+    },
+    "_diff": {
+      "iconPath": "../icons/dark/diff.svg"
+    },
+    "_disc": {
+      "iconPath": "../icons/dark/disc.svg"
+    },
+    "_dlang": {
+      "iconPath": "../icons/dark/dlang.svg"
+    },
+    "_docker": {
+      "iconPath": "../icons/dark/docker.svg"
+    },
+    "_document": {
+      "iconPath": "../icons/dark/document.svg"
+    },
+    "_editorconfig": {
+      "iconPath": "../icons/dark/editorconfig.svg"
+    },
+    "_elixir": {
+      "iconPath": "../icons/dark/elixir.svg"
+    },
+    "_elm": {
+      "iconPath": "../icons/dark/elm.svg"
+    },
+    "_env": {
+      "iconPath": "../icons/dark/env.svg"
+    },
+    "_erlang": {
+      "iconPath": "../icons/dark/erlang.svg"
+    },
+    "_favicon": {
+      "iconPath": "../icons/dark/favicon.svg"
+    },
+    "_file": {
+      "iconPath": "../icons/dark/file.svg"
+    },
+    "_folder": {
+      "iconPath": "../icons/dark/folder.svg"
+    },
+    "_folder-agents": {
+      "iconPath": "../icons/dark/folder-agents.svg"
+    },
+    "_folder-agents-open": {
+      "iconPath": "../icons/dark/folder-agents-open.svg"
+    },
+    "_folder-archive": {
+      "iconPath": "../icons/dark/folder-archive.svg"
+    },
+    "_folder-archive-open": {
+      "iconPath": "../icons/dark/folder-archive-open.svg"
+    },
+    "_folder-assets": {
+      "iconPath": "../icons/dark/folder-assets.svg"
+    },
+    "_folder-assets-open": {
+      "iconPath": "../icons/dark/folder-assets-open.svg"
+    },
+    "_folder-audio": {
+      "iconPath": "../icons/dark/folder-audio.svg"
+    },
+    "_folder-audio-open": {
+      "iconPath": "../icons/dark/folder-audio-open.svg"
+    },
+    "_folder-benchmark": {
+      "iconPath": "../icons/dark/folder-benchmark.svg"
+    },
+    "_folder-benchmark-open": {
+      "iconPath": "../icons/dark/folder-benchmark-open.svg"
+    },
+    "_folder-build": {
+      "iconPath": "../icons/dark/folder-build.svg"
+    },
+    "_folder-build-open": {
+      "iconPath": "../icons/dark/folder-build-open.svg"
+    },
+    "_folder-cache": {
+      "iconPath": "../icons/dark/folder-cache.svg"
+    },
+    "_folder-cache-open": {
+      "iconPath": "../icons/dark/folder-cache-open.svg"
+    },
+    "_folder-client": {
+      "iconPath": "../icons/dark/folder-client.svg"
+    },
+    "_folder-client-open": {
+      "iconPath": "../icons/dark/folder-client-open.svg"
+    },
+    "_folder-components": {
+      "iconPath": "../icons/dark/folder-components.svg"
+    },
+    "_folder-components-open": {
+      "iconPath": "../icons/dark/folder-components-open.svg"
+    },
+    "_folder-config": {
+      "iconPath": "../icons/dark/folder-config.svg"
+    },
+    "_folder-config-open": {
+      "iconPath": "../icons/dark/folder-config-open.svg"
+    },
+    "_folder-context": {
+      "iconPath": "../icons/dark/folder-context.svg"
+    },
+    "_folder-context-open": {
+      "iconPath": "../icons/dark/folder-context-open.svg"
+    },
+    "_folder-controllers": {
+      "iconPath": "../icons/dark/folder-controllers.svg"
+    },
+    "_folder-controllers-open": {
+      "iconPath": "../icons/dark/folder-controllers-open.svg"
+    },
+    "_folder-data": {
+      "iconPath": "../icons/dark/folder-data.svg"
+    },
+    "_folder-data-open": {
+      "iconPath": "../icons/dark/folder-data-open.svg"
+    },
+    "_folder-debug": {
+      "iconPath": "../icons/dark/folder-debug.svg"
+    },
+    "_folder-debug-open": {
+      "iconPath": "../icons/dark/folder-debug-open.svg"
+    },
+    "_folder-desktop": {
+      "iconPath": "../icons/dark/folder-desktop.svg"
+    },
+    "_folder-desktop-open": {
+      "iconPath": "../icons/dark/folder-desktop-open.svg"
+    },
+    "_folder-docker": {
+      "iconPath": "../icons/dark/folder-docker.svg"
+    },
+    "_folder-docker-open": {
+      "iconPath": "../icons/dark/folder-docker-open.svg"
+    },
+    "_folder-docs": {
+      "iconPath": "../icons/dark/folder-docs.svg"
+    },
+    "_folder-docs-open": {
+      "iconPath": "../icons/dark/folder-docs-open.svg"
+    },
+    "_folder-download": {
+      "iconPath": "../icons/dark/folder-download.svg"
+    },
+    "_folder-download-open": {
+      "iconPath": "../icons/dark/folder-download-open.svg"
+    },
+    "_folder-drivers": {
+      "iconPath": "../icons/dark/folder-drivers.svg"
+    },
+    "_folder-drivers-open": {
+      "iconPath": "../icons/dark/folder-drivers-open.svg"
+    },
+    "_folder-examples": {
+      "iconPath": "../icons/dark/folder-examples.svg"
+    },
+    "_folder-examples-open": {
+      "iconPath": "../icons/dark/folder-examples-open.svg"
+    },
+    "_folder-experimental": {
+      "iconPath": "../icons/dark/folder-experimental.svg"
+    },
+    "_folder-experimental-open": {
+      "iconPath": "../icons/dark/folder-experimental-open.svg"
+    },
+    "_folder-fonts": {
+      "iconPath": "../icons/dark/folder-fonts.svg"
+    },
+    "_folder-fonts-open": {
+      "iconPath": "../icons/dark/folder-fonts-open.svg"
+    },
+    "_folder-git": {
+      "iconPath": "../icons/dark/folder-git.svg"
+    },
+    "_folder-git-open": {
+      "iconPath": "../icons/dark/folder-git-open.svg"
+    },
+    "_folder-github": {
+      "iconPath": "../icons/dark/folder-github.svg"
+    },
+    "_folder-github-open": {
+      "iconPath": "../icons/dark/folder-github-open.svg"
+    },
+    "_folder-gradle": {
+      "iconPath": "../icons/dark/folder-gradle.svg"
+    },
+    "_folder-gradle-open": {
+      "iconPath": "../icons/dark/folder-gradle-open.svg"
+    },
+    "_folder-graphify": {
+      "iconPath": "../icons/dark/folder-graphify.svg"
+    },
+    "_folder-graphify-open": {
+      "iconPath": "../icons/dark/folder-graphify-open.svg"
+    },
+    "_folder-home": {
+      "iconPath": "../icons/dark/folder-home.svg"
+    },
+    "_folder-home-open": {
+      "iconPath": "../icons/dark/folder-home-open.svg"
+    },
+    "_folder-hooks": {
+      "iconPath": "../icons/dark/folder-hooks.svg"
+    },
+    "_folder-hooks-open": {
+      "iconPath": "../icons/dark/folder-hooks-open.svg"
+    },
+    "_folder-i18n": {
+      "iconPath": "../icons/dark/folder-i18n.svg"
+    },
+    "_folder-i18n-open": {
+      "iconPath": "../icons/dark/folder-i18n-open.svg"
+    },
+    "_folder-images": {
+      "iconPath": "../icons/dark/folder-images.svg"
+    },
+    "_folder-images-open": {
+      "iconPath": "../icons/dark/folder-images-open.svg"
+    },
+    "_folder-include": {
+      "iconPath": "../icons/dark/folder-include.svg"
+    },
+    "_folder-include-open": {
+      "iconPath": "../icons/dark/folder-include-open.svg"
+    },
+    "_folder-infra": {
+      "iconPath": "../icons/dark/folder-infra.svg"
+    },
+    "_folder-infra-open": {
+      "iconPath": "../icons/dark/folder-infra-open.svg"
+    },
+    "_folder-languages": {
+      "iconPath": "../icons/dark/folder-languages.svg"
+    },
+    "_folder-languages-open": {
+      "iconPath": "../icons/dark/folder-languages-open.svg"
+    },
+    "_folder-lib": {
+      "iconPath": "../icons/dark/folder-lib.svg"
+    },
+    "_folder-lib-open": {
+      "iconPath": "../icons/dark/folder-lib-open.svg"
+    },
+    "_folder-logs": {
+      "iconPath": "../icons/dark/folder-logs.svg"
+    },
+    "_folder-logs-open": {
+      "iconPath": "../icons/dark/folder-logs-open.svg"
+    },
+    "_folder-mail": {
+      "iconPath": "../icons/dark/folder-mail.svg"
+    },
+    "_folder-mail-open": {
+      "iconPath": "../icons/dark/folder-mail-open.svg"
+    },
+    "_folder-memory": {
+      "iconPath": "../icons/dark/folder-memory.svg"
+    },
+    "_folder-memory-open": {
+      "iconPath": "../icons/dark/folder-memory-open.svg"
+    },
+    "_folder-mobile": {
+      "iconPath": "../icons/dark/folder-mobile.svg"
+    },
+    "_folder-mobile-open": {
+      "iconPath": "../icons/dark/folder-mobile-open.svg"
+    },
+    "_folder-mocks": {
+      "iconPath": "../icons/dark/folder-mocks.svg"
+    },
+    "_folder-mocks-open": {
+      "iconPath": "../icons/dark/folder-mocks-open.svg"
+    },
+    "_folder-models": {
+      "iconPath": "../icons/dark/folder-models.svg"
+    },
+    "_folder-models-open": {
+      "iconPath": "../icons/dark/folder-models-open.svg"
+    },
+    "_folder-notebooks": {
+      "iconPath": "../icons/dark/folder-notebooks.svg"
+    },
+    "_folder-notebooks-open": {
+      "iconPath": "../icons/dark/folder-notebooks-open.svg"
+    },
+    "_folder-open": {
+      "iconPath": "../icons/dark/folder-open.svg"
+    },
+    "_folder-packages": {
+      "iconPath": "../icons/dark/folder-packages.svg"
+    },
+    "_folder-packages-open": {
+      "iconPath": "../icons/dark/folder-packages-open.svg"
+    },
+    "_folder-patches": {
+      "iconPath": "../icons/dark/folder-patches.svg"
+    },
+    "_folder-patches-open": {
+      "iconPath": "../icons/dark/folder-patches-open.svg"
+    },
+    "_folder-plugins": {
+      "iconPath": "../icons/dark/folder-plugins.svg"
+    },
+    "_folder-plugins-open": {
+      "iconPath": "../icons/dark/folder-plugins-open.svg"
+    },
+    "_folder-prompts": {
+      "iconPath": "../icons/dark/folder-prompts.svg"
+    },
+    "_folder-prompts-open": {
+      "iconPath": "../icons/dark/folder-prompts-open.svg"
+    },
+    "_folder-release": {
+      "iconPath": "../icons/dark/folder-release.svg"
+    },
+    "_folder-release-open": {
+      "iconPath": "../icons/dark/folder-release-open.svg"
+    },
+    "_folder-reports": {
+      "iconPath": "../icons/dark/folder-reports.svg"
+    },
+    "_folder-reports-open": {
+      "iconPath": "../icons/dark/folder-reports-open.svg"
+    },
+    "_folder-root": {
+      "iconPath": "../icons/dark/folder-root.svg"
+    },
+    "_folder-root-open": {
+      "iconPath": "../icons/dark/folder-root-open.svg"
+    },
+    "_folder-routes": {
+      "iconPath": "../icons/dark/folder-routes.svg"
+    },
+    "_folder-routes-open": {
+      "iconPath": "../icons/dark/folder-routes-open.svg"
+    },
+    "_folder-rules": {
+      "iconPath": "../icons/dark/folder-rules.svg"
+    },
+    "_folder-rules-open": {
+      "iconPath": "../icons/dark/folder-rules-open.svg"
+    },
+    "_folder-scripts": {
+      "iconPath": "../icons/dark/folder-scripts.svg"
+    },
+    "_folder-scripts-open": {
+      "iconPath": "../icons/dark/folder-scripts-open.svg"
+    },
+    "_folder-secure": {
+      "iconPath": "../icons/dark/folder-secure.svg"
+    },
+    "_folder-secure-open": {
+      "iconPath": "../icons/dark/folder-secure-open.svg"
+    },
+    "_folder-services": {
+      "iconPath": "../icons/dark/folder-services.svg"
+    },
+    "_folder-services-open": {
+      "iconPath": "../icons/dark/folder-services-open.svg"
+    },
+    "_folder-sessions": {
+      "iconPath": "../icons/dark/folder-sessions.svg"
+    },
+    "_folder-sessions-open": {
+      "iconPath": "../icons/dark/folder-sessions-open.svg"
+    },
+    "_folder-skills": {
+      "iconPath": "../icons/dark/folder-skills.svg"
+    },
+    "_folder-skills-open": {
+      "iconPath": "../icons/dark/folder-skills-open.svg"
+    },
+    "_folder-specs": {
+      "iconPath": "../icons/dark/folder-specs.svg"
+    },
+    "_folder-specs-open": {
+      "iconPath": "../icons/dark/folder-specs-open.svg"
+    },
+    "_folder-src": {
+      "iconPath": "../icons/dark/folder-src.svg"
+    },
+    "_folder-src-open": {
+      "iconPath": "../icons/dark/folder-src-open.svg"
+    },
+    "_folder-store": {
+      "iconPath": "../icons/dark/folder-store.svg"
+    },
+    "_folder-store-open": {
+      "iconPath": "../icons/dark/folder-store-open.svg"
+    },
+    "_folder-tasks": {
+      "iconPath": "../icons/dark/folder-tasks.svg"
+    },
+    "_folder-tasks-open": {
+      "iconPath": "../icons/dark/folder-tasks-open.svg"
+    },
+    "_folder-templates": {
+      "iconPath": "../icons/dark/folder-templates.svg"
+    },
+    "_folder-templates-open": {
+      "iconPath": "../icons/dark/folder-templates-open.svg"
+    },
+    "_folder-test": {
+      "iconPath": "../icons/dark/folder-test.svg"
+    },
+    "_folder-test-open": {
+      "iconPath": "../icons/dark/folder-test-open.svg"
+    },
+    "_folder-themes": {
+      "iconPath": "../icons/dark/folder-themes.svg"
+    },
+    "_folder-themes-open": {
+      "iconPath": "../icons/dark/folder-themes-open.svg"
+    },
+    "_folder-update": {
+      "iconPath": "../icons/dark/folder-update.svg"
+    },
+    "_folder-update-open": {
+      "iconPath": "../icons/dark/folder-update-open.svg"
+    },
+    "_folder-users": {
+      "iconPath": "../icons/dark/folder-users.svg"
+    },
+    "_folder-users-open": {
+      "iconPath": "../icons/dark/folder-users-open.svg"
+    },
+    "_folder-utils": {
+      "iconPath": "../icons/dark/folder-utils.svg"
+    },
+    "_folder-utils-open": {
+      "iconPath": "../icons/dark/folder-utils-open.svg"
+    },
+    "_folder-venv": {
+      "iconPath": "../icons/dark/folder-venv.svg"
+    },
+    "_folder-venv-open": {
+      "iconPath": "../icons/dark/folder-venv-open.svg"
+    },
+    "_folder-video": {
+      "iconPath": "../icons/dark/folder-video.svg"
+    },
+    "_folder-video-open": {
+      "iconPath": "../icons/dark/folder-video-open.svg"
+    },
+    "_folder-views": {
+      "iconPath": "../icons/dark/folder-views.svg"
+    },
+    "_folder-views-open": {
+      "iconPath": "../icons/dark/folder-views-open.svg"
+    },
+    "_folder-vscode": {
+      "iconPath": "../icons/dark/folder-vscode.svg"
+    },
+    "_folder-vscode-open": {
+      "iconPath": "../icons/dark/folder-vscode-open.svg"
+    },
+    "_folder-web": {
+      "iconPath": "../icons/dark/folder-web.svg"
+    },
+    "_folder-web-open": {
+      "iconPath": "../icons/dark/folder-web-open.svg"
+    },
+    "_folder-workflows": {
+      "iconPath": "../icons/dark/folder-workflows.svg"
+    },
+    "_folder-workflows-open": {
+      "iconPath": "../icons/dark/folder-workflows-open.svg"
+    },
+    "_folder-xcode": {
+      "iconPath": "../icons/dark/folder-xcode.svg"
+    },
+    "_folder-xcode-open": {
+      "iconPath": "../icons/dark/folder-xcode-open.svg"
+    },
+    "_font": {
+      "iconPath": "../icons/dark/font.svg"
+    },
+    "_format": {
+      "iconPath": "../icons/dark/format.svg"
+    },
+    "_fortran": {
+      "iconPath": "../icons/dark/fortran.svg"
+    },
+    "_fsharp": {
+      "iconPath": "../icons/dark/fsharp.svg"
+    },
+    "_gdscript": {
+      "iconPath": "../icons/dark/gdscript.svg"
+    },
+    "_git": {
+      "iconPath": "../icons/dark/git.svg"
+    },
+    "_go": {
+      "iconPath": "../icons/dark/go.svg"
+    },
+    "_go-misc": {
+      "iconPath": "../icons/dark/go-misc.svg"
+    },
+    "_gradle": {
+      "iconPath": "../icons/dark/gradle.svg"
+    },
+    "_graphify": {
+      "iconPath": "../icons/dark/graphify.svg"
+    },
+    "_graphql": {
+      "iconPath": "../icons/dark/graphql.svg"
+    },
+    "_groovy": {
+      "iconPath": "../icons/dark/groovy.svg"
+    },
+    "_haskell": {
+      "iconPath": "../icons/dark/haskell.svg"
+    },
+    "_hdl": {
+      "iconPath": "../icons/dark/hdl.svg"
+    },
+    "_header": {
+      "iconPath": "../icons/dark/header.svg"
+    },
+    "_hpp": {
+      "iconPath": "../icons/dark/hpp.svg"
+    },
+    "_html": {
+      "iconPath": "../icons/dark/html.svg"
+    },
+    "_http": {
+      "iconPath": "../icons/dark/http.svg"
+    },
+    "_i18n": {
+      "iconPath": "../icons/dark/i18n.svg"
+    },
+    "_idea": {
+      "iconPath": "../icons/dark/idea.svg"
+    },
+    "_image": {
+      "iconPath": "../icons/dark/image.svg"
+    },
+    "_jar": {
+      "iconPath": "../icons/dark/jar.svg"
+    },
+    "_java": {
+      "iconPath": "../icons/dark/java.svg"
+    },
+    "_java-class": {
+      "iconPath": "../icons/dark/java-class.svg"
+    },
+    "_javascript": {
+      "iconPath": "../icons/dark/javascript.svg"
+    },
+    "_json": {
+      "iconPath": "../icons/dark/json.svg"
+    },
+    "_julia": {
+      "iconPath": "../icons/dark/julia.svg"
+    },
+    "_key": {
+      "iconPath": "../icons/dark/key.svg"
+    },
+    "_kotlin": {
+      "iconPath": "../icons/dark/kotlin.svg"
+    },
+    "_kubernetes": {
+      "iconPath": "../icons/dark/kubernetes.svg"
+    },
+    "_less": {
+      "iconPath": "../icons/dark/less.svg"
+    },
+    "_library": {
+      "iconPath": "../icons/dark/library.svg"
+    },
+    "_license": {
+      "iconPath": "../icons/dark/license.svg"
+    },
+    "_link": {
+      "iconPath": "../icons/dark/link.svg"
+    },
+    "_lint": {
+      "iconPath": "../icons/dark/lint.svg"
+    },
+    "_lisp": {
+      "iconPath": "../icons/dark/lisp.svg"
+    },
+    "_location": {
+      "iconPath": "../icons/dark/location.svg"
+    },
+    "_lock": {
+      "iconPath": "../icons/dark/lock.svg"
+    },
+    "_log": {
+      "iconPath": "../icons/dark/log.svg"
+    },
+    "_lua": {
+      "iconPath": "../icons/dark/lua.svg"
+    },
+    "_mail": {
+      "iconPath": "../icons/dark/mail.svg"
+    },
+    "_makefile": {
+      "iconPath": "../icons/dark/makefile.svg"
+    },
+    "_markdown": {
+      "iconPath": "../icons/dark/markdown.svg"
+    },
+    "_matlab": {
+      "iconPath": "../icons/dark/matlab.svg"
+    },
+    "_mcp": {
+      "iconPath": "../icons/dark/mcp.svg"
+    },
+    "_mdx": {
+      "iconPath": "../icons/dark/mdx.svg"
+    },
+    "_memory": {
+      "iconPath": "../icons/dark/memory.svg"
+    },
+    "_mobile-app": {
+      "iconPath": "../icons/dark/mobile-app.svg"
+    },
+    "_nim": {
+      "iconPath": "../icons/dark/nim.svg"
+    },
+    "_nix": {
+      "iconPath": "../icons/dark/nix.svg"
+    },
+    "_nodejs": {
+      "iconPath": "../icons/dark/nodejs.svg"
+    },
+    "_notebook": {
+      "iconPath": "../icons/dark/notebook.svg"
+    },
+    "_notice": {
+      "iconPath": "../icons/dark/notice.svg"
+    },
+    "_objc": {
+      "iconPath": "../icons/dark/objc.svg"
+    },
+    "_objcpp": {
+      "iconPath": "../icons/dark/objcpp.svg"
+    },
+    "_ocaml": {
+      "iconPath": "../icons/dark/ocaml.svg"
+    },
+    "_package": {
+      "iconPath": "../icons/dark/package.svg"
+    },
+    "_palette": {
+      "iconPath": "../icons/dark/palette.svg"
+    },
+    "_pascal": {
+      "iconPath": "../icons/dark/pascal.svg"
+    },
+    "_pdf": {
+      "iconPath": "../icons/dark/pdf.svg"
+    },
+    "_perl": {
+      "iconPath": "../icons/dark/perl.svg"
+    },
+    "_php": {
+      "iconPath": "../icons/dark/php.svg"
+    },
+    "_php-misc": {
+      "iconPath": "../icons/dark/php-misc.svg"
+    },
+    "_plist": {
+      "iconPath": "../icons/dark/plist.svg"
+    },
+    "_powershell": {
+      "iconPath": "../icons/dark/powershell.svg"
+    },
+    "_proto": {
+      "iconPath": "../icons/dark/proto.svg"
+    },
+    "_python": {
+      "iconPath": "../icons/dark/python.svg"
+    },
+    "_python-misc": {
+      "iconPath": "../icons/dark/python-misc.svg"
+    },
+    "_qsharp": {
+      "iconPath": "../icons/dark/qsharp.svg"
+    },
+    "_r": {
+      "iconPath": "../icons/dark/r.svg"
+    },
+    "_razor": {
+      "iconPath": "../icons/dark/razor.svg"
+    },
+    "_react": {
+      "iconPath": "../icons/dark/react.svg"
+    },
+    "_react-ts": {
+      "iconPath": "../icons/dark/react-ts.svg"
+    },
+    "_readme": {
+      "iconPath": "../icons/dark/readme.svg"
+    },
+    "_release": {
+      "iconPath": "../icons/dark/release.svg"
+    },
+    "_roadmap": {
+      "iconPath": "../icons/dark/roadmap.svg"
+    },
+    "_robots": {
+      "iconPath": "../icons/dark/robots.svg"
+    },
+    "_ruby": {
+      "iconPath": "../icons/dark/ruby.svg"
+    },
+    "_rust": {
+      "iconPath": "../icons/dark/rust.svg"
+    },
+    "_rust-misc": {
+      "iconPath": "../icons/dark/rust-misc.svg"
+    },
+    "_sass": {
+      "iconPath": "../icons/dark/sass.svg"
+    },
+    "_scala": {
+      "iconPath": "../icons/dark/scala.svg"
+    },
+    "_security": {
+      "iconPath": "../icons/dark/security.svg"
+    },
+    "_settings": {
+      "iconPath": "../icons/dark/settings.svg"
+    },
+    "_shader": {
+      "iconPath": "../icons/dark/shader.svg"
+    },
+    "_shell": {
+      "iconPath": "../icons/dark/shell.svg"
+    },
+    "_shield": {
+      "iconPath": "../icons/dark/shield.svg"
+    },
+    "_signature": {
+      "iconPath": "../icons/dark/signature.svg"
+    },
+    "_sitemap": {
+      "iconPath": "../icons/dark/sitemap.svg"
+    },
+    "_skill": {
+      "iconPath": "../icons/dark/skill.svg"
+    },
+    "_slides": {
+      "iconPath": "../icons/dark/slides.svg"
+    },
+    "_solidity": {
+      "iconPath": "../icons/dark/solidity.svg"
+    },
+    "_spec": {
+      "iconPath": "../icons/dark/spec.svg"
+    },
+    "_sql": {
+      "iconPath": "../icons/dark/sql.svg"
+    },
+    "_stylus": {
+      "iconPath": "../icons/dark/stylus.svg"
+    },
+    "_subtitles": {
+      "iconPath": "../icons/dark/subtitles.svg"
+    },
+    "_svelte": {
+      "iconPath": "../icons/dark/svelte.svg"
+    },
+    "_svg": {
+      "iconPath": "../icons/dark/svg.svg"
+    },
+    "_swift": {
+      "iconPath": "../icons/dark/swift.svg"
+    },
+    "_swift-package": {
+      "iconPath": "../icons/dark/swift-package.svg"
+    },
+    "_system": {
+      "iconPath": "../icons/dark/system.svg"
+    },
+    "_table": {
+      "iconPath": "../icons/dark/table.svg"
+    },
+    "_temp": {
+      "iconPath": "../icons/dark/temp.svg"
+    },
+    "_template": {
+      "iconPath": "../icons/dark/template.svg"
+    },
+    "_terraform": {
+      "iconPath": "../icons/dark/terraform.svg"
+    },
+    "_test": {
+      "iconPath": "../icons/dark/test.svg"
+    },
+    "_tex": {
+      "iconPath": "../icons/dark/tex.svg"
+    },
+    "_text": {
+      "iconPath": "../icons/dark/text.svg"
+    },
+    "_todo": {
+      "iconPath": "../icons/dark/todo.svg"
+    },
+    "_toml": {
+      "iconPath": "../icons/dark/toml.svg"
+    },
+    "_torrent": {
+      "iconPath": "../icons/dark/torrent.svg"
+    },
+    "_tsconfig": {
+      "iconPath": "../icons/dark/tsconfig.svg"
+    },
+    "_typescript": {
+      "iconPath": "../icons/dark/typescript.svg"
+    },
+    "_typescript-def": {
+      "iconPath": "../icons/dark/typescript-def.svg"
+    },
+    "_typst": {
+      "iconPath": "../icons/dark/typst.svg"
+    },
+    "_ui": {
+      "iconPath": "../icons/dark/ui.svg"
+    },
+    "_vb": {
+      "iconPath": "../icons/dark/vb.svg"
+    },
+    "_version": {
+      "iconPath": "../icons/dark/version.svg"
+    },
+    "_video": {
+      "iconPath": "../icons/dark/video.svg"
+    },
+    "_visualstudio": {
+      "iconPath": "../icons/dark/visualstudio.svg"
+    },
+    "_vscode": {
+      "iconPath": "../icons/dark/vscode.svg"
+    },
+    "_vue": {
+      "iconPath": "../icons/dark/vue.svg"
+    },
+    "_wasm": {
+      "iconPath": "../icons/dark/wasm.svg"
+    },
+    "_word": {
+      "iconPath": "../icons/dark/word.svg"
+    },
+    "_xaml": {
+      "iconPath": "../icons/dark/xaml.svg"
+    },
+    "_xcode": {
+      "iconPath": "../icons/dark/xcode.svg"
+    },
+    "_xml": {
+      "iconPath": "../icons/dark/xml.svg"
+    },
+    "_yaml": {
+      "iconPath": "../icons/dark/yaml.svg"
+    },
+    "_zig": {
+      "iconPath": "../icons/dark/zig.svg"
+    },
+    "_3d_light": {
+      "iconPath": "../icons/light/3d.svg"
+    },
+    "_agent_light": {
+      "iconPath": "../icons/light/agent.svg"
+    },
+    "_android_light": {
+      "iconPath": "../icons/light/android.svg"
+    },
+    "_applescript_light": {
+      "iconPath": "../icons/light/applescript.svg"
+    },
+    "_archive_light": {
+      "iconPath": "../icons/light/archive.svg"
+    },
+    "_arkts_light": {
+      "iconPath": "../icons/light/arkts.svg"
+    },
+    "_asm_light": {
+      "iconPath": "../icons/light/asm.svg"
+    },
+    "_astro_light": {
+      "iconPath": "../icons/light/astro.svg"
+    },
+    "_audio_light": {
+      "iconPath": "../icons/light/audio.svg"
+    },
+    "_authors_light": {
+      "iconPath": "../icons/light/authors.svg"
+    },
+    "_backup_light": {
+      "iconPath": "../icons/light/backup.svg"
+    },
+    "_batch_light": {
+      "iconPath": "../icons/light/batch.svg"
+    },
+    "_binary_light": {
+      "iconPath": "../icons/light/binary.svg"
+    },
+    "_brew_light": {
+      "iconPath": "../icons/light/brew.svg"
+    },
+    "_c_light": {
+      "iconPath": "../icons/light/c.svg"
+    },
+    "_calendar_light": {
+      "iconPath": "../icons/light/calendar.svg"
+    },
+    "_certificate_light": {
+      "iconPath": "../icons/light/certificate.svg"
+    },
+    "_changelog_light": {
+      "iconPath": "../icons/light/changelog.svg"
+    },
+    "_checksum_light": {
+      "iconPath": "../icons/light/checksum.svg"
+    },
+    "_chevron-down_light": {
+      "iconPath": "../icons/light/chevron-down.svg"
+    },
+    "_chevron-right_light": {
+      "iconPath": "../icons/light/chevron-right.svg"
+    },
+    "_ci_light": {
+      "iconPath": "../icons/light/ci.svg"
+    },
+    "_clojure_light": {
+      "iconPath": "../icons/light/clojure.svg"
+    },
+    "_cloud_light": {
+      "iconPath": "../icons/light/cloud.svg"
+    },
+    "_cobol_light": {
+      "iconPath": "../icons/light/cobol.svg"
+    },
+    "_console_light": {
+      "iconPath": "../icons/light/console.svg"
+    },
+    "_contact_light": {
+      "iconPath": "../icons/light/contact.svg"
+    },
+    "_contributing_light": {
+      "iconPath": "../icons/light/contributing.svg"
+    },
+    "_cpp_light": {
+      "iconPath": "../icons/light/cpp.svg"
+    },
+    "_crystal_light": {
+      "iconPath": "../icons/light/crystal.svg"
+    },
+    "_csharp_light": {
+      "iconPath": "../icons/light/csharp.svg"
+    },
+    "_css_light": {
+      "iconPath": "../icons/light/css.svg"
+    },
+    "_cuda_light": {
+      "iconPath": "../icons/light/cuda.svg"
+    },
+    "_dart_light": {
+      "iconPath": "../icons/light/dart.svg"
+    },
+    "_dart-misc_light": {
+      "iconPath": "../icons/light/dart-misc.svg"
+    },
+    "_data_light": {
+      "iconPath": "../icons/light/data.svg"
+    },
+    "_database_light": {
+      "iconPath": "../icons/light/database.svg"
+    },
+    "_design_light": {
+      "iconPath": "../icons/light/design.svg"
+    },
+    "_diff_light": {
+      "iconPath": "../icons/light/diff.svg"
+    },
+    "_disc_light": {
+      "iconPath": "../icons/light/disc.svg"
+    },
+    "_dlang_light": {
+      "iconPath": "../icons/light/dlang.svg"
+    },
+    "_docker_light": {
+      "iconPath": "../icons/light/docker.svg"
+    },
+    "_document_light": {
+      "iconPath": "../icons/light/document.svg"
+    },
+    "_editorconfig_light": {
+      "iconPath": "../icons/light/editorconfig.svg"
+    },
+    "_elixir_light": {
+      "iconPath": "../icons/light/elixir.svg"
+    },
+    "_elm_light": {
+      "iconPath": "../icons/light/elm.svg"
+    },
+    "_env_light": {
+      "iconPath": "../icons/light/env.svg"
+    },
+    "_erlang_light": {
+      "iconPath": "../icons/light/erlang.svg"
+    },
+    "_favicon_light": {
+      "iconPath": "../icons/light/favicon.svg"
+    },
+    "_file_light": {
+      "iconPath": "../icons/light/file.svg"
+    },
+    "_folder_light": {
+      "iconPath": "../icons/light/folder.svg"
+    },
+    "_folder-agents_light": {
+      "iconPath": "../icons/light/folder-agents.svg"
+    },
+    "_folder-agents-open_light": {
+      "iconPath": "../icons/light/folder-agents-open.svg"
+    },
+    "_folder-archive_light": {
+      "iconPath": "../icons/light/folder-archive.svg"
+    },
+    "_folder-archive-open_light": {
+      "iconPath": "../icons/light/folder-archive-open.svg"
+    },
+    "_folder-assets_light": {
+      "iconPath": "../icons/light/folder-assets.svg"
+    },
+    "_folder-assets-open_light": {
+      "iconPath": "../icons/light/folder-assets-open.svg"
+    },
+    "_folder-audio_light": {
+      "iconPath": "../icons/light/folder-audio.svg"
+    },
+    "_folder-audio-open_light": {
+      "iconPath": "../icons/light/folder-audio-open.svg"
+    },
+    "_folder-benchmark_light": {
+      "iconPath": "../icons/light/folder-benchmark.svg"
+    },
+    "_folder-benchmark-open_light": {
+      "iconPath": "../icons/light/folder-benchmark-open.svg"
+    },
+    "_folder-build_light": {
+      "iconPath": "../icons/light/folder-build.svg"
+    },
+    "_folder-build-open_light": {
+      "iconPath": "../icons/light/folder-build-open.svg"
+    },
+    "_folder-cache_light": {
+      "iconPath": "../icons/light/folder-cache.svg"
+    },
+    "_folder-cache-open_light": {
+      "iconPath": "../icons/light/folder-cache-open.svg"
+    },
+    "_folder-client_light": {
+      "iconPath": "../icons/light/folder-client.svg"
+    },
+    "_folder-client-open_light": {
+      "iconPath": "../icons/light/folder-client-open.svg"
+    },
+    "_folder-components_light": {
+      "iconPath": "../icons/light/folder-components.svg"
+    },
+    "_folder-components-open_light": {
+      "iconPath": "../icons/light/folder-components-open.svg"
+    },
+    "_folder-config_light": {
+      "iconPath": "../icons/light/folder-config.svg"
+    },
+    "_folder-config-open_light": {
+      "iconPath": "../icons/light/folder-config-open.svg"
+    },
+    "_folder-context_light": {
+      "iconPath": "../icons/light/folder-context.svg"
+    },
+    "_folder-context-open_light": {
+      "iconPath": "../icons/light/folder-context-open.svg"
+    },
+    "_folder-controllers_light": {
+      "iconPath": "../icons/light/folder-controllers.svg"
+    },
+    "_folder-controllers-open_light": {
+      "iconPath": "../icons/light/folder-controllers-open.svg"
+    },
+    "_folder-data_light": {
+      "iconPath": "../icons/light/folder-data.svg"
+    },
+    "_folder-data-open_light": {
+      "iconPath": "../icons/light/folder-data-open.svg"
+    },
+    "_folder-debug_light": {
+      "iconPath": "../icons/light/folder-debug.svg"
+    },
+    "_folder-debug-open_light": {
+      "iconPath": "../icons/light/folder-debug-open.svg"
+    },
+    "_folder-desktop_light": {
+      "iconPath": "../icons/light/folder-desktop.svg"
+    },
+    "_folder-desktop-open_light": {
+      "iconPath": "../icons/light/folder-desktop-open.svg"
+    },
+    "_folder-docker_light": {
+      "iconPath": "../icons/light/folder-docker.svg"
+    },
+    "_folder-docker-open_light": {
+      "iconPath": "../icons/light/folder-docker-open.svg"
+    },
+    "_folder-docs_light": {
+      "iconPath": "../icons/light/folder-docs.svg"
+    },
+    "_folder-docs-open_light": {
+      "iconPath": "../icons/light/folder-docs-open.svg"
+    },
+    "_folder-download_light": {
+      "iconPath": "../icons/light/folder-download.svg"
+    },
+    "_folder-download-open_light": {
+      "iconPath": "../icons/light/folder-download-open.svg"
+    },
+    "_folder-drivers_light": {
+      "iconPath": "../icons/light/folder-drivers.svg"
+    },
+    "_folder-drivers-open_light": {
+      "iconPath": "../icons/light/folder-drivers-open.svg"
+    },
+    "_folder-examples_light": {
+      "iconPath": "../icons/light/folder-examples.svg"
+    },
+    "_folder-examples-open_light": {
+      "iconPath": "../icons/light/folder-examples-open.svg"
+    },
+    "_folder-experimental_light": {
+      "iconPath": "../icons/light/folder-experimental.svg"
+    },
+    "_folder-experimental-open_light": {
+      "iconPath": "../icons/light/folder-experimental-open.svg"
+    },
+    "_folder-fonts_light": {
+      "iconPath": "../icons/light/folder-fonts.svg"
+    },
+    "_folder-fonts-open_light": {
+      "iconPath": "../icons/light/folder-fonts-open.svg"
+    },
+    "_folder-git_light": {
+      "iconPath": "../icons/light/folder-git.svg"
+    },
+    "_folder-git-open_light": {
+      "iconPath": "../icons/light/folder-git-open.svg"
+    },
+    "_folder-github_light": {
+      "iconPath": "../icons/light/folder-github.svg"
+    },
+    "_folder-github-open_light": {
+      "iconPath": "../icons/light/folder-github-open.svg"
+    },
+    "_folder-gradle_light": {
+      "iconPath": "../icons/light/folder-gradle.svg"
+    },
+    "_folder-gradle-open_light": {
+      "iconPath": "../icons/light/folder-gradle-open.svg"
+    },
+    "_folder-graphify_light": {
+      "iconPath": "../icons/light/folder-graphify.svg"
+    },
+    "_folder-graphify-open_light": {
+      "iconPath": "../icons/light/folder-graphify-open.svg"
+    },
+    "_folder-home_light": {
+      "iconPath": "../icons/light/folder-home.svg"
+    },
+    "_folder-home-open_light": {
+      "iconPath": "../icons/light/folder-home-open.svg"
+    },
+    "_folder-hooks_light": {
+      "iconPath": "../icons/light/folder-hooks.svg"
+    },
+    "_folder-hooks-open_light": {
+      "iconPath": "../icons/light/folder-hooks-open.svg"
+    },
+    "_folder-i18n_light": {
+      "iconPath": "../icons/light/folder-i18n.svg"
+    },
+    "_folder-i18n-open_light": {
+      "iconPath": "../icons/light/folder-i18n-open.svg"
+    },
+    "_folder-images_light": {
+      "iconPath": "../icons/light/folder-images.svg"
+    },
+    "_folder-images-open_light": {
+      "iconPath": "../icons/light/folder-images-open.svg"
+    },
+    "_folder-include_light": {
+      "iconPath": "../icons/light/folder-include.svg"
+    },
+    "_folder-include-open_light": {
+      "iconPath": "../icons/light/folder-include-open.svg"
+    },
+    "_folder-infra_light": {
+      "iconPath": "../icons/light/folder-infra.svg"
+    },
+    "_folder-infra-open_light": {
+      "iconPath": "../icons/light/folder-infra-open.svg"
+    },
+    "_folder-languages_light": {
+      "iconPath": "../icons/light/folder-languages.svg"
+    },
+    "_folder-languages-open_light": {
+      "iconPath": "../icons/light/folder-languages-open.svg"
+    },
+    "_folder-lib_light": {
+      "iconPath": "../icons/light/folder-lib.svg"
+    },
+    "_folder-lib-open_light": {
+      "iconPath": "../icons/light/folder-lib-open.svg"
+    },
+    "_folder-logs_light": {
+      "iconPath": "../icons/light/folder-logs.svg"
+    },
+    "_folder-logs-open_light": {
+      "iconPath": "../icons/light/folder-logs-open.svg"
+    },
+    "_folder-mail_light": {
+      "iconPath": "../icons/light/folder-mail.svg"
+    },
+    "_folder-mail-open_light": {
+      "iconPath": "../icons/light/folder-mail-open.svg"
+    },
+    "_folder-memory_light": {
+      "iconPath": "../icons/light/folder-memory.svg"
+    },
+    "_folder-memory-open_light": {
+      "iconPath": "../icons/light/folder-memory-open.svg"
+    },
+    "_folder-mobile_light": {
+      "iconPath": "../icons/light/folder-mobile.svg"
+    },
+    "_folder-mobile-open_light": {
+      "iconPath": "../icons/light/folder-mobile-open.svg"
+    },
+    "_folder-mocks_light": {
+      "iconPath": "../icons/light/folder-mocks.svg"
+    },
+    "_folder-mocks-open_light": {
+      "iconPath": "../icons/light/folder-mocks-open.svg"
+    },
+    "_folder-models_light": {
+      "iconPath": "../icons/light/folder-models.svg"
+    },
+    "_folder-models-open_light": {
+      "iconPath": "../icons/light/folder-models-open.svg"
+    },
+    "_folder-notebooks_light": {
+      "iconPath": "../icons/light/folder-notebooks.svg"
+    },
+    "_folder-notebooks-open_light": {
+      "iconPath": "../icons/light/folder-notebooks-open.svg"
+    },
+    "_folder-open_light": {
+      "iconPath": "../icons/light/folder-open.svg"
+    },
+    "_folder-packages_light": {
+      "iconPath": "../icons/light/folder-packages.svg"
+    },
+    "_folder-packages-open_light": {
+      "iconPath": "../icons/light/folder-packages-open.svg"
+    },
+    "_folder-patches_light": {
+      "iconPath": "../icons/light/folder-patches.svg"
+    },
+    "_folder-patches-open_light": {
+      "iconPath": "../icons/light/folder-patches-open.svg"
+    },
+    "_folder-plugins_light": {
+      "iconPath": "../icons/light/folder-plugins.svg"
+    },
+    "_folder-plugins-open_light": {
+      "iconPath": "../icons/light/folder-plugins-open.svg"
+    },
+    "_folder-prompts_light": {
+      "iconPath": "../icons/light/folder-prompts.svg"
+    },
+    "_folder-prompts-open_light": {
+      "iconPath": "../icons/light/folder-prompts-open.svg"
+    },
+    "_folder-release_light": {
+      "iconPath": "../icons/light/folder-release.svg"
+    },
+    "_folder-release-open_light": {
+      "iconPath": "../icons/light/folder-release-open.svg"
+    },
+    "_folder-reports_light": {
+      "iconPath": "../icons/light/folder-reports.svg"
+    },
+    "_folder-reports-open_light": {
+      "iconPath": "../icons/light/folder-reports-open.svg"
+    },
+    "_folder-root_light": {
+      "iconPath": "../icons/light/folder-root.svg"
+    },
+    "_folder-root-open_light": {
+      "iconPath": "../icons/light/folder-root-open.svg"
+    },
+    "_folder-routes_light": {
+      "iconPath": "../icons/light/folder-routes.svg"
+    },
+    "_folder-routes-open_light": {
+      "iconPath": "../icons/light/folder-routes-open.svg"
+    },
+    "_folder-rules_light": {
+      "iconPath": "../icons/light/folder-rules.svg"
+    },
+    "_folder-rules-open_light": {
+      "iconPath": "../icons/light/folder-rules-open.svg"
+    },
+    "_folder-scripts_light": {
+      "iconPath": "../icons/light/folder-scripts.svg"
+    },
+    "_folder-scripts-open_light": {
+      "iconPath": "../icons/light/folder-scripts-open.svg"
+    },
+    "_folder-secure_light": {
+      "iconPath": "../icons/light/folder-secure.svg"
+    },
+    "_folder-secure-open_light": {
+      "iconPath": "../icons/light/folder-secure-open.svg"
+    },
+    "_folder-services_light": {
+      "iconPath": "../icons/light/folder-services.svg"
+    },
+    "_folder-services-open_light": {
+      "iconPath": "../icons/light/folder-services-open.svg"
+    },
+    "_folder-sessions_light": {
+      "iconPath": "../icons/light/folder-sessions.svg"
+    },
+    "_folder-sessions-open_light": {
+      "iconPath": "../icons/light/folder-sessions-open.svg"
+    },
+    "_folder-skills_light": {
+      "iconPath": "../icons/light/folder-skills.svg"
+    },
+    "_folder-skills-open_light": {
+      "iconPath": "../icons/light/folder-skills-open.svg"
+    },
+    "_folder-specs_light": {
+      "iconPath": "../icons/light/folder-specs.svg"
+    },
+    "_folder-specs-open_light": {
+      "iconPath": "../icons/light/folder-specs-open.svg"
+    },
+    "_folder-src_light": {
+      "iconPath": "../icons/light/folder-src.svg"
+    },
+    "_folder-src-open_light": {
+      "iconPath": "../icons/light/folder-src-open.svg"
+    },
+    "_folder-store_light": {
+      "iconPath": "../icons/light/folder-store.svg"
+    },
+    "_folder-store-open_light": {
+      "iconPath": "../icons/light/folder-store-open.svg"
+    },
+    "_folder-tasks_light": {
+      "iconPath": "../icons/light/folder-tasks.svg"
+    },
+    "_folder-tasks-open_light": {
+      "iconPath": "../icons/light/folder-tasks-open.svg"
+    },
+    "_folder-templates_light": {
+      "iconPath": "../icons/light/folder-templates.svg"
+    },
+    "_folder-templates-open_light": {
+      "iconPath": "../icons/light/folder-templates-open.svg"
+    },
+    "_folder-test_light": {
+      "iconPath": "../icons/light/folder-test.svg"
+    },
+    "_folder-test-open_light": {
+      "iconPath": "../icons/light/folder-test-open.svg"
+    },
+    "_folder-themes_light": {
+      "iconPath": "../icons/light/folder-themes.svg"
+    },
+    "_folder-themes-open_light": {
+      "iconPath": "../icons/light/folder-themes-open.svg"
+    },
+    "_folder-update_light": {
+      "iconPath": "../icons/light/folder-update.svg"
+    },
+    "_folder-update-open_light": {
+      "iconPath": "../icons/light/folder-update-open.svg"
+    },
+    "_folder-users_light": {
+      "iconPath": "../icons/light/folder-users.svg"
+    },
+    "_folder-users-open_light": {
+      "iconPath": "../icons/light/folder-users-open.svg"
+    },
+    "_folder-utils_light": {
+      "iconPath": "../icons/light/folder-utils.svg"
+    },
+    "_folder-utils-open_light": {
+      "iconPath": "../icons/light/folder-utils-open.svg"
+    },
+    "_folder-venv_light": {
+      "iconPath": "../icons/light/folder-venv.svg"
+    },
+    "_folder-venv-open_light": {
+      "iconPath": "../icons/light/folder-venv-open.svg"
+    },
+    "_folder-video_light": {
+      "iconPath": "../icons/light/folder-video.svg"
+    },
+    "_folder-video-open_light": {
+      "iconPath": "../icons/light/folder-video-open.svg"
+    },
+    "_folder-views_light": {
+      "iconPath": "../icons/light/folder-views.svg"
+    },
+    "_folder-views-open_light": {
+      "iconPath": "../icons/light/folder-views-open.svg"
+    },
+    "_folder-vscode_light": {
+      "iconPath": "../icons/light/folder-vscode.svg"
+    },
+    "_folder-vscode-open_light": {
+      "iconPath": "../icons/light/folder-vscode-open.svg"
+    },
+    "_folder-web_light": {
+      "iconPath": "../icons/light/folder-web.svg"
+    },
+    "_folder-web-open_light": {
+      "iconPath": "../icons/light/folder-web-open.svg"
+    },
+    "_folder-workflows_light": {
+      "iconPath": "../icons/light/folder-workflows.svg"
+    },
+    "_folder-workflows-open_light": {
+      "iconPath": "../icons/light/folder-workflows-open.svg"
+    },
+    "_folder-xcode_light": {
+      "iconPath": "../icons/light/folder-xcode.svg"
+    },
+    "_folder-xcode-open_light": {
+      "iconPath": "../icons/light/folder-xcode-open.svg"
+    },
+    "_font_light": {
+      "iconPath": "../icons/light/font.svg"
+    },
+    "_format_light": {
+      "iconPath": "../icons/light/format.svg"
+    },
+    "_fortran_light": {
+      "iconPath": "../icons/light/fortran.svg"
+    },
+    "_fsharp_light": {
+      "iconPath": "../icons/light/fsharp.svg"
+    },
+    "_gdscript_light": {
+      "iconPath": "../icons/light/gdscript.svg"
+    },
+    "_git_light": {
+      "iconPath": "../icons/light/git.svg"
+    },
+    "_go_light": {
+      "iconPath": "../icons/light/go.svg"
+    },
+    "_go-misc_light": {
+      "iconPath": "../icons/light/go-misc.svg"
+    },
+    "_gradle_light": {
+      "iconPath": "../icons/light/gradle.svg"
+    },
+    "_graphify_light": {
+      "iconPath": "../icons/light/graphify.svg"
+    },
+    "_graphql_light": {
+      "iconPath": "../icons/light/graphql.svg"
+    },
+    "_groovy_light": {
+      "iconPath": "../icons/light/groovy.svg"
+    },
+    "_haskell_light": {
+      "iconPath": "../icons/light/haskell.svg"
+    },
+    "_hdl_light": {
+      "iconPath": "../icons/light/hdl.svg"
+    },
+    "_header_light": {
+      "iconPath": "../icons/light/header.svg"
+    },
+    "_hpp_light": {
+      "iconPath": "../icons/light/hpp.svg"
+    },
+    "_html_light": {
+      "iconPath": "../icons/light/html.svg"
+    },
+    "_http_light": {
+      "iconPath": "../icons/light/http.svg"
+    },
+    "_i18n_light": {
+      "iconPath": "../icons/light/i18n.svg"
+    },
+    "_idea_light": {
+      "iconPath": "../icons/light/idea.svg"
+    },
+    "_image_light": {
+      "iconPath": "../icons/light/image.svg"
+    },
+    "_jar_light": {
+      "iconPath": "../icons/light/jar.svg"
+    },
+    "_java_light": {
+      "iconPath": "../icons/light/java.svg"
+    },
+    "_java-class_light": {
+      "iconPath": "../icons/light/java-class.svg"
+    },
+    "_javascript_light": {
+      "iconPath": "../icons/light/javascript.svg"
+    },
+    "_json_light": {
+      "iconPath": "../icons/light/json.svg"
+    },
+    "_julia_light": {
+      "iconPath": "../icons/light/julia.svg"
+    },
+    "_key_light": {
+      "iconPath": "../icons/light/key.svg"
+    },
+    "_kotlin_light": {
+      "iconPath": "../icons/light/kotlin.svg"
+    },
+    "_kubernetes_light": {
+      "iconPath": "../icons/light/kubernetes.svg"
+    },
+    "_less_light": {
+      "iconPath": "../icons/light/less.svg"
+    },
+    "_library_light": {
+      "iconPath": "../icons/light/library.svg"
+    },
+    "_license_light": {
+      "iconPath": "../icons/light/license.svg"
+    },
+    "_link_light": {
+      "iconPath": "../icons/light/link.svg"
+    },
+    "_lint_light": {
+      "iconPath": "../icons/light/lint.svg"
+    },
+    "_lisp_light": {
+      "iconPath": "../icons/light/lisp.svg"
+    },
+    "_location_light": {
+      "iconPath": "../icons/light/location.svg"
+    },
+    "_lock_light": {
+      "iconPath": "../icons/light/lock.svg"
+    },
+    "_log_light": {
+      "iconPath": "../icons/light/log.svg"
+    },
+    "_lua_light": {
+      "iconPath": "../icons/light/lua.svg"
+    },
+    "_mail_light": {
+      "iconPath": "../icons/light/mail.svg"
+    },
+    "_makefile_light": {
+      "iconPath": "../icons/light/makefile.svg"
+    },
+    "_markdown_light": {
+      "iconPath": "../icons/light/markdown.svg"
+    },
+    "_matlab_light": {
+      "iconPath": "../icons/light/matlab.svg"
+    },
+    "_mcp_light": {
+      "iconPath": "../icons/light/mcp.svg"
+    },
+    "_mdx_light": {
+      "iconPath": "../icons/light/mdx.svg"
+    },
+    "_memory_light": {
+      "iconPath": "../icons/light/memory.svg"
+    },
+    "_mobile-app_light": {
+      "iconPath": "../icons/light/mobile-app.svg"
+    },
+    "_nim_light": {
+      "iconPath": "../icons/light/nim.svg"
+    },
+    "_nix_light": {
+      "iconPath": "../icons/light/nix.svg"
+    },
+    "_nodejs_light": {
+      "iconPath": "../icons/light/nodejs.svg"
+    },
+    "_notebook_light": {
+      "iconPath": "../icons/light/notebook.svg"
+    },
+    "_notice_light": {
+      "iconPath": "../icons/light/notice.svg"
+    },
+    "_objc_light": {
+      "iconPath": "../icons/light/objc.svg"
+    },
+    "_objcpp_light": {
+      "iconPath": "../icons/light/objcpp.svg"
+    },
+    "_ocaml_light": {
+      "iconPath": "../icons/light/ocaml.svg"
+    },
+    "_package_light": {
+      "iconPath": "../icons/light/package.svg"
+    },
+    "_palette_light": {
+      "iconPath": "../icons/light/palette.svg"
+    },
+    "_pascal_light": {
+      "iconPath": "../icons/light/pascal.svg"
+    },
+    "_pdf_light": {
+      "iconPath": "../icons/light/pdf.svg"
+    },
+    "_perl_light": {
+      "iconPath": "../icons/light/perl.svg"
+    },
+    "_php_light": {
+      "iconPath": "../icons/light/php.svg"
+    },
+    "_php-misc_light": {
+      "iconPath": "../icons/light/php-misc.svg"
+    },
+    "_plist_light": {
+      "iconPath": "../icons/light/plist.svg"
+    },
+    "_powershell_light": {
+      "iconPath": "../icons/light/powershell.svg"
+    },
+    "_proto_light": {
+      "iconPath": "../icons/light/proto.svg"
+    },
+    "_python_light": {
+      "iconPath": "../icons/light/python.svg"
+    },
+    "_python-misc_light": {
+      "iconPath": "../icons/light/python-misc.svg"
+    },
+    "_qsharp_light": {
+      "iconPath": "../icons/light/qsharp.svg"
+    },
+    "_r_light": {
+      "iconPath": "../icons/light/r.svg"
+    },
+    "_razor_light": {
+      "iconPath": "../icons/light/razor.svg"
+    },
+    "_react_light": {
+      "iconPath": "../icons/light/react.svg"
+    },
+    "_react-ts_light": {
+      "iconPath": "../icons/light/react-ts.svg"
+    },
+    "_readme_light": {
+      "iconPath": "../icons/light/readme.svg"
+    },
+    "_release_light": {
+      "iconPath": "../icons/light/release.svg"
+    },
+    "_roadmap_light": {
+      "iconPath": "../icons/light/roadmap.svg"
+    },
+    "_robots_light": {
+      "iconPath": "../icons/light/robots.svg"
+    },
+    "_ruby_light": {
+      "iconPath": "../icons/light/ruby.svg"
+    },
+    "_rust_light": {
+      "iconPath": "../icons/light/rust.svg"
+    },
+    "_rust-misc_light": {
+      "iconPath": "../icons/light/rust-misc.svg"
+    },
+    "_sass_light": {
+      "iconPath": "../icons/light/sass.svg"
+    },
+    "_scala_light": {
+      "iconPath": "../icons/light/scala.svg"
+    },
+    "_security_light": {
+      "iconPath": "../icons/light/security.svg"
+    },
+    "_settings_light": {
+      "iconPath": "../icons/light/settings.svg"
+    },
+    "_shader_light": {
+      "iconPath": "../icons/light/shader.svg"
+    },
+    "_shell_light": {
+      "iconPath": "../icons/light/shell.svg"
+    },
+    "_shield_light": {
+      "iconPath": "../icons/light/shield.svg"
+    },
+    "_signature_light": {
+      "iconPath": "../icons/light/signature.svg"
+    },
+    "_sitemap_light": {
+      "iconPath": "../icons/light/sitemap.svg"
+    },
+    "_skill_light": {
+      "iconPath": "../icons/light/skill.svg"
+    },
+    "_slides_light": {
+      "iconPath": "../icons/light/slides.svg"
+    },
+    "_solidity_light": {
+      "iconPath": "../icons/light/solidity.svg"
+    },
+    "_spec_light": {
+      "iconPath": "../icons/light/spec.svg"
+    },
+    "_sql_light": {
+      "iconPath": "../icons/light/sql.svg"
+    },
+    "_stylus_light": {
+      "iconPath": "../icons/light/stylus.svg"
+    },
+    "_subtitles_light": {
+      "iconPath": "../icons/light/subtitles.svg"
+    },
+    "_svelte_light": {
+      "iconPath": "../icons/light/svelte.svg"
+    },
+    "_svg_light": {
+      "iconPath": "../icons/light/svg.svg"
+    },
+    "_swift_light": {
+      "iconPath": "../icons/light/swift.svg"
+    },
+    "_swift-package_light": {
+      "iconPath": "../icons/light/swift-package.svg"
+    },
+    "_system_light": {
+      "iconPath": "../icons/light/system.svg"
+    },
+    "_table_light": {
+      "iconPath": "../icons/light/table.svg"
+    },
+    "_temp_light": {
+      "iconPath": "../icons/light/temp.svg"
+    },
+    "_template_light": {
+      "iconPath": "../icons/light/template.svg"
+    },
+    "_terraform_light": {
+      "iconPath": "../icons/light/terraform.svg"
+    },
+    "_test_light": {
+      "iconPath": "../icons/light/test.svg"
+    },
+    "_tex_light": {
+      "iconPath": "../icons/light/tex.svg"
+    },
+    "_text_light": {
+      "iconPath": "../icons/light/text.svg"
+    },
+    "_todo_light": {
+      "iconPath": "../icons/light/todo.svg"
+    },
+    "_toml_light": {
+      "iconPath": "../icons/light/toml.svg"
+    },
+    "_torrent_light": {
+      "iconPath": "../icons/light/torrent.svg"
+    },
+    "_tsconfig_light": {
+      "iconPath": "../icons/light/tsconfig.svg"
+    },
+    "_typescript_light": {
+      "iconPath": "../icons/light/typescript.svg"
+    },
+    "_typescript-def_light": {
+      "iconPath": "../icons/light/typescript-def.svg"
+    },
+    "_typst_light": {
+      "iconPath": "../icons/light/typst.svg"
+    },
+    "_ui_light": {
+      "iconPath": "../icons/light/ui.svg"
+    },
+    "_vb_light": {
+      "iconPath": "../icons/light/vb.svg"
+    },
+    "_version_light": {
+      "iconPath": "../icons/light/version.svg"
+    },
+    "_video_light": {
+      "iconPath": "../icons/light/video.svg"
+    },
+    "_visualstudio_light": {
+      "iconPath": "../icons/light/visualstudio.svg"
+    },
+    "_vscode_light": {
+      "iconPath": "../icons/light/vscode.svg"
+    },
+    "_vue_light": {
+      "iconPath": "../icons/light/vue.svg"
+    },
+    "_wasm_light": {
+      "iconPath": "../icons/light/wasm.svg"
+    },
+    "_word_light": {
+      "iconPath": "../icons/light/word.svg"
+    },
+    "_xaml_light": {
+      "iconPath": "../icons/light/xaml.svg"
+    },
+    "_xcode_light": {
+      "iconPath": "../icons/light/xcode.svg"
+    },
+    "_xml_light": {
+      "iconPath": "../icons/light/xml.svg"
+    },
+    "_yaml_light": {
+      "iconPath": "../icons/light/yaml.svg"
+    },
+    "_zig_light": {
+      "iconPath": "../icons/light/zig.svg"
+    }
+  },
+  "file": "_file",
+  "folder": "_folder",
+  "folderExpanded": "_folder-open",
+  "rootFolder": "_folder-root",
+  "rootFolderExpanded": "_folder-root-open",
+  "fileExtensions": {
+    "swift": "_swift",
+    "swiftinterface": "_swift",
+    "dart": "_dart",
+    "kt": "_kotlin",
+    "kts": "_kotlin",
+    "ktm": "_kotlin",
+    "py": "_python",
+    "pyi": "_python",
+    "pyw": "_python",
+    "pyx": "_python",
+    "pxd": "_python",
+    "pyz": "_python",
+    "js": "_javascript",
+    "mjs": "_javascript",
+    "cjs": "_javascript",
+    "ts": "_typescript",
+    "mts": "_typescript",
+    "cts": "_typescript",
+    "d.ts": "_typescript-def",
+    "d.mts": "_typescript-def",
+    "d.cts": "_typescript-def",
+    "jsx": "_react",
+    "tsx": "_react-ts",
+    "c": "_c",
+    "i": "_c",
+    "cpp": "_cpp",
+    "cc": "_cpp",
+    "cxx": "_cpp",
+    "c++": "_cpp",
+    "cp": "_cpp",
+    "ino": "_cpp",
+    "ixx": "_cpp",
+    "cppm": "_cpp",
+    "h": "_header",
+    "hpp": "_hpp",
+    "hh": "_hpp",
+    "hxx": "_hpp",
+    "h++": "_hpp",
+    "tcc": "_hpp",
+    "inl": "_hpp",
+    "ipp": "_hpp",
+    "cs": "_csharp",
+    "csx": "_csharp",
+    "m": "_objc",
+    "mm": "_objcpp",
+    "java": "_java",
+    "jsp": "_java",
+    "jav": "_java",
+    "class": "_java-class",
+    "jar": "_jar",
+    "war": "_jar",
+    "ear": "_jar",
+    "go": "_go",
+    "rs": "_rust",
+    "rb": "_ruby",
+    "erb": "_ruby",
+    "gemspec": "_ruby",
+    "rake": "_ruby",
+    "php": "_php",
+    "phtml": "_php",
+    "php3": "_php",
+    "php4": "_php",
+    "php5": "_php",
+    "phps": "_php",
+    "lua": "_lua",
+    "luau": "_lua",
+    "r": "_r",
+    "rmd": "_r",
+    "rdata": "_r",
+    "rds": "_r",
+    "pl": "_perl",
+    "pm": "_perl",
+    "pod": "_perl",
+    "t": "_perl",
+    "scala": "_scala",
+    "sc": "_scala",
+    "sbt": "_scala",
+    "hs": "_haskell",
+    "lhs": "_haskell",
+    "cabal": "_haskell",
+    "ex": "_elixir",
+    "exs": "_elixir",
+    "eex": "_elixir",
+    "heex": "_elixir",
+    "leex": "_elixir",
+    "erl": "_erlang",
+    "hrl": "_erlang",
+    "clj": "_clojure",
+    "cljs": "_clojure",
+    "cljc": "_clojure",
+    "edn": "_clojure",
+    "fs": "_fsharp",
+    "fsx": "_fsharp",
+    "fsi": "_fsharp",
+    "fsproj": "_fsharp",
+    "vb": "_vb",
+    "vbs": "_vb",
+    "vbproj": "_vb",
+    "bas": "_vb",
+    "groovy": "_groovy",
+    "gvy": "_groovy",
+    "jl": "_julia",
+    "zig": "_zig",
+    "zon": "_zig",
+    "nim": "_nim",
+    "nims": "_nim",
+    "nimble": "_nim",
+    "ml": "_ocaml",
+    "mli": "_ocaml",
+    "d": "_dlang",
+    "di": "_dlang",
+    "pas": "_pascal",
+    "pp": "_pascal",
+    "dpr": "_pascal",
+    "lpr": "_pascal",
+    "f": "_fortran",
+    "f90": "_fortran",
+    "f95": "_fortran",
+    "f03": "_fortran",
+    "f08": "_fortran",
+    "for": "_fortran",
+    "cob": "_cobol",
+    "cbl": "_cobol",
+    "cpy": "_cobol",
+    "asm": "_asm",
+    "s": "_asm",
+    "nasm": "_asm",
+    "mat": "_matlab",
+    "mlx": "_matlab",
+    "vue": "_vue",
+    "svelte": "_svelte",
+    "astro": "_astro",
+    "sol": "_solidity",
+    "ets": "_arkts",
+    "wasm": "_wasm",
+    "wat": "_wasm",
+    "tex": "_tex",
+    "sty": "_tex",
+    "cls": "_tex",
+    "bib": "_tex",
+    "ltx": "_tex",
+    "dtx": "_tex",
+    "typ": "_typst",
+    "elm": "_elm",
+    "cr": "_crystal",
+    "lisp": "_lisp",
+    "lsp": "_lisp",
+    "el": "_lisp",
+    "scm": "_lisp",
+    "ss": "_lisp",
+    "rkt": "_lisp",
+    "gd": "_gdscript",
+    "applescript": "_applescript",
+    "scpt": "_applescript",
+    "scptd": "_applescript",
+    "qs": "_qsharp",
+    "sv": "_hdl",
+    "svh": "_hdl",
+    "vhdl": "_hdl",
+    "cu": "_cuda",
+    "cuh": "_cuda",
+    "sh": "_shell",
+    "bash": "_shell",
+    "zsh": "_shell",
+    "fish": "_shell",
+    "ksh": "_shell",
+    "csh": "_shell",
+    "tcsh": "_shell",
+    "command": "_shell",
+    "tool": "_shell",
+    "awk": "_shell",
+    "sed": "_shell",
+    "bashrc": "_shell",
+    "zshrc": "_shell",
+    "zprofile": "_shell",
+    "bash_profile": "_shell",
+    "profile": "_shell",
+    "zshenv": "_shell",
+    "ps1": "_powershell",
+    "psm1": "_powershell",
+    "psd1": "_powershell",
+    "ps1xml": "_powershell",
+    "bat": "_batch",
+    "cmd": "_batch",
+    "terminal": "_console",
+    "html": "_html",
+    "htm": "_html",
+    "xhtml": "_html",
+    "shtml": "_html",
+    "hta": "_html",
+    "css": "_css",
+    "pcss": "_css",
+    "postcss": "_css",
+    "scss": "_sass",
+    "sass": "_sass",
+    "less": "_less",
+    "styl": "_stylus",
+    "xml": "_xml",
+    "xsd": "_xml",
+    "xsl": "_xml",
+    "xslt": "_xml",
+    "dtd": "_xml",
+    "rss": "_xml",
+    "atom": "_xml",
+    "opml": "_xml",
+    "wsdl": "_xml",
+    "manifest": "_xml",
+    "appxmanifest": "_xml",
+    "xaml": "_xaml",
+    "axaml": "_xaml",
+    "svg": "_svg",
+    "svgz": "_svg",
+    "tmpl": "_template",
+    "tpl": "_template",
+    "template": "_template",
+    "mustache": "_template",
+    "hbs": "_template",
+    "handlebars": "_template",
+    "ejs": "_template",
+    "njk": "_template",
+    "jinja": "_template",
+    "jinja2": "_template",
+    "j2": "_template",
+    "liquid": "_template",
+    "twig": "_template",
+    "pug": "_template",
+    "jade": "_template",
+    "haml": "_template",
+    "slim": "_template",
+    "blade.php": "_template",
+    "razor": "_razor",
+    "cshtml": "_razor",
+    "vbhtml": "_razor",
+    "graphql": "_graphql",
+    "gql": "_graphql",
+    "proto": "_proto",
+    "http": "_http",
+    "rest": "_http",
+    "json": "_json",
+    "jsonc": "_json",
+    "json5": "_json",
+    "jsonl": "_json",
+    "ndjson": "_json",
+    "hjson": "_json",
+    "webmanifest": "_json",
+    "har": "_json",
+    "map": "_json",
+    "yaml": "_yaml",
+    "yml": "_yaml",
+    "toml": "_toml",
+    "ini": "_settings",
+    "cfg": "_settings",
+    "conf": "_settings",
+    "config": "_settings",
+    "properties": "_settings",
+    "prefs": "_settings",
+    "cnf": "_settings",
+    "inf": "_settings",
+    "reg": "_settings",
+    "desktop": "_settings",
+    "service": "_settings",
+    "htaccess": "_settings",
+    "ppd": "_settings",
+    "rc": "_settings",
+    "env": "_env",
+    "envrc": "_env",
+    "editorconfig": "_editorconfig",
+    "plist": "_plist",
+    "md": "_markdown",
+    "markdown": "_markdown",
+    "mdown": "_markdown",
+    "mkd": "_markdown",
+    "mdx": "_mdx",
+    "txt": "_text",
+    "text": "_text",
+    "rst": "_document",
+    "adoc": "_document",
+    "asciidoc": "_document",
+    "org": "_document",
+    "rtf": "_document",
+    "log": "_log",
+    "out": "_log",
+    "err": "_log",
+    "pdf": "_pdf",
+    "doc": "_word",
+    "docx": "_word",
+    "docm": "_word",
+    "dot": "_word",
+    "dotx": "_word",
+    "odt": "_word",
+    "pages": "_word",
+    "csv": "_table",
+    "tsv": "_table",
+    "psv": "_table",
+    "xls": "_table",
+    "xlsx": "_table",
+    "xlsm": "_table",
+    "xlsb": "_table",
+    "ods": "_table",
+    "numbers": "_table",
+    "ppt": "_slides",
+    "pptx": "_slides",
+    "pps": "_slides",
+    "ppsx": "_slides",
+    "odp": "_slides",
+    "ipynb": "_notebook",
+    "png": "_image",
+    "jpg": "_image",
+    "jpeg": "_image",
+    "jpe": "_image",
+    "jfif": "_image",
+    "gif": "_image",
+    "bmp": "_image",
+    "tif": "_image",
+    "tiff": "_image",
+    "webp": "_image",
+    "avif": "_image",
+    "heic": "_image",
+    "heif": "_image",
+    "ico": "_image",
+    "icns": "_image",
+    "cur": "_image",
+    "psd": "_image",
+    "psb": "_image",
+    "xcf": "_image",
+    "raw": "_image",
+    "cr2": "_image",
+    "nef": "_image",
+    "arw": "_image",
+    "dng": "_image",
+    "tga": "_image",
+    "exr": "_image",
+    "hdr": "_image",
+    "jxl": "_image",
+    "pcx": "_image",
+    "ppm": "_image",
+    "pgm": "_image",
+    "pbm": "_image",
+    "eps": "_image",
+    "ai": "_image",
+    "fig": "_design",
+    "sketch": "_design",
+    "xd": "_design",
+    "afdesign": "_design",
+    "afphoto": "_design",
+    "drawio": "_design",
+    "excalidraw": "_design",
+    "mp3": "_audio",
+    "wav": "_audio",
+    "flac": "_audio",
+    "ogg": "_audio",
+    "oga": "_audio",
+    "opus": "_audio",
+    "m4a": "_audio",
+    "aac": "_audio",
+    "wma": "_audio",
+    "aiff": "_audio",
+    "aif": "_audio",
+    "mid": "_audio",
+    "midi": "_audio",
+    "caf": "_audio",
+    "amr": "_audio",
+    "m4b": "_audio",
+    "m4r": "_audio",
+    "weba": "_audio",
+    "ape": "_audio",
+    "alac": "_audio",
+    "mp4": "_video",
+    "m4v": "_video",
+    "mov": "_video",
+    "mkv": "_video",
+    "avi": "_video",
+    "webm": "_video",
+    "wmv": "_video",
+    "flv": "_video",
+    "mpg": "_video",
+    "mpeg": "_video",
+    "3gp": "_video",
+    "ogv": "_video",
+    "m2ts": "_video",
+    "vob": "_video",
+    "srt": "_subtitles",
+    "vtt": "_subtitles",
+    "sub": "_subtitles",
+    "ass": "_subtitles",
+    "ssa": "_subtitles",
+    "lrc": "_subtitles",
+    "ttf": "_font",
+    "otf": "_font",
+    "woff": "_font",
+    "woff2": "_font",
+    "eot": "_font",
+    "ttc": "_font",
+    "pfb": "_font",
+    "pfm": "_font",
+    "fon": "_font",
+    "obj": "_3d",
+    "fbx": "_3d",
+    "stl": "_3d",
+    "gltf": "_3d",
+    "glb": "_3d",
+    "blend": "_3d",
+    "dae": "_3d",
+    "3ds": "_3d",
+    "usd": "_3d",
+    "usda": "_3d",
+    "usdc": "_3d",
+    "usdz": "_3d",
+    "ply": "_3d",
+    "step": "_3d",
+    "stp": "_3d",
+    "iges": "_3d",
+    "glsl": "_shader",
+    "vert": "_shader",
+    "frag": "_shader",
+    "geom": "_shader",
+    "comp": "_shader",
+    "tesc": "_shader",
+    "tese": "_shader",
+    "hlsl": "_shader",
+    "fx": "_shader",
+    "metal": "_shader",
+    "wgsl": "_shader",
+    "shader": "_shader",
+    "cg": "_shader",
+    "zip": "_archive",
+    "7z": "_archive",
+    "rar": "_archive",
+    "tar": "_archive",
+    "gz": "_archive",
+    "tgz": "_archive",
+    "bz2": "_archive",
+    "tbz": "_archive",
+    "tbz2": "_archive",
+    "xz": "_archive",
+    "txz": "_archive",
+    "zst": "_archive",
+    "lz": "_archive",
+    "lz4": "_archive",
+    "lzma": "_archive",
+    "lzh": "_archive",
+    "z": "_archive",
+    "cab": "_archive",
+    "arj": "_archive",
+    "cpio": "_archive",
+    "xar": "_archive",
+    "wim": "_archive",
+    "squashfs": "_archive",
+    "split": "_archive",
+    "br": "_archive",
+    "deb": "_package",
+    "rpm": "_package",
+    "pkg": "_package",
+    "msi": "_package",
+    "msix": "_package",
+    "appx": "_package",
+    "nupkg": "_package",
+    "nuspec": "_package",
+    "snap": "_package",
+    "flatpak": "_package",
+    "appimage": "_package",
+    "whl": "_package",
+    "egg": "_package",
+    "gem": "_package",
+    "crate": "_package",
+    "vsix": "_package",
+    "xpi": "_package",
+    "crx": "_package",
+    "apk": "_mobile-app",
+    "aab": "_mobile-app",
+    "ipa": "_mobile-app",
+    "xapk": "_mobile-app",
+    "iso": "_disc",
+    "dmg": "_disc",
+    "img": "_disc",
+    "vhd": "_disc",
+    "vhdx": "_disc",
+    "vmdk": "_disc",
+    "qcow2": "_disc",
+    "udf": "_disc",
+    "toast": "_disc",
+    "bin": "_binary",
+    "dat": "_binary",
+    "o": "_binary",
+    "a": "_binary",
+    "lib": "_binary",
+    "exe": "_binary",
+    "app": "_binary",
+    "elf": "_binary",
+    "pdb": "_binary",
+    "swiftmodule": "_binary",
+    "swiftdoc": "_binary",
+    "pyc": "_binary",
+    "pyo": "_binary",
+    "pyd": "_binary",
+    "dex": "_binary",
+    "hex": "_binary",
+    "rom": "_binary",
+    "nib": "_binary",
+    "car": "_binary",
+    "dsym": "_binary",
+    "dll": "_library",
+    "so": "_library",
+    "dylib": "_library",
+    "jnilib": "_library",
+    "framework": "_library",
+    "db": "_database",
+    "sqlite": "_database",
+    "sqlite3": "_database",
+    "db3": "_database",
+    "mdb": "_database",
+    "accdb": "_database",
+    "realm": "_database",
+    "mdf": "_database",
+    "ldf": "_database",
+    "frm": "_database",
+    "ibd": "_database",
+    "dbf": "_database",
+    "sql": "_sql",
+    "psql": "_sql",
+    "pgsql": "_sql",
+    "mysql": "_sql",
+    "plsql": "_sql",
+    "ddl": "_sql",
+    "dml": "_sql",
+    "prisma": "_sql",
+    "parquet": "_data",
+    "avro": "_data",
+    "arrow": "_data",
+    "feather": "_data",
+    "orc": "_data",
+    "h5": "_data",
+    "hdf5": "_data",
+    "npy": "_data",
+    "npz": "_data",
+    "pkl": "_data",
+    "pickle": "_data",
+    "sav": "_data",
+    "joblib": "_data",
+    "gitignore": "_git",
+    "gitattributes": "_git",
+    "gitmodules": "_git",
+    "gitkeep": "_git",
+    "gitconfig": "_git",
+    "mailmap": "_git",
+    "diff": "_diff",
+    "patch": "_diff",
+    "rej": "_diff",
+    "dockerfile": "_docker",
+    "dockerignore": "_docker",
+    "containerfile": "_docker",
+    "lock": "_lock",
+    "lockb": "_lock",
+    "key": "_key",
+    "pem": "_key",
+    "pub": "_key",
+    "ppk": "_key",
+    "asc": "_key",
+    "gpg": "_key",
+    "pgp": "_key",
+    "keystore": "_key",
+    "jks": "_key",
+    "p8": "_key",
+    "credentials": "_key",
+    "cer": "_certificate",
+    "crt": "_certificate",
+    "der": "_certificate",
+    "p12": "_certificate",
+    "pfx": "_certificate",
+    "p7b": "_certificate",
+    "csr": "_certificate",
+    "mobileprovision": "_certificate",
+    "provisionprofile": "_certificate",
+    "cert": "_certificate",
+    "sig": "_signature",
+    "sign": "_signature",
+    "minisig": "_signature",
+    "sha1": "_checksum",
+    "sha256": "_checksum",
+    "sha512": "_checksum",
+    "md5": "_checksum",
+    "sum": "_checksum",
+    "checksum": "_checksum",
+    "entitlements": "_shield",
+    "xcprivacy": "_shield",
+    "mobileconfig": "_shield",
+    "lic": "_license",
+    "tsbuildinfo": "_tsconfig",
+    "strings": "_i18n",
+    "stringsdict": "_i18n",
+    "xcstrings": "_i18n",
+    "xliff": "_i18n",
+    "xlf": "_i18n",
+    "po": "_i18n",
+    "pot": "_i18n",
+    "mo": "_i18n",
+    "arb": "_i18n",
+    "resx": "_i18n",
+    "resw": "_i18n",
+    "ftl": "_i18n",
+    "l10n.php": "_i18n",
+    "xcconfig": "_xcode",
+    "xcscheme": "_xcode",
+    "pbxproj": "_xcode",
+    "xcworkspacedata": "_xcode",
+    "xcuserstate": "_xcode",
+    "xcsettings": "_xcode",
+    "xctestplan": "_xcode",
+    "xcbkptlist": "_xcode",
+    "xcfilelist": "_xcode",
+    "storyboard": "_ui",
+    "xib": "_ui",
+    "ui": "_ui",
+    "glade": "_ui",
+    "qml": "_ui",
+    "fxml": "_ui",
+    "sln": "_visualstudio",
+    "slnx": "_visualstudio",
+    "csproj": "_visualstudio",
+    "props": "_visualstudio",
+    "targets": "_visualstudio",
+    "pubxml": "_visualstudio",
+    "vcxproj": "_visualstudio",
+    "vcproj": "_visualstudio",
+    "suo": "_visualstudio",
+    "dotsettings": "_visualstudio",
+    "ruleset": "_visualstudio",
+    "gradle": "_gradle",
+    "iml": "_idea",
+    "ipr": "_idea",
+    "iws": "_idea",
+    "tf": "_terraform",
+    "tfvars": "_terraform",
+    "tfstate": "_terraform",
+    "hcl": "_terraform",
+    "nix": "_nix",
+    "test.js": "_test",
+    "test.ts": "_test",
+    "test.jsx": "_test",
+    "test.tsx": "_test",
+    "test.mjs": "_test",
+    "test.cjs": "_test",
+    "spec.js": "_test",
+    "spec.ts": "_test",
+    "spec.jsx": "_test",
+    "spec.tsx": "_test",
+    "spec.mjs": "_test",
+    "test.dart": "_test",
+    "test.py": "_test",
+    "url": "_link",
+    "webloc": "_link",
+    "lnk": "_link",
+    "torrent": "_torrent",
+    "ics": "_calendar",
+    "vcf": "_contact",
+    "eml": "_mail",
+    "msg": "_mail",
+    "mbox": "_mail",
+    "gpx": "_location",
+    "kml": "_location",
+    "kmz": "_location",
+    "geojson": "_location",
+    "tmp": "_temp",
+    "temp": "_temp",
+    "cache": "_temp",
+    "swp": "_temp",
+    "swo": "_temp",
+    "bak": "_backup",
+    "old": "_backup",
+    "orig": "_backup",
+    "backup": "_backup",
+    "graphifyrc": "_graphify",
+    "graphifyignore": "_graphify",
+    "graphify_root": "_graphify",
+    "graphify_version": "_graphify",
+    "code-workspace": "_vscode",
+    "code-snippets": "_vscode",
+    "vscodeignore": "_vscode",
+    "mk": "_makefile",
+    "mak": "_makefile",
+    "cmake": "_makefile",
+    "ninja": "_makefile",
+    "npmrc": "_nodejs",
+    "nvmrc": "_nodejs",
+    "npmignore": "_nodejs",
+    "node-version": "_nodejs",
+    "eslintrc": "_lint",
+    "eslintignore": "_lint",
+    "pylintrc": "_lint",
+    "flake8": "_lint",
+    "stylelintrc": "_lint",
+    "hintrc": "_lint",
+    "prettierrc": "_format",
+    "prettierignore": "_format",
+    "clang-format": "_format",
+    "swiftformat": "_format",
+    "tool-versions": "_version",
+    "swift-version": "_version",
+    "ruby-version": "_version",
+    "java-version": "_version",
+    "python-version": "_version",
+    "xcode-version": "_version"
+  },
+  "fileNames": {
+    "readme": "_readme",
+    "readme.md": "_readme",
+    "readme.txt": "_readme",
+    "readme.rst": "_readme",
+    "license": "_license",
+    "license.txt": "_license",
+    "license.md": "_license",
+    "licence": "_license",
+    "licence.txt": "_license",
+    "licence.md": "_license",
+    "copying": "_license",
+    "copying.txt": "_license",
+    "license-mit": "_license",
+    "license-apache": "_license",
+    "unlicense": "_license",
+    "copyright": "_license",
+    "eula.txt": "_license",
+    "patents": "_license",
+    "notice": "_notice",
+    "notice.txt": "_notice",
+    "notice.md": "_notice",
+    "third_party_notices": "_notice",
+    "third-party-notices.txt": "_notice",
+    "thirdpartynotices.txt": "_notice",
+    "changelog": "_changelog",
+    "changelog.md": "_changelog",
+    "changelog.txt": "_changelog",
+    "changes": "_changelog",
+    "changes.md": "_changelog",
+    "history.md": "_changelog",
+    "releases.md": "_changelog",
+    "release_notes.md": "_changelog",
+    "news": "_changelog",
+    "news.md": "_changelog",
+    "todo": "_todo",
+    "todo.md": "_todo",
+    "todo.txt": "_todo",
+    "tasks.md": "_todo",
+    "roadmap.md": "_roadmap",
+    "contributing": "_contributing",
+    "contributing.md": "_contributing",
+    "code_of_conduct.md": "_contributing",
+    "governance.md": "_contributing",
+    "support.md": "_contributing",
+    "authors": "_authors",
+    "authors.md": "_authors",
+    "authors.txt": "_authors",
+    "contributors": "_authors",
+    "contributors.md": "_authors",
+    "maintainers": "_authors",
+    "codeowners": "_authors",
+    "humans.txt": "_authors",
+    "credits": "_authors",
+    "credits.md": "_authors",
+    "security": "_security",
+    "security.md": "_security",
+    "security.txt": "_security",
+    "agents.md": "_agent",
+    "agent.md": "_agent",
+    "claude.md": "_agent",
+    "claude.local.md": "_agent",
+    "gemini.md": "_agent",
+    ".cursorrules": "_agent",
+    ".windsurfrules": "_agent",
+    ".clinerules": "_agent",
+    "copilot-instructions.md": "_agent",
+    "llms.txt": "_agent",
+    "llms-full.txt": "_agent",
+    ".claudeignore": "_agent",
+    ".cursorignore": "_agent",
+    ".geminiignore": "_agent",
+    "skill.md": "_skill",
+    ".mcp.json": "_mcp",
+    "mcp.json": "_mcp",
+    "spec.md": "_spec",
+    "plan.md": "_spec",
+    "constitution.md": "_spec",
+    "checklist.md": "_spec",
+    "user_rejected_spec.md": "_spec",
+    "memory.md": "_memory",
+    "reflexion_memory_log.md": "_memory",
+    "symbolic_memory_graph.md": "_memory",
+    "graph_report.md": "_graphify",
+    "code_graph_wiki.md": "_graphify",
+    "dockerfile": "_docker",
+    "containerfile": "_docker",
+    "docker-compose.yml": "_docker",
+    "docker-compose.yaml": "_docker",
+    "docker-compose.override.yml": "_docker",
+    "compose.yml": "_docker",
+    "compose.yaml": "_docker",
+    "makefile": "_makefile",
+    "gnumakefile": "_makefile",
+    "cmakelists.txt": "_makefile",
+    "justfile": "_makefile",
+    "taskfile.yml": "_makefile",
+    "rakefile": "_makefile",
+    "meson.build": "_makefile",
+    "build": "_makefile",
+    "build.bazel": "_makefile",
+    "workspace": "_makefile",
+    "sconstruct": "_makefile",
+    "package.json": "_nodejs",
+    "package-lock.json": "_lock",
+    "yarn.lock": "_lock",
+    "pnpm-lock.yaml": "_lock",
+    "package.resolved": "_lock",
+    "podfile.lock": "_lock",
+    "gemfile.lock": "_lock",
+    "composer.lock": "_lock",
+    "cargo.lock": "_lock",
+    "poetry.lock": "_lock",
+    "pipfile.lock": "_lock",
+    "uv.lock": "_lock",
+    "pubspec.lock": "_lock",
+    "flake.lock": "_lock",
+    "packages.lock.json": "_lock",
+    "gradle.lockfile": "_lock",
+    "go.sum": "_lock",
+    "mix.lock": "_lock",
+    "brewfile.lock.json": "_lock",
+    "tsconfig.json": "_tsconfig",
+    "jsconfig.json": "_tsconfig",
+    "tsconfig.base.json": "_tsconfig",
+    "tsconfig.build.json": "_tsconfig",
+    "tsconfig.app.json": "_tsconfig",
+    "tsconfig.node.json": "_tsconfig",
+    ".eslintrc.js": "_lint",
+    ".eslintrc.cjs": "_lint",
+    ".eslintrc.json": "_lint",
+    ".eslintrc.yml": "_lint",
+    "eslint.config.js": "_lint",
+    "eslint.config.mjs": "_lint",
+    "eslint.config.ts": "_lint",
+    ".swiftlint.yml": "_lint",
+    ".markdownlint.json": "_lint",
+    ".markdownlint.yaml": "_lint",
+    "ruff.toml": "_lint",
+    ".rubocop.yml": "_lint",
+    "analysis_options.yaml": "_lint",
+    "detekt.yml": "_lint",
+    "biome.json": "_lint",
+    ".clang-tidy": "_lint",
+    "phpstan.neon": "_lint",
+    "phpcs.xml": "_lint",
+    ".prettierrc.json": "_format",
+    ".prettierrc.js": "_format",
+    ".prettierrc.yml": "_format",
+    "prettier.config.js": "_format",
+    ".swift-format": "_format",
+    "rustfmt.toml": "_format",
+    ".rustfmt.toml": "_format",
+    ".style.yapf": "_format",
+    ".env.local": "_env",
+    ".env.development": "_env",
+    ".env.production": "_env",
+    ".env.test": "_env",
+    ".env.example": "_env",
+    ".env.sample": "_env",
+    ".env.staging": "_env",
+    "package.swift": "_swift-package",
+    "requirements.txt": "_python-misc",
+    "requirements-dev.txt": "_python-misc",
+    "pyproject.toml": "_python-misc",
+    "pipfile": "_python-misc",
+    "setup.py": "_python-misc",
+    "setup.cfg": "_python-misc",
+    "tox.ini": "_python-misc",
+    "manifest.in": "_python-misc",
+    "conftest.py": "_python-misc",
+    "pytest.ini": "_python-misc",
+    "environment.yml": "_python-misc",
+    "pubspec.yaml": "_dart-misc",
+    "pubspec_overrides.yaml": "_dart-misc",
+    ".metadata": "_dart-misc",
+    ".flutter-plugins": "_dart-misc",
+    ".flutter-plugins-dependencies": "_dart-misc",
+    "l10n.yaml": "_dart-misc",
+    "build.gradle.kts": "_gradle",
+    "settings.gradle.kts": "_gradle",
+    "gradle.properties": "_gradle",
+    "gradlew": "_gradle",
+    "gradlew.bat": "_gradle",
+    "gradle-wrapper.properties": "_gradle",
+    "gradle-wrapper.jar": "_gradle",
+    "libs.versions.toml": "_gradle",
+    "local.properties": "_gradle",
+    "pom.xml": "_gradle",
+    "mvnw": "_gradle",
+    "mvnw.cmd": "_gradle",
+    "cargo.toml": "_rust-misc",
+    "rust-toolchain": "_rust-misc",
+    "rust-toolchain.toml": "_rust-misc",
+    "go.mod": "_go-misc",
+    "go.work": "_go-misc",
+    "gemfile": "_ruby",
+    "podfile": "_ruby",
+    "fastfile": "_ruby",
+    "appfile": "_ruby",
+    "vagrantfile": "_ruby",
+    "guardfile": "_ruby",
+    "dangerfile": "_ruby",
+    "composer.json": "_php-misc",
+    "phpunit.xml": "_php-misc",
+    "phpunit.xml.dist": "_php-misc",
+    "androidmanifest.xml": "_android",
+    "proguard-rules.pro": "_android",
+    "directory.build.props": "_visualstudio",
+    "directory.packages.props": "_visualstudio",
+    "nuget.config": "_visualstudio",
+    "global.json": "_visualstudio",
+    "launchsettings.json": "_settings",
+    "appsettings.json": "_settings",
+    "appsettings.development.json": "_settings",
+    "procfile": "_settings",
+    ".tmux.conf": "_settings",
+    ".vimrc": "_settings",
+    ".wgetrc": "_settings",
+    ".curlrc": "_settings",
+    ".inputrc": "_settings",
+    "settings.json": "_vscode",
+    "launch.json": "_vscode",
+    "tasks.json": "_vscode",
+    "extensions.json": "_vscode",
+    "keybindings.json": "_vscode",
+    ".gitlab-ci.yml": "_ci",
+    "jenkinsfile": "_ci",
+    "azure-pipelines.yml": "_ci",
+    ".travis.yml": "_ci",
+    "bitbucket-pipelines.yml": "_ci",
+    ".drone.yml": "_ci",
+    "appveyor.yml": "_ci",
+    "codemagic.yaml": "_ci",
+    "cloudbuild.yaml": "_ci",
+    "dependabot.yml": "_ci",
+    "renovate.json": "_ci",
+    "vercel.json": "_cloud",
+    "netlify.toml": "_cloud",
+    "firebase.json": "_cloud",
+    ".firebaserc": "_cloud",
+    "wrangler.toml": "_cloud",
+    "fly.toml": "_cloud",
+    "render.yaml": "_cloud",
+    "app.yaml": "_cloud",
+    "serverless.yml": "_cloud",
+    "robots.txt": "_robots",
+    "sitemap.xml": "_sitemap",
+    "favicon.ico": "_favicon",
+    "favicon.png": "_favicon",
+    "favicon.svg": "_favicon",
+    ".ds_store": "_system",
+    "thumbs.db": "_system",
+    "desktop.ini": "_system",
+    ".localized": "_system",
+    "known_hosts": "_key",
+    "authorized_keys": "_key",
+    "id_rsa": "_key",
+    "id_ed25519": "_key",
+    "id_rsa.pub": "_key",
+    "id_ed25519.pub": "_key",
+    "release.sh": "_release",
+    "package.sh": "_release",
+    "build_app.sh": "_release",
+    "deploy.sh": "_release",
+    "publish.sh": "_release",
+    "install.sh": "_release",
+    "yayimla.command": "_release",
+    "paketle.command": "_release",
+    "version": "_version",
+    "version.txt": "_version",
+    ".version": "_version",
+    "brewfile": "_brew",
+    "postinstall": "_shell",
+    "preinstall": "_shell",
+    "postflight": "_shell",
+    "preflight": "_shell",
+    "coderesources": "_signature",
+    "sha256sums": "_checksum",
+    "sha512sums": "_checksum",
+    "md5sums": "_checksum",
+    "palettes.json": "_palette",
+    "theme.json": "_palette",
+    ".git-blame-ignore-revs": "_git",
+    "info.plist": "_plist"
+  },
+  "folderNames": {
+    "src": "_folder-src",
+    "source": "_folder-src",
+    "sources": "_folder-src",
+    "srcs": "_folder-src",
+    "lib": "_folder-lib",
+    "libs": "_folder-lib",
+    "library": "_folder-lib",
+    "libraries": "_folder-lib",
+    "vendor": "_folder-lib",
+    "vendors": "_folder-lib",
+    "third_party": "_folder-lib",
+    "thirdparty": "_folder-lib",
+    "external": "_folder-lib",
+    "deps": "_folder-lib",
+    "dependencies": "_folder-lib",
+    "packages": "_folder-packages",
+    "pkg": "_folder-packages",
+    "package": "_folder-packages",
+    "node_modules": "_folder-packages",
+    "bower_components": "_folder-packages",
+    ".pub-cache": "_folder-packages",
+    "pods": "_folder-packages",
+    "carthage": "_folder-packages",
+    "test": "_folder-test",
+    "tests": "_folder-test",
+    "__tests__": "_folder-test",
+    "spec": "_folder-test",
+    "specs": "_folder-test",
+    "uitests": "_folder-test",
+    "unittests": "_folder-test",
+    "e2e": "_folder-test",
+    "integration": "_folder-test",
+    "testing": "_folder-test",
+    "testdata": "_folder-test",
+    "docs": "_folder-docs",
+    "doc": "_folder-docs",
+    "documentation": "_folder-docs",
+    "wiki": "_folder-docs",
+    "guides": "_folder-docs",
+    "manual": "_folder-docs",
+    "references": "_folder-docs",
+    "scripts": "_folder-scripts",
+    "script": "_folder-scripts",
+    "bin": "_folder-scripts",
+    "tools": "_folder-scripts",
+    "tool": "_folder-scripts",
+    "tooling": "_folder-scripts",
+    "cmd": "_folder-scripts",
+    "cli": "_folder-scripts",
+    "commands": "_folder-scripts",
+    "build": "_folder-build",
+    "dist": "_folder-build",
+    "out": "_folder-build",
+    "output": "_folder-build",
+    "target": "_folder-build",
+    "obj": "_folder-build",
+    ".build": "_folder-build",
+    "deriveddata": "_folder-build",
+    "artifacts": "_folder-build",
+    "publish": "_folder-build",
+    ".next": "_folder-build",
+    ".nuxt": "_folder-build",
+    ".output": "_folder-build",
+    "config": "_folder-config",
+    "configs": "_folder-config",
+    "configuration": "_folder-config",
+    "settings": "_folder-config",
+    "conf": "_folder-config",
+    ".config": "_folder-config",
+    "etc": "_folder-config",
+    "preferences": "_folder-config",
+    "properties": "_folder-config",
+    "assets": "_folder-assets",
+    "resources": "_folder-assets",
+    "res": "_folder-assets",
+    "static": "_folder-assets",
+    "public": "_folder-assets",
+    "media": "_folder-assets",
+    "assets.xcassets": "_folder-assets",
+    "images": "_folder-images",
+    "img": "_folder-images",
+    "imgs": "_folder-images",
+    "icons": "_folder-images",
+    "icon": "_folder-images",
+    "screenshots": "_folder-images",
+    "pictures": "_folder-images",
+    "photos": "_folder-images",
+    "art": "_folder-images",
+    "logos": "_folder-images",
+    "documenticons": "_folder-images",
+    "appicon.appiconset": "_folder-images",
+    "drawable": "_folder-images",
+    "drawable-mdpi": "_folder-images",
+    "drawable-hdpi": "_folder-images",
+    "drawable-xhdpi": "_folder-images",
+    "drawable-xxhdpi": "_folder-images",
+    "drawable-xxxhdpi": "_folder-images",
+    "mipmap-mdpi": "_folder-images",
+    "mipmap-hdpi": "_folder-images",
+    "mipmap-xhdpi": "_folder-images",
+    "mipmap-xxhdpi": "_folder-images",
+    "mipmap-xxxhdpi": "_folder-images",
+    "mipmap-anydpi-v26": "_folder-images",
+    "fonts": "_folder-fonts",
+    "font": "_folder-fonts",
+    "audio": "_folder-audio",
+    "sounds": "_folder-audio",
+    "sound": "_folder-audio",
+    "music": "_folder-audio",
+    "sfx": "_folder-audio",
+    "video": "_folder-video",
+    "videos": "_folder-video",
+    "movies": "_folder-video",
+    ".git": "_folder-git",
+    ".github": "_folder-github",
+    ".gitlab": "_folder-github",
+    ".gitea": "_folder-github",
+    ".forgejo": "_folder-github",
+    "workflows": "_folder-workflows",
+    "ci": "_folder-workflows",
+    ".circleci": "_folder-workflows",
+    ".buildkite": "_folder-workflows",
+    "pipelines": "_folder-workflows",
+    ".vscode": "_folder-vscode",
+    ".vscode-test": "_folder-vscode",
+    ".idea": "_folder-vscode",
+    ".zed": "_folder-vscode",
+    ".fleet": "_folder-vscode",
+    ".agents": "_folder-agents",
+    "agents": "_folder-agents",
+    ".claude": "_folder-agents",
+    ".gemini": "_folder-agents",
+    ".cursor": "_folder-agents",
+    ".codex": "_folder-agents",
+    ".copilot": "_folder-agents",
+    ".windsurf": "_folder-agents",
+    ".cline": "_folder-agents",
+    ".opencode": "_folder-agents",
+    ".aider": "_folder-agents",
+    "skills": "_folder-skills",
+    "skill": "_folder-skills",
+    "rules": "_folder-rules",
+    "policies": "_folder-rules",
+    "policy": "_folder-rules",
+    "context": "_folder-context",
+    "contexts": "_folder-context",
+    "prompts": "_folder-prompts",
+    "prompt": "_folder-prompts",
+    "instructions": "_folder-prompts",
+    ".specify": "_folder-specs",
+    "specifications": "_folder-specs",
+    "plans": "_folder-specs",
+    "memory": "_folder-memory",
+    "memories": "_folder-memory",
+    "templates": "_folder-templates",
+    "template": "_folder-templates",
+    "presets": "_folder-templates",
+    "scaffolds": "_folder-templates",
+    "snippets": "_folder-templates",
+    "graphify-out": "_folder-graphify",
+    "graphify": "_folder-graphify",
+    "graph": "_folder-graphify",
+    "graphs": "_folder-graphify",
+    "cache": "_folder-cache",
+    ".cache": "_folder-cache",
+    "__pycache__": "_folder-cache",
+    ".pytest_cache": "_folder-cache",
+    ".mypy_cache": "_folder-cache",
+    ".ruff_cache": "_folder-cache",
+    ".gradle": "_folder-cache",
+    ".kotlin": "_folder-cache",
+    ".dart_tool": "_folder-cache",
+    "tmp": "_folder-cache",
+    "temp": "_folder-cache",
+    ".tmp": "_folder-cache",
+    ".temp": "_folder-cache",
+    ".venv": "_folder-venv",
+    "venv": "_folder-venv",
+    "env": "_folder-venv",
+    ".env": "_folder-venv",
+    "virtualenv": "_folder-venv",
+    "site-packages": "_folder-venv",
+    "views": "_folder-views",
+    "view": "_folder-views",
+    "screens": "_folder-views",
+    "screen": "_folder-views",
+    "pages": "_folder-views",
+    "page": "_folder-views",
+    "layouts": "_folder-views",
+    "layout": "_folder-views",
+    "ui": "_folder-views",
+    "components": "_folder-components",
+    "component": "_folder-components",
+    "widgets": "_folder-components",
+    "widget": "_folder-components",
+    "controls": "_folder-components",
+    "elements": "_folder-components",
+    "models": "_folder-models",
+    "model": "_folder-models",
+    "entities": "_folder-models",
+    "entity": "_folder-models",
+    "domain": "_folder-models",
+    "types": "_folder-models",
+    "schemas": "_folder-models",
+    "schema": "_folder-models",
+    "dto": "_folder-models",
+    "services": "_folder-services",
+    "service": "_folder-services",
+    "api": "_folder-services",
+    "apis": "_folder-services",
+    "network": "_folder-services",
+    "networking": "_folder-services",
+    "providers": "_folder-services",
+    "repositories": "_folder-services",
+    "controllers": "_folder-controllers",
+    "controller": "_folder-controllers",
+    "handlers": "_folder-controllers",
+    "viewmodels": "_folder-controllers",
+    "viewmodel": "_folder-controllers",
+    "managers": "_folder-controllers",
+    "presenters": "_folder-controllers",
+    "utils": "_folder-utils",
+    "util": "_folder-utils",
+    "utilities": "_folder-utils",
+    "helpers": "_folder-utils",
+    "helper": "_folder-utils",
+    "common": "_folder-utils",
+    "shared": "_folder-utils",
+    "support": "_folder-utils",
+    "core": "_folder-utils",
+    "extensions": "_folder-utils",
+    "hooks": "_folder-hooks",
+    "hook": "_folder-hooks",
+    ".husky": "_folder-hooks",
+    "middleware": "_folder-hooks",
+    "middlewares": "_folder-hooks",
+    "interceptors": "_folder-hooks",
+    "routes": "_folder-routes",
+    "router": "_folder-routes",
+    "routing": "_folder-routes",
+    "navigation": "_folder-routes",
+    "store": "_folder-store",
+    "stores": "_folder-store",
+    "state": "_folder-store",
+    "redux": "_folder-store",
+    "bloc": "_folder-store",
+    "blocs": "_folder-store",
+    "data": "_folder-data",
+    "database": "_folder-data",
+    "db": "_folder-data",
+    "migrations": "_folder-data",
+    "sql": "_folder-data",
+    "storage": "_folder-data",
+    "fixtures": "_folder-data",
+    "seeds": "_folder-data",
+    "seeders": "_folder-data",
+    "localization": "_folder-i18n",
+    "localizations": "_folder-i18n",
+    "l10n": "_folder-i18n",
+    "i18n": "_folder-i18n",
+    "locales": "_folder-i18n",
+    "locale": "_folder-i18n",
+    "lang": "_folder-i18n",
+    "languages": "_folder-i18n",
+    "translations": "_folder-i18n",
+    "en.lproj": "_folder-i18n",
+    "tr.lproj": "_folder-i18n",
+    "ro.lproj": "_folder-i18n",
+    "de.lproj": "_folder-i18n",
+    "fr.lproj": "_folder-i18n",
+    "es.lproj": "_folder-i18n",
+    "it.lproj": "_folder-i18n",
+    "base.lproj": "_folder-i18n",
+    "da.lproj": "_folder-i18n",
+    "sv.lproj": "_folder-i18n",
+    "ko.lproj": "_folder-i18n",
+    "no.lproj": "_folder-i18n",
+    "fi.lproj": "_folder-i18n",
+    "nl.lproj": "_folder-i18n",
+    "pt.lproj": "_folder-i18n",
+    "ja.lproj": "_folder-i18n",
+    "ru.lproj": "_folder-i18n",
+    "pl.lproj": "_folder-i18n",
+    "ar.lproj": "_folder-i18n",
+    "el.lproj": "_folder-i18n",
+    "hu.lproj": "_folder-i18n",
+    "cs.lproj": "_folder-i18n",
+    "uk.lproj": "_folder-i18n",
+    "zh_cn.lproj": "_folder-i18n",
+    "zh_tw.lproj": "_folder-i18n",
+    "zh-hans.lproj": "_folder-i18n",
+    "zh-hant.lproj": "_folder-i18n",
+    "pt-br.lproj": "_folder-i18n",
+    "en-us": "_folder-i18n",
+    "tr-tr": "_folder-i18n",
+    "values-tr": "_folder-i18n",
+    "values-ro": "_folder-i18n",
+    "values-de": "_folder-i18n",
+    "values-en": "_folder-i18n",
+    "android": "_folder-mobile",
+    "ios": "_folder-mobile",
+    "mobile": "_folder-mobile",
+    "harmonyos": "_folder-mobile",
+    "ohos": "_folder-mobile",
+    "flutter": "_folder-mobile",
+    "runner": "_folder-mobile",
+    "macos": "_folder-desktop",
+    "windows": "_folder-desktop",
+    "linux": "_folder-desktop",
+    "desktop": "_folder-desktop",
+    "apple": "_folder-desktop",
+    "darwin": "_folder-desktop",
+    "web": "_folder-web",
+    "www": "_folder-web",
+    "site": "_folder-web",
+    "public_html": "_folder-web",
+    "wwwroot": "_folder-web",
+    "website": "_folder-web",
+    "wp-content": "_folder-web",
+    "wp-admin": "_folder-web",
+    "wp-includes": "_folder-web",
+    "secrets": "_folder-secure",
+    ".secrets": "_folder-secure",
+    "keys": "_folder-secure",
+    "certs": "_folder-secure",
+    "certificates": "_folder-secure",
+    "private": "_folder-secure",
+    ".ssh": "_folder-secure",
+    "security": "_folder-secure",
+    "auth": "_folder-secure",
+    "credentials": "_folder-secure",
+    "logs": "_folder-logs",
+    "log": "_folder-logs",
+    "examples": "_folder-examples",
+    "example": "_folder-examples",
+    "samples": "_folder-examples",
+    "sample": "_folder-examples",
+    "demo": "_folder-examples",
+    "demos": "_folder-examples",
+    "showcase": "_folder-examples",
+    "packaging": "_folder-release",
+    "installer": "_folder-release",
+    "deploy": "_folder-release",
+    "deployment": "_folder-release",
+    "release": "_folder-release",
+    "releases": "_folder-release",
+    "distribution": "_folder-release",
+    "docker": "_folder-docker",
+    ".docker": "_folder-docker",
+    "containers": "_folder-docker",
+    ".devcontainer": "_folder-docker",
+    "k8s": "_folder-docker",
+    "kubernetes": "_folder-docker",
+    "helm": "_folder-docker",
+    "charts": "_folder-docker",
+    "terraform": "_folder-infra",
+    "infra": "_folder-infra",
+    "infrastructure": "_folder-infra",
+    "server": "_folder-infra",
+    "servers": "_folder-infra",
+    "backend": "_folder-infra",
+    "client": "_folder-client",
+    "clients": "_folder-client",
+    "frontend": "_folder-client",
+    "front": "_folder-client",
+    "app": "_folder-client",
+    "apps": "_folder-client",
+    "application": "_folder-client",
+    "download": "_folder-download",
+    "downloads": "_folder-download",
+    "backup": "_folder-archive",
+    "backups": "_folder-archive",
+    "archive": "_folder-archive",
+    "archived": "_folder-archive",
+    "old": "_folder-archive",
+    "legacy": "_folder-archive",
+    "deprecated": "_folder-archive",
+    "attic": "_folder-archive",
+    "include": "_folder-include",
+    "includes": "_folder-include",
+    "inc": "_folder-include",
+    "headers": "_folder-include",
+    "plugins": "_folder-plugins",
+    "plugin": "_folder-plugins",
+    "addons": "_folder-plugins",
+    "modules": "_folder-plugins",
+    "mods": "_folder-plugins",
+    "themes": "_folder-themes",
+    "theme": "_folder-themes",
+    "styles": "_folder-themes",
+    "style": "_folder-themes",
+    "css": "_folder-themes",
+    "scss": "_folder-themes",
+    "sass": "_folder-themes",
+    "stylesheets": "_folder-themes",
+    "vscode-themes": "_folder-themes",
+    "icon_themes": "_folder-themes",
+    "tasks": "_folder-tasks",
+    "jobs": "_folder-tasks",
+    "cron": "_folder-tasks",
+    "schedules": "_folder-tasks",
+    "queue": "_folder-tasks",
+    "queues": "_folder-tasks",
+    "mock": "_folder-mocks",
+    "mocks": "_folder-mocks",
+    "__mocks__": "_folder-mocks",
+    "stubs": "_folder-mocks",
+    "fakes": "_folder-mocks",
+    "benchmark": "_folder-benchmark",
+    "benchmarks": "_folder-benchmark",
+    "perf": "_folder-benchmark",
+    "performance": "_folder-benchmark",
+    "profiling": "_folder-benchmark",
+    "reports": "_folder-reports",
+    "report": "_folder-reports",
+    "analytics": "_folder-reports",
+    "metrics": "_folder-reports",
+    "stats": "_folder-reports",
+    "coverage": "_folder-reports",
+    "notebooks": "_folder-notebooks",
+    "notebook": "_folder-notebooks",
+    "drivers": "_folder-drivers",
+    "driver": "_folder-drivers",
+    "firmware": "_folder-drivers",
+    "hardware": "_folder-drivers",
+    "kernel": "_folder-drivers",
+    "patch": "_folder-patches",
+    "patches": "_folder-patches",
+    "diffs": "_folder-patches",
+    "upstream-check": "_folder-patches",
+    "sessions": "_folder-sessions",
+    "history": "_folder-sessions",
+    "admin": "_folder-users",
+    "user": "_folder-users",
+    "users": "_folder-users",
+    "account": "_folder-users",
+    "accounts": "_folder-users",
+    "profile": "_folder-users",
+    "profiles": "_folder-users",
+    "members": "_folder-users",
+    "people": "_folder-users",
+    "team": "_folder-users",
+    "mail": "_folder-mail",
+    "email": "_folder-mail",
+    "emails": "_folder-mail",
+    "messages": "_folder-mail",
+    "notifications": "_folder-mail",
+    "dev": "_folder-debug",
+    "development": "_folder-debug",
+    "debug": "_folder-debug",
+    "experimental": "_folder-experimental",
+    "experiments": "_folder-experimental",
+    "sandbox": "_folder-experimental",
+    "lab": "_folder-experimental",
+    "labs": "_folder-experimental",
+    "research": "_folder-experimental",
+    "poc": "_folder-experimental",
+    "prototypes": "_folder-experimental",
+    "scratch": "_folder-experimental",
+    "playground": "_folder-experimental",
+    "main": "_folder-home",
+    "home": "_folder-home",
+    "root": "_folder-home",
+    "gradle": "_folder-gradle",
+    "wrapper": "_folder-gradle",
+    "buildsrc": "_folder-gradle",
+    "xcshareddata": "_folder-xcode",
+    "xcschemes": "_folder-xcode",
+    "xcuserdata": "_folder-xcode",
+    "project.xcworkspace": "_folder-xcode",
+    ".swiftpm": "_folder-xcode",
+    "swiftpm": "_folder-xcode",
+    "xcode": "_folder-xcode",
+    "java": "_folder-languages",
+    "kotlin": "_folder-languages",
+    "swift": "_folder-languages",
+    "js": "_folder-languages",
+    "ts": "_folder-languages",
+    "python": "_folder-languages",
+    "php": "_folder-languages",
+    "dart": "_folder-languages",
+    "go": "_folder-languages",
+    "rust": "_folder-languages",
+    "csharp": "_folder-languages",
+    "cpp": "_folder-languages",
+    "update": "_folder-update",
+    "updates": "_folder-update",
+    "updater": "_folder-update"
+  },
+  "folderNamesExpanded": {
+    "src": "_folder-src-open",
+    "source": "_folder-src-open",
+    "sources": "_folder-src-open",
+    "srcs": "_folder-src-open",
+    "lib": "_folder-lib-open",
+    "libs": "_folder-lib-open",
+    "library": "_folder-lib-open",
+    "libraries": "_folder-lib-open",
+    "vendor": "_folder-lib-open",
+    "vendors": "_folder-lib-open",
+    "third_party": "_folder-lib-open",
+    "thirdparty": "_folder-lib-open",
+    "external": "_folder-lib-open",
+    "deps": "_folder-lib-open",
+    "dependencies": "_folder-lib-open",
+    "packages": "_folder-packages-open",
+    "pkg": "_folder-packages-open",
+    "package": "_folder-packages-open",
+    "node_modules": "_folder-packages-open",
+    "bower_components": "_folder-packages-open",
+    ".pub-cache": "_folder-packages-open",
+    "pods": "_folder-packages-open",
+    "carthage": "_folder-packages-open",
+    "test": "_folder-test-open",
+    "tests": "_folder-test-open",
+    "__tests__": "_folder-test-open",
+    "spec": "_folder-test-open",
+    "specs": "_folder-test-open",
+    "uitests": "_folder-test-open",
+    "unittests": "_folder-test-open",
+    "e2e": "_folder-test-open",
+    "integration": "_folder-test-open",
+    "testing": "_folder-test-open",
+    "testdata": "_folder-test-open",
+    "docs": "_folder-docs-open",
+    "doc": "_folder-docs-open",
+    "documentation": "_folder-docs-open",
+    "wiki": "_folder-docs-open",
+    "guides": "_folder-docs-open",
+    "manual": "_folder-docs-open",
+    "references": "_folder-docs-open",
+    "scripts": "_folder-scripts-open",
+    "script": "_folder-scripts-open",
+    "bin": "_folder-scripts-open",
+    "tools": "_folder-scripts-open",
+    "tool": "_folder-scripts-open",
+    "tooling": "_folder-scripts-open",
+    "cmd": "_folder-scripts-open",
+    "cli": "_folder-scripts-open",
+    "commands": "_folder-scripts-open",
+    "build": "_folder-build-open",
+    "dist": "_folder-build-open",
+    "out": "_folder-build-open",
+    "output": "_folder-build-open",
+    "target": "_folder-build-open",
+    "obj": "_folder-build-open",
+    ".build": "_folder-build-open",
+    "deriveddata": "_folder-build-open",
+    "artifacts": "_folder-build-open",
+    "publish": "_folder-build-open",
+    ".next": "_folder-build-open",
+    ".nuxt": "_folder-build-open",
+    ".output": "_folder-build-open",
+    "config": "_folder-config-open",
+    "configs": "_folder-config-open",
+    "configuration": "_folder-config-open",
+    "settings": "_folder-config-open",
+    "conf": "_folder-config-open",
+    ".config": "_folder-config-open",
+    "etc": "_folder-config-open",
+    "preferences": "_folder-config-open",
+    "properties": "_folder-config-open",
+    "assets": "_folder-assets-open",
+    "resources": "_folder-assets-open",
+    "res": "_folder-assets-open",
+    "static": "_folder-assets-open",
+    "public": "_folder-assets-open",
+    "media": "_folder-assets-open",
+    "assets.xcassets": "_folder-assets-open",
+    "images": "_folder-images-open",
+    "img": "_folder-images-open",
+    "imgs": "_folder-images-open",
+    "icons": "_folder-images-open",
+    "icon": "_folder-images-open",
+    "screenshots": "_folder-images-open",
+    "pictures": "_folder-images-open",
+    "photos": "_folder-images-open",
+    "art": "_folder-images-open",
+    "logos": "_folder-images-open",
+    "documenticons": "_folder-images-open",
+    "appicon.appiconset": "_folder-images-open",
+    "drawable": "_folder-images-open",
+    "drawable-mdpi": "_folder-images-open",
+    "drawable-hdpi": "_folder-images-open",
+    "drawable-xhdpi": "_folder-images-open",
+    "drawable-xxhdpi": "_folder-images-open",
+    "drawable-xxxhdpi": "_folder-images-open",
+    "mipmap-mdpi": "_folder-images-open",
+    "mipmap-hdpi": "_folder-images-open",
+    "mipmap-xhdpi": "_folder-images-open",
+    "mipmap-xxhdpi": "_folder-images-open",
+    "mipmap-xxxhdpi": "_folder-images-open",
+    "mipmap-anydpi-v26": "_folder-images-open",
+    "fonts": "_folder-fonts-open",
+    "font": "_folder-fonts-open",
+    "audio": "_folder-audio-open",
+    "sounds": "_folder-audio-open",
+    "sound": "_folder-audio-open",
+    "music": "_folder-audio-open",
+    "sfx": "_folder-audio-open",
+    "video": "_folder-video-open",
+    "videos": "_folder-video-open",
+    "movies": "_folder-video-open",
+    ".git": "_folder-git-open",
+    ".github": "_folder-github-open",
+    ".gitlab": "_folder-github-open",
+    ".gitea": "_folder-github-open",
+    ".forgejo": "_folder-github-open",
+    "workflows": "_folder-workflows-open",
+    "ci": "_folder-workflows-open",
+    ".circleci": "_folder-workflows-open",
+    ".buildkite": "_folder-workflows-open",
+    "pipelines": "_folder-workflows-open",
+    ".vscode": "_folder-vscode-open",
+    ".vscode-test": "_folder-vscode-open",
+    ".idea": "_folder-vscode-open",
+    ".zed": "_folder-vscode-open",
+    ".fleet": "_folder-vscode-open",
+    ".agents": "_folder-agents-open",
+    "agents": "_folder-agents-open",
+    ".claude": "_folder-agents-open",
+    ".gemini": "_folder-agents-open",
+    ".cursor": "_folder-agents-open",
+    ".codex": "_folder-agents-open",
+    ".copilot": "_folder-agents-open",
+    ".windsurf": "_folder-agents-open",
+    ".cline": "_folder-agents-open",
+    ".opencode": "_folder-agents-open",
+    ".aider": "_folder-agents-open",
+    "skills": "_folder-skills-open",
+    "skill": "_folder-skills-open",
+    "rules": "_folder-rules-open",
+    "policies": "_folder-rules-open",
+    "policy": "_folder-rules-open",
+    "context": "_folder-context-open",
+    "contexts": "_folder-context-open",
+    "prompts": "_folder-prompts-open",
+    "prompt": "_folder-prompts-open",
+    "instructions": "_folder-prompts-open",
+    ".specify": "_folder-specs-open",
+    "specifications": "_folder-specs-open",
+    "plans": "_folder-specs-open",
+    "memory": "_folder-memory-open",
+    "memories": "_folder-memory-open",
+    "templates": "_folder-templates-open",
+    "template": "_folder-templates-open",
+    "presets": "_folder-templates-open",
+    "scaffolds": "_folder-templates-open",
+    "snippets": "_folder-templates-open",
+    "graphify-out": "_folder-graphify-open",
+    "graphify": "_folder-graphify-open",
+    "graph": "_folder-graphify-open",
+    "graphs": "_folder-graphify-open",
+    "cache": "_folder-cache-open",
+    ".cache": "_folder-cache-open",
+    "__pycache__": "_folder-cache-open",
+    ".pytest_cache": "_folder-cache-open",
+    ".mypy_cache": "_folder-cache-open",
+    ".ruff_cache": "_folder-cache-open",
+    ".gradle": "_folder-cache-open",
+    ".kotlin": "_folder-cache-open",
+    ".dart_tool": "_folder-cache-open",
+    "tmp": "_folder-cache-open",
+    "temp": "_folder-cache-open",
+    ".tmp": "_folder-cache-open",
+    ".temp": "_folder-cache-open",
+    ".venv": "_folder-venv-open",
+    "venv": "_folder-venv-open",
+    "env": "_folder-venv-open",
+    ".env": "_folder-venv-open",
+    "virtualenv": "_folder-venv-open",
+    "site-packages": "_folder-venv-open",
+    "views": "_folder-views-open",
+    "view": "_folder-views-open",
+    "screens": "_folder-views-open",
+    "screen": "_folder-views-open",
+    "pages": "_folder-views-open",
+    "page": "_folder-views-open",
+    "layouts": "_folder-views-open",
+    "layout": "_folder-views-open",
+    "ui": "_folder-views-open",
+    "components": "_folder-components-open",
+    "component": "_folder-components-open",
+    "widgets": "_folder-components-open",
+    "widget": "_folder-components-open",
+    "controls": "_folder-components-open",
+    "elements": "_folder-components-open",
+    "models": "_folder-models-open",
+    "model": "_folder-models-open",
+    "entities": "_folder-models-open",
+    "entity": "_folder-models-open",
+    "domain": "_folder-models-open",
+    "types": "_folder-models-open",
+    "schemas": "_folder-models-open",
+    "schema": "_folder-models-open",
+    "dto": "_folder-models-open",
+    "services": "_folder-services-open",
+    "service": "_folder-services-open",
+    "api": "_folder-services-open",
+    "apis": "_folder-services-open",
+    "network": "_folder-services-open",
+    "networking": "_folder-services-open",
+    "providers": "_folder-services-open",
+    "repositories": "_folder-services-open",
+    "controllers": "_folder-controllers-open",
+    "controller": "_folder-controllers-open",
+    "handlers": "_folder-controllers-open",
+    "viewmodels": "_folder-controllers-open",
+    "viewmodel": "_folder-controllers-open",
+    "managers": "_folder-controllers-open",
+    "presenters": "_folder-controllers-open",
+    "utils": "_folder-utils-open",
+    "util": "_folder-utils-open",
+    "utilities": "_folder-utils-open",
+    "helpers": "_folder-utils-open",
+    "helper": "_folder-utils-open",
+    "common": "_folder-utils-open",
+    "shared": "_folder-utils-open",
+    "support": "_folder-utils-open",
+    "core": "_folder-utils-open",
+    "extensions": "_folder-utils-open",
+    "hooks": "_folder-hooks-open",
+    "hook": "_folder-hooks-open",
+    ".husky": "_folder-hooks-open",
+    "middleware": "_folder-hooks-open",
+    "middlewares": "_folder-hooks-open",
+    "interceptors": "_folder-hooks-open",
+    "routes": "_folder-routes-open",
+    "router": "_folder-routes-open",
+    "routing": "_folder-routes-open",
+    "navigation": "_folder-routes-open",
+    "store": "_folder-store-open",
+    "stores": "_folder-store-open",
+    "state": "_folder-store-open",
+    "redux": "_folder-store-open",
+    "bloc": "_folder-store-open",
+    "blocs": "_folder-store-open",
+    "data": "_folder-data-open",
+    "database": "_folder-data-open",
+    "db": "_folder-data-open",
+    "migrations": "_folder-data-open",
+    "sql": "_folder-data-open",
+    "storage": "_folder-data-open",
+    "fixtures": "_folder-data-open",
+    "seeds": "_folder-data-open",
+    "seeders": "_folder-data-open",
+    "localization": "_folder-i18n-open",
+    "localizations": "_folder-i18n-open",
+    "l10n": "_folder-i18n-open",
+    "i18n": "_folder-i18n-open",
+    "locales": "_folder-i18n-open",
+    "locale": "_folder-i18n-open",
+    "lang": "_folder-i18n-open",
+    "languages": "_folder-i18n-open",
+    "translations": "_folder-i18n-open",
+    "en.lproj": "_folder-i18n-open",
+    "tr.lproj": "_folder-i18n-open",
+    "ro.lproj": "_folder-i18n-open",
+    "de.lproj": "_folder-i18n-open",
+    "fr.lproj": "_folder-i18n-open",
+    "es.lproj": "_folder-i18n-open",
+    "it.lproj": "_folder-i18n-open",
+    "base.lproj": "_folder-i18n-open",
+    "da.lproj": "_folder-i18n-open",
+    "sv.lproj": "_folder-i18n-open",
+    "ko.lproj": "_folder-i18n-open",
+    "no.lproj": "_folder-i18n-open",
+    "fi.lproj": "_folder-i18n-open",
+    "nl.lproj": "_folder-i18n-open",
+    "pt.lproj": "_folder-i18n-open",
+    "ja.lproj": "_folder-i18n-open",
+    "ru.lproj": "_folder-i18n-open",
+    "pl.lproj": "_folder-i18n-open",
+    "ar.lproj": "_folder-i18n-open",
+    "el.lproj": "_folder-i18n-open",
+    "hu.lproj": "_folder-i18n-open",
+    "cs.lproj": "_folder-i18n-open",
+    "uk.lproj": "_folder-i18n-open",
+    "zh_cn.lproj": "_folder-i18n-open",
+    "zh_tw.lproj": "_folder-i18n-open",
+    "zh-hans.lproj": "_folder-i18n-open",
+    "zh-hant.lproj": "_folder-i18n-open",
+    "pt-br.lproj": "_folder-i18n-open",
+    "en-us": "_folder-i18n-open",
+    "tr-tr": "_folder-i18n-open",
+    "values-tr": "_folder-i18n-open",
+    "values-ro": "_folder-i18n-open",
+    "values-de": "_folder-i18n-open",
+    "values-en": "_folder-i18n-open",
+    "android": "_folder-mobile-open",
+    "ios": "_folder-mobile-open",
+    "mobile": "_folder-mobile-open",
+    "harmonyos": "_folder-mobile-open",
+    "ohos": "_folder-mobile-open",
+    "flutter": "_folder-mobile-open",
+    "runner": "_folder-mobile-open",
+    "macos": "_folder-desktop-open",
+    "windows": "_folder-desktop-open",
+    "linux": "_folder-desktop-open",
+    "desktop": "_folder-desktop-open",
+    "apple": "_folder-desktop-open",
+    "darwin": "_folder-desktop-open",
+    "web": "_folder-web-open",
+    "www": "_folder-web-open",
+    "site": "_folder-web-open",
+    "public_html": "_folder-web-open",
+    "wwwroot": "_folder-web-open",
+    "website": "_folder-web-open",
+    "wp-content": "_folder-web-open",
+    "wp-admin": "_folder-web-open",
+    "wp-includes": "_folder-web-open",
+    "secrets": "_folder-secure-open",
+    ".secrets": "_folder-secure-open",
+    "keys": "_folder-secure-open",
+    "certs": "_folder-secure-open",
+    "certificates": "_folder-secure-open",
+    "private": "_folder-secure-open",
+    ".ssh": "_folder-secure-open",
+    "security": "_folder-secure-open",
+    "auth": "_folder-secure-open",
+    "credentials": "_folder-secure-open",
+    "logs": "_folder-logs-open",
+    "log": "_folder-logs-open",
+    "examples": "_folder-examples-open",
+    "example": "_folder-examples-open",
+    "samples": "_folder-examples-open",
+    "sample": "_folder-examples-open",
+    "demo": "_folder-examples-open",
+    "demos": "_folder-examples-open",
+    "showcase": "_folder-examples-open",
+    "packaging": "_folder-release-open",
+    "installer": "_folder-release-open",
+    "deploy": "_folder-release-open",
+    "deployment": "_folder-release-open",
+    "release": "_folder-release-open",
+    "releases": "_folder-release-open",
+    "distribution": "_folder-release-open",
+    "docker": "_folder-docker-open",
+    ".docker": "_folder-docker-open",
+    "containers": "_folder-docker-open",
+    ".devcontainer": "_folder-docker-open",
+    "k8s": "_folder-docker-open",
+    "kubernetes": "_folder-docker-open",
+    "helm": "_folder-docker-open",
+    "charts": "_folder-docker-open",
+    "terraform": "_folder-infra-open",
+    "infra": "_folder-infra-open",
+    "infrastructure": "_folder-infra-open",
+    "server": "_folder-infra-open",
+    "servers": "_folder-infra-open",
+    "backend": "_folder-infra-open",
+    "client": "_folder-client-open",
+    "clients": "_folder-client-open",
+    "frontend": "_folder-client-open",
+    "front": "_folder-client-open",
+    "app": "_folder-client-open",
+    "apps": "_folder-client-open",
+    "application": "_folder-client-open",
+    "download": "_folder-download-open",
+    "downloads": "_folder-download-open",
+    "backup": "_folder-archive-open",
+    "backups": "_folder-archive-open",
+    "archive": "_folder-archive-open",
+    "archived": "_folder-archive-open",
+    "old": "_folder-archive-open",
+    "legacy": "_folder-archive-open",
+    "deprecated": "_folder-archive-open",
+    "attic": "_folder-archive-open",
+    "include": "_folder-include-open",
+    "includes": "_folder-include-open",
+    "inc": "_folder-include-open",
+    "headers": "_folder-include-open",
+    "plugins": "_folder-plugins-open",
+    "plugin": "_folder-plugins-open",
+    "addons": "_folder-plugins-open",
+    "modules": "_folder-plugins-open",
+    "mods": "_folder-plugins-open",
+    "themes": "_folder-themes-open",
+    "theme": "_folder-themes-open",
+    "styles": "_folder-themes-open",
+    "style": "_folder-themes-open",
+    "css": "_folder-themes-open",
+    "scss": "_folder-themes-open",
+    "sass": "_folder-themes-open",
+    "stylesheets": "_folder-themes-open",
+    "vscode-themes": "_folder-themes-open",
+    "icon_themes": "_folder-themes-open",
+    "tasks": "_folder-tasks-open",
+    "jobs": "_folder-tasks-open",
+    "cron": "_folder-tasks-open",
+    "schedules": "_folder-tasks-open",
+    "queue": "_folder-tasks-open",
+    "queues": "_folder-tasks-open",
+    "mock": "_folder-mocks-open",
+    "mocks": "_folder-mocks-open",
+    "__mocks__": "_folder-mocks-open",
+    "stubs": "_folder-mocks-open",
+    "fakes": "_folder-mocks-open",
+    "benchmark": "_folder-benchmark-open",
+    "benchmarks": "_folder-benchmark-open",
+    "perf": "_folder-benchmark-open",
+    "performance": "_folder-benchmark-open",
+    "profiling": "_folder-benchmark-open",
+    "reports": "_folder-reports-open",
+    "report": "_folder-reports-open",
+    "analytics": "_folder-reports-open",
+    "metrics": "_folder-reports-open",
+    "stats": "_folder-reports-open",
+    "coverage": "_folder-reports-open",
+    "notebooks": "_folder-notebooks-open",
+    "notebook": "_folder-notebooks-open",
+    "drivers": "_folder-drivers-open",
+    "driver": "_folder-drivers-open",
+    "firmware": "_folder-drivers-open",
+    "hardware": "_folder-drivers-open",
+    "kernel": "_folder-drivers-open",
+    "patch": "_folder-patches-open",
+    "patches": "_folder-patches-open",
+    "diffs": "_folder-patches-open",
+    "upstream-check": "_folder-patches-open",
+    "sessions": "_folder-sessions-open",
+    "history": "_folder-sessions-open",
+    "admin": "_folder-users-open",
+    "user": "_folder-users-open",
+    "users": "_folder-users-open",
+    "account": "_folder-users-open",
+    "accounts": "_folder-users-open",
+    "profile": "_folder-users-open",
+    "profiles": "_folder-users-open",
+    "members": "_folder-users-open",
+    "people": "_folder-users-open",
+    "team": "_folder-users-open",
+    "mail": "_folder-mail-open",
+    "email": "_folder-mail-open",
+    "emails": "_folder-mail-open",
+    "messages": "_folder-mail-open",
+    "notifications": "_folder-mail-open",
+    "dev": "_folder-debug-open",
+    "development": "_folder-debug-open",
+    "debug": "_folder-debug-open",
+    "experimental": "_folder-experimental-open",
+    "experiments": "_folder-experimental-open",
+    "sandbox": "_folder-experimental-open",
+    "lab": "_folder-experimental-open",
+    "labs": "_folder-experimental-open",
+    "research": "_folder-experimental-open",
+    "poc": "_folder-experimental-open",
+    "prototypes": "_folder-experimental-open",
+    "scratch": "_folder-experimental-open",
+    "playground": "_folder-experimental-open",
+    "main": "_folder-home-open",
+    "home": "_folder-home-open",
+    "root": "_folder-home-open",
+    "gradle": "_folder-gradle-open",
+    "wrapper": "_folder-gradle-open",
+    "buildsrc": "_folder-gradle-open",
+    "xcshareddata": "_folder-xcode-open",
+    "xcschemes": "_folder-xcode-open",
+    "xcuserdata": "_folder-xcode-open",
+    "project.xcworkspace": "_folder-xcode-open",
+    ".swiftpm": "_folder-xcode-open",
+    "swiftpm": "_folder-xcode-open",
+    "xcode": "_folder-xcode-open",
+    "java": "_folder-languages-open",
+    "kotlin": "_folder-languages-open",
+    "swift": "_folder-languages-open",
+    "js": "_folder-languages-open",
+    "ts": "_folder-languages-open",
+    "python": "_folder-languages-open",
+    "php": "_folder-languages-open",
+    "dart": "_folder-languages-open",
+    "go": "_folder-languages-open",
+    "rust": "_folder-languages-open",
+    "csharp": "_folder-languages-open",
+    "cpp": "_folder-languages-open",
+    "update": "_folder-update-open",
+    "updates": "_folder-update-open",
+    "updater": "_folder-update-open"
+  },
+  "languageIds": {
+    "swift": "_swift",
+    "dart": "_dart",
+    "kotlin": "_kotlin",
+    "python": "_python",
+    "javascript": "_javascript",
+    "typescript": "_typescript",
+    "javascriptreact": "_react",
+    "typescriptreact": "_react-ts",
+    "c": "_c",
+    "cpp": "_cpp",
+    "cuda-cpp": "_cpp",
+    "csharp": "_csharp",
+    "objective-c": "_objc",
+    "objective-cpp": "_objcpp",
+    "java": "_java",
+    "go": "_go",
+    "rust": "_rust",
+    "ruby": "_ruby",
+    "php": "_php",
+    "lua": "_lua",
+    "r": "_r",
+    "perl": "_perl",
+    "perl6": "_perl",
+    "raku": "_perl",
+    "shellscript": "_shell",
+    "bat": "_batch",
+    "powershell": "_powershell",
+    "html": "_html",
+    "css": "_css",
+    "scss": "_sass",
+    "sass": "_sass",
+    "less": "_less",
+    "xml": "_xml",
+    "xsl": "_xml",
+    "json": "_json",
+    "jsonc": "_json",
+    "jsonl": "_json",
+    "yaml": "_yaml",
+    "toml": "_toml",
+    "ini": "_settings",
+    "properties": "_settings",
+    "dotenv": "_env",
+    "markdown": "_markdown",
+    "plaintext": "_text",
+    "log": "_log",
+    "sql": "_sql",
+    "dockerfile": "_docker",
+    "dockercompose": "_docker",
+    "makefile": "_makefile",
+    "git-commit": "_git",
+    "git-rebase": "_git",
+    "ignore": "_git",
+    "diff": "_diff",
+    "latex": "_tex",
+    "tex": "_tex",
+    "bibtex": "_tex",
+    "vue": "_vue",
+    "svelte": "_svelte",
+    "astro": "_astro",
+    "graphql": "_graphql",
+    "proto3": "_proto",
+    "terraform": "_terraform",
+    "groovy": "_groovy",
+    "fsharp": "_fsharp",
+    "vb": "_vb",
+    "clojure": "_clojure",
+    "haskell": "_haskell",
+    "elixir": "_elixir",
+    "erlang": "_erlang",
+    "julia": "_julia",
+    "scala": "_scala",
+    "razor": "_razor",
+    "aspnetcorerazor": "_razor",
+    "jupyter": "_notebook",
+    "ets": "_arkts",
+    "applescript": "_applescript",
+    "instructions": "_agent",
+    "skill": "_skill",
+    "jinja": "_template",
+    "handlebars": "_template",
+    "pug": "_template",
+    "twig": "_template"
+  },
+  "light": {
+    "file": "_file_light",
+    "folder": "_folder_light",
+    "folderExpanded": "_folder-open_light",
+    "rootFolder": "_folder-root_light",
+    "rootFolderExpanded": "_folder-root-open_light",
+    "fileExtensions": {
+      "swift": "_swift_light",
+      "swiftinterface": "_swift_light",
+      "dart": "_dart_light",
+      "kt": "_kotlin_light",
+      "kts": "_kotlin_light",
+      "ktm": "_kotlin_light",
+      "py": "_python_light",
+      "pyi": "_python_light",
+      "pyw": "_python_light",
+      "pyx": "_python_light",
+      "pxd": "_python_light",
+      "pyz": "_python_light",
+      "js": "_javascript_light",
+      "mjs": "_javascript_light",
+      "cjs": "_javascript_light",
+      "ts": "_typescript_light",
+      "mts": "_typescript_light",
+      "cts": "_typescript_light",
+      "d.ts": "_typescript-def_light",
+      "d.mts": "_typescript-def_light",
+      "d.cts": "_typescript-def_light",
+      "jsx": "_react_light",
+      "tsx": "_react-ts_light",
+      "c": "_c_light",
+      "i": "_c_light",
+      "cpp": "_cpp_light",
+      "cc": "_cpp_light",
+      "cxx": "_cpp_light",
+      "c++": "_cpp_light",
+      "cp": "_cpp_light",
+      "ino": "_cpp_light",
+      "ixx": "_cpp_light",
+      "cppm": "_cpp_light",
+      "h": "_header_light",
+      "hpp": "_hpp_light",
+      "hh": "_hpp_light",
+      "hxx": "_hpp_light",
+      "h++": "_hpp_light",
+      "tcc": "_hpp_light",
+      "inl": "_hpp_light",
+      "ipp": "_hpp_light",
+      "cs": "_csharp_light",
+      "csx": "_csharp_light",
+      "m": "_objc_light",
+      "mm": "_objcpp_light",
+      "java": "_java_light",
+      "jsp": "_java_light",
+      "jav": "_java_light",
+      "class": "_java-class_light",
+      "jar": "_jar_light",
+      "war": "_jar_light",
+      "ear": "_jar_light",
+      "go": "_go_light",
+      "rs": "_rust_light",
+      "rb": "_ruby_light",
+      "erb": "_ruby_light",
+      "gemspec": "_ruby_light",
+      "rake": "_ruby_light",
+      "php": "_php_light",
+      "phtml": "_php_light",
+      "php3": "_php_light",
+      "php4": "_php_light",
+      "php5": "_php_light",
+      "phps": "_php_light",
+      "lua": "_lua_light",
+      "luau": "_lua_light",
+      "r": "_r_light",
+      "rmd": "_r_light",
+      "rdata": "_r_light",
+      "rds": "_r_light",
+      "pl": "_perl_light",
+      "pm": "_perl_light",
+      "pod": "_perl_light",
+      "t": "_perl_light",
+      "scala": "_scala_light",
+      "sc": "_scala_light",
+      "sbt": "_scala_light",
+      "hs": "_haskell_light",
+      "lhs": "_haskell_light",
+      "cabal": "_haskell_light",
+      "ex": "_elixir_light",
+      "exs": "_elixir_light",
+      "eex": "_elixir_light",
+      "heex": "_elixir_light",
+      "leex": "_elixir_light",
+      "erl": "_erlang_light",
+      "hrl": "_erlang_light",
+      "clj": "_clojure_light",
+      "cljs": "_clojure_light",
+      "cljc": "_clojure_light",
+      "edn": "_clojure_light",
+      "fs": "_fsharp_light",
+      "fsx": "_fsharp_light",
+      "fsi": "_fsharp_light",
+      "fsproj": "_fsharp_light",
+      "vb": "_vb_light",
+      "vbs": "_vb_light",
+      "vbproj": "_vb_light",
+      "bas": "_vb_light",
+      "groovy": "_groovy_light",
+      "gvy": "_groovy_light",
+      "jl": "_julia_light",
+      "zig": "_zig_light",
+      "zon": "_zig_light",
+      "nim": "_nim_light",
+      "nims": "_nim_light",
+      "nimble": "_nim_light",
+      "ml": "_ocaml_light",
+      "mli": "_ocaml_light",
+      "d": "_dlang_light",
+      "di": "_dlang_light",
+      "pas": "_pascal_light",
+      "pp": "_pascal_light",
+      "dpr": "_pascal_light",
+      "lpr": "_pascal_light",
+      "f": "_fortran_light",
+      "f90": "_fortran_light",
+      "f95": "_fortran_light",
+      "f03": "_fortran_light",
+      "f08": "_fortran_light",
+      "for": "_fortran_light",
+      "cob": "_cobol_light",
+      "cbl": "_cobol_light",
+      "cpy": "_cobol_light",
+      "asm": "_asm_light",
+      "s": "_asm_light",
+      "nasm": "_asm_light",
+      "mat": "_matlab_light",
+      "mlx": "_matlab_light",
+      "vue": "_vue_light",
+      "svelte": "_svelte_light",
+      "astro": "_astro_light",
+      "sol": "_solidity_light",
+      "ets": "_arkts_light",
+      "wasm": "_wasm_light",
+      "wat": "_wasm_light",
+      "tex": "_tex_light",
+      "sty": "_tex_light",
+      "cls": "_tex_light",
+      "bib": "_tex_light",
+      "ltx": "_tex_light",
+      "dtx": "_tex_light",
+      "typ": "_typst_light",
+      "elm": "_elm_light",
+      "cr": "_crystal_light",
+      "lisp": "_lisp_light",
+      "lsp": "_lisp_light",
+      "el": "_lisp_light",
+      "scm": "_lisp_light",
+      "ss": "_lisp_light",
+      "rkt": "_lisp_light",
+      "gd": "_gdscript_light",
+      "applescript": "_applescript_light",
+      "scpt": "_applescript_light",
+      "scptd": "_applescript_light",
+      "qs": "_qsharp_light",
+      "sv": "_hdl_light",
+      "svh": "_hdl_light",
+      "vhdl": "_hdl_light",
+      "cu": "_cuda_light",
+      "cuh": "_cuda_light",
+      "sh": "_shell_light",
+      "bash": "_shell_light",
+      "zsh": "_shell_light",
+      "fish": "_shell_light",
+      "ksh": "_shell_light",
+      "csh": "_shell_light",
+      "tcsh": "_shell_light",
+      "command": "_shell_light",
+      "tool": "_shell_light",
+      "awk": "_shell_light",
+      "sed": "_shell_light",
+      "bashrc": "_shell_light",
+      "zshrc": "_shell_light",
+      "zprofile": "_shell_light",
+      "bash_profile": "_shell_light",
+      "profile": "_shell_light",
+      "zshenv": "_shell_light",
+      "ps1": "_powershell_light",
+      "psm1": "_powershell_light",
+      "psd1": "_powershell_light",
+      "ps1xml": "_powershell_light",
+      "bat": "_batch_light",
+      "cmd": "_batch_light",
+      "terminal": "_console_light",
+      "html": "_html_light",
+      "htm": "_html_light",
+      "xhtml": "_html_light",
+      "shtml": "_html_light",
+      "hta": "_html_light",
+      "css": "_css_light",
+      "pcss": "_css_light",
+      "postcss": "_css_light",
+      "scss": "_sass_light",
+      "sass": "_sass_light",
+      "less": "_less_light",
+      "styl": "_stylus_light",
+      "xml": "_xml_light",
+      "xsd": "_xml_light",
+      "xsl": "_xml_light",
+      "xslt": "_xml_light",
+      "dtd": "_xml_light",
+      "rss": "_xml_light",
+      "atom": "_xml_light",
+      "opml": "_xml_light",
+      "wsdl": "_xml_light",
+      "manifest": "_xml_light",
+      "appxmanifest": "_xml_light",
+      "xaml": "_xaml_light",
+      "axaml": "_xaml_light",
+      "svg": "_svg_light",
+      "svgz": "_svg_light",
+      "tmpl": "_template_light",
+      "tpl": "_template_light",
+      "template": "_template_light",
+      "mustache": "_template_light",
+      "hbs": "_template_light",
+      "handlebars": "_template_light",
+      "ejs": "_template_light",
+      "njk": "_template_light",
+      "jinja": "_template_light",
+      "jinja2": "_template_light",
+      "j2": "_template_light",
+      "liquid": "_template_light",
+      "twig": "_template_light",
+      "pug": "_template_light",
+      "jade": "_template_light",
+      "haml": "_template_light",
+      "slim": "_template_light",
+      "blade.php": "_template_light",
+      "razor": "_razor_light",
+      "cshtml": "_razor_light",
+      "vbhtml": "_razor_light",
+      "graphql": "_graphql_light",
+      "gql": "_graphql_light",
+      "proto": "_proto_light",
+      "http": "_http_light",
+      "rest": "_http_light",
+      "json": "_json_light",
+      "jsonc": "_json_light",
+      "json5": "_json_light",
+      "jsonl": "_json_light",
+      "ndjson": "_json_light",
+      "hjson": "_json_light",
+      "webmanifest": "_json_light",
+      "har": "_json_light",
+      "map": "_json_light",
+      "yaml": "_yaml_light",
+      "yml": "_yaml_light",
+      "toml": "_toml_light",
+      "ini": "_settings_light",
+      "cfg": "_settings_light",
+      "conf": "_settings_light",
+      "config": "_settings_light",
+      "properties": "_settings_light",
+      "prefs": "_settings_light",
+      "cnf": "_settings_light",
+      "inf": "_settings_light",
+      "reg": "_settings_light",
+      "desktop": "_settings_light",
+      "service": "_settings_light",
+      "htaccess": "_settings_light",
+      "ppd": "_settings_light",
+      "rc": "_settings_light",
+      "env": "_env_light",
+      "envrc": "_env_light",
+      "editorconfig": "_editorconfig_light",
+      "plist": "_plist_light",
+      "md": "_markdown_light",
+      "markdown": "_markdown_light",
+      "mdown": "_markdown_light",
+      "mkd": "_markdown_light",
+      "mdx": "_mdx_light",
+      "txt": "_text_light",
+      "text": "_text_light",
+      "rst": "_document_light",
+      "adoc": "_document_light",
+      "asciidoc": "_document_light",
+      "org": "_document_light",
+      "rtf": "_document_light",
+      "log": "_log_light",
+      "out": "_log_light",
+      "err": "_log_light",
+      "pdf": "_pdf_light",
+      "doc": "_word_light",
+      "docx": "_word_light",
+      "docm": "_word_light",
+      "dot": "_word_light",
+      "dotx": "_word_light",
+      "odt": "_word_light",
+      "pages": "_word_light",
+      "csv": "_table_light",
+      "tsv": "_table_light",
+      "psv": "_table_light",
+      "xls": "_table_light",
+      "xlsx": "_table_light",
+      "xlsm": "_table_light",
+      "xlsb": "_table_light",
+      "ods": "_table_light",
+      "numbers": "_table_light",
+      "ppt": "_slides_light",
+      "pptx": "_slides_light",
+      "pps": "_slides_light",
+      "ppsx": "_slides_light",
+      "odp": "_slides_light",
+      "ipynb": "_notebook_light",
+      "png": "_image_light",
+      "jpg": "_image_light",
+      "jpeg": "_image_light",
+      "jpe": "_image_light",
+      "jfif": "_image_light",
+      "gif": "_image_light",
+      "bmp": "_image_light",
+      "tif": "_image_light",
+      "tiff": "_image_light",
+      "webp": "_image_light",
+      "avif": "_image_light",
+      "heic": "_image_light",
+      "heif": "_image_light",
+      "ico": "_image_light",
+      "icns": "_image_light",
+      "cur": "_image_light",
+      "psd": "_image_light",
+      "psb": "_image_light",
+      "xcf": "_image_light",
+      "raw": "_image_light",
+      "cr2": "_image_light",
+      "nef": "_image_light",
+      "arw": "_image_light",
+      "dng": "_image_light",
+      "tga": "_image_light",
+      "exr": "_image_light",
+      "hdr": "_image_light",
+      "jxl": "_image_light",
+      "pcx": "_image_light",
+      "ppm": "_image_light",
+      "pgm": "_image_light",
+      "pbm": "_image_light",
+      "eps": "_image_light",
+      "ai": "_image_light",
+      "fig": "_design_light",
+      "sketch": "_design_light",
+      "xd": "_design_light",
+      "afdesign": "_design_light",
+      "afphoto": "_design_light",
+      "drawio": "_design_light",
+      "excalidraw": "_design_light",
+      "mp3": "_audio_light",
+      "wav": "_audio_light",
+      "flac": "_audio_light",
+      "ogg": "_audio_light",
+      "oga": "_audio_light",
+      "opus": "_audio_light",
+      "m4a": "_audio_light",
+      "aac": "_audio_light",
+      "wma": "_audio_light",
+      "aiff": "_audio_light",
+      "aif": "_audio_light",
+      "mid": "_audio_light",
+      "midi": "_audio_light",
+      "caf": "_audio_light",
+      "amr": "_audio_light",
+      "m4b": "_audio_light",
+      "m4r": "_audio_light",
+      "weba": "_audio_light",
+      "ape": "_audio_light",
+      "alac": "_audio_light",
+      "mp4": "_video_light",
+      "m4v": "_video_light",
+      "mov": "_video_light",
+      "mkv": "_video_light",
+      "avi": "_video_light",
+      "webm": "_video_light",
+      "wmv": "_video_light",
+      "flv": "_video_light",
+      "mpg": "_video_light",
+      "mpeg": "_video_light",
+      "3gp": "_video_light",
+      "ogv": "_video_light",
+      "m2ts": "_video_light",
+      "vob": "_video_light",
+      "srt": "_subtitles_light",
+      "vtt": "_subtitles_light",
+      "sub": "_subtitles_light",
+      "ass": "_subtitles_light",
+      "ssa": "_subtitles_light",
+      "lrc": "_subtitles_light",
+      "ttf": "_font_light",
+      "otf": "_font_light",
+      "woff": "_font_light",
+      "woff2": "_font_light",
+      "eot": "_font_light",
+      "ttc": "_font_light",
+      "pfb": "_font_light",
+      "pfm": "_font_light",
+      "fon": "_font_light",
+      "obj": "_3d_light",
+      "fbx": "_3d_light",
+      "stl": "_3d_light",
+      "gltf": "_3d_light",
+      "glb": "_3d_light",
+      "blend": "_3d_light",
+      "dae": "_3d_light",
+      "3ds": "_3d_light",
+      "usd": "_3d_light",
+      "usda": "_3d_light",
+      "usdc": "_3d_light",
+      "usdz": "_3d_light",
+      "ply": "_3d_light",
+      "step": "_3d_light",
+      "stp": "_3d_light",
+      "iges": "_3d_light",
+      "glsl": "_shader_light",
+      "vert": "_shader_light",
+      "frag": "_shader_light",
+      "geom": "_shader_light",
+      "comp": "_shader_light",
+      "tesc": "_shader_light",
+      "tese": "_shader_light",
+      "hlsl": "_shader_light",
+      "fx": "_shader_light",
+      "metal": "_shader_light",
+      "wgsl": "_shader_light",
+      "shader": "_shader_light",
+      "cg": "_shader_light",
+      "zip": "_archive_light",
+      "7z": "_archive_light",
+      "rar": "_archive_light",
+      "tar": "_archive_light",
+      "gz": "_archive_light",
+      "tgz": "_archive_light",
+      "bz2": "_archive_light",
+      "tbz": "_archive_light",
+      "tbz2": "_archive_light",
+      "xz": "_archive_light",
+      "txz": "_archive_light",
+      "zst": "_archive_light",
+      "lz": "_archive_light",
+      "lz4": "_archive_light",
+      "lzma": "_archive_light",
+      "lzh": "_archive_light",
+      "z": "_archive_light",
+      "cab": "_archive_light",
+      "arj": "_archive_light",
+      "cpio": "_archive_light",
+      "xar": "_archive_light",
+      "wim": "_archive_light",
+      "squashfs": "_archive_light",
+      "split": "_archive_light",
+      "br": "_archive_light",
+      "deb": "_package_light",
+      "rpm": "_package_light",
+      "pkg": "_package_light",
+      "msi": "_package_light",
+      "msix": "_package_light",
+      "appx": "_package_light",
+      "nupkg": "_package_light",
+      "nuspec": "_package_light",
+      "snap": "_package_light",
+      "flatpak": "_package_light",
+      "appimage": "_package_light",
+      "whl": "_package_light",
+      "egg": "_package_light",
+      "gem": "_package_light",
+      "crate": "_package_light",
+      "vsix": "_package_light",
+      "xpi": "_package_light",
+      "crx": "_package_light",
+      "apk": "_mobile-app_light",
+      "aab": "_mobile-app_light",
+      "ipa": "_mobile-app_light",
+      "xapk": "_mobile-app_light",
+      "iso": "_disc_light",
+      "dmg": "_disc_light",
+      "img": "_disc_light",
+      "vhd": "_disc_light",
+      "vhdx": "_disc_light",
+      "vmdk": "_disc_light",
+      "qcow2": "_disc_light",
+      "udf": "_disc_light",
+      "toast": "_disc_light",
+      "bin": "_binary_light",
+      "dat": "_binary_light",
+      "o": "_binary_light",
+      "a": "_binary_light",
+      "lib": "_binary_light",
+      "exe": "_binary_light",
+      "app": "_binary_light",
+      "elf": "_binary_light",
+      "pdb": "_binary_light",
+      "swiftmodule": "_binary_light",
+      "swiftdoc": "_binary_light",
+      "pyc": "_binary_light",
+      "pyo": "_binary_light",
+      "pyd": "_binary_light",
+      "dex": "_binary_light",
+      "hex": "_binary_light",
+      "rom": "_binary_light",
+      "nib": "_binary_light",
+      "car": "_binary_light",
+      "dsym": "_binary_light",
+      "dll": "_library_light",
+      "so": "_library_light",
+      "dylib": "_library_light",
+      "jnilib": "_library_light",
+      "framework": "_library_light",
+      "db": "_database_light",
+      "sqlite": "_database_light",
+      "sqlite3": "_database_light",
+      "db3": "_database_light",
+      "mdb": "_database_light",
+      "accdb": "_database_light",
+      "realm": "_database_light",
+      "mdf": "_database_light",
+      "ldf": "_database_light",
+      "frm": "_database_light",
+      "ibd": "_database_light",
+      "dbf": "_database_light",
+      "sql": "_sql_light",
+      "psql": "_sql_light",
+      "pgsql": "_sql_light",
+      "mysql": "_sql_light",
+      "plsql": "_sql_light",
+      "ddl": "_sql_light",
+      "dml": "_sql_light",
+      "prisma": "_sql_light",
+      "parquet": "_data_light",
+      "avro": "_data_light",
+      "arrow": "_data_light",
+      "feather": "_data_light",
+      "orc": "_data_light",
+      "h5": "_data_light",
+      "hdf5": "_data_light",
+      "npy": "_data_light",
+      "npz": "_data_light",
+      "pkl": "_data_light",
+      "pickle": "_data_light",
+      "sav": "_data_light",
+      "joblib": "_data_light",
+      "gitignore": "_git_light",
+      "gitattributes": "_git_light",
+      "gitmodules": "_git_light",
+      "gitkeep": "_git_light",
+      "gitconfig": "_git_light",
+      "mailmap": "_git_light",
+      "diff": "_diff_light",
+      "patch": "_diff_light",
+      "rej": "_diff_light",
+      "dockerfile": "_docker_light",
+      "dockerignore": "_docker_light",
+      "containerfile": "_docker_light",
+      "lock": "_lock_light",
+      "lockb": "_lock_light",
+      "key": "_key_light",
+      "pem": "_key_light",
+      "pub": "_key_light",
+      "ppk": "_key_light",
+      "asc": "_key_light",
+      "gpg": "_key_light",
+      "pgp": "_key_light",
+      "keystore": "_key_light",
+      "jks": "_key_light",
+      "p8": "_key_light",
+      "credentials": "_key_light",
+      "cer": "_certificate_light",
+      "crt": "_certificate_light",
+      "der": "_certificate_light",
+      "p12": "_certificate_light",
+      "pfx": "_certificate_light",
+      "p7b": "_certificate_light",
+      "csr": "_certificate_light",
+      "mobileprovision": "_certificate_light",
+      "provisionprofile": "_certificate_light",
+      "cert": "_certificate_light",
+      "sig": "_signature_light",
+      "sign": "_signature_light",
+      "minisig": "_signature_light",
+      "sha1": "_checksum_light",
+      "sha256": "_checksum_light",
+      "sha512": "_checksum_light",
+      "md5": "_checksum_light",
+      "sum": "_checksum_light",
+      "checksum": "_checksum_light",
+      "entitlements": "_shield_light",
+      "xcprivacy": "_shield_light",
+      "mobileconfig": "_shield_light",
+      "lic": "_license_light",
+      "tsbuildinfo": "_tsconfig_light",
+      "strings": "_i18n_light",
+      "stringsdict": "_i18n_light",
+      "xcstrings": "_i18n_light",
+      "xliff": "_i18n_light",
+      "xlf": "_i18n_light",
+      "po": "_i18n_light",
+      "pot": "_i18n_light",
+      "mo": "_i18n_light",
+      "arb": "_i18n_light",
+      "resx": "_i18n_light",
+      "resw": "_i18n_light",
+      "ftl": "_i18n_light",
+      "l10n.php": "_i18n_light",
+      "xcconfig": "_xcode_light",
+      "xcscheme": "_xcode_light",
+      "pbxproj": "_xcode_light",
+      "xcworkspacedata": "_xcode_light",
+      "xcuserstate": "_xcode_light",
+      "xcsettings": "_xcode_light",
+      "xctestplan": "_xcode_light",
+      "xcbkptlist": "_xcode_light",
+      "xcfilelist": "_xcode_light",
+      "storyboard": "_ui_light",
+      "xib": "_ui_light",
+      "ui": "_ui_light",
+      "glade": "_ui_light",
+      "qml": "_ui_light",
+      "fxml": "_ui_light",
+      "sln": "_visualstudio_light",
+      "slnx": "_visualstudio_light",
+      "csproj": "_visualstudio_light",
+      "props": "_visualstudio_light",
+      "targets": "_visualstudio_light",
+      "pubxml": "_visualstudio_light",
+      "vcxproj": "_visualstudio_light",
+      "vcproj": "_visualstudio_light",
+      "suo": "_visualstudio_light",
+      "dotsettings": "_visualstudio_light",
+      "ruleset": "_visualstudio_light",
+      "gradle": "_gradle_light",
+      "iml": "_idea_light",
+      "ipr": "_idea_light",
+      "iws": "_idea_light",
+      "tf": "_terraform_light",
+      "tfvars": "_terraform_light",
+      "tfstate": "_terraform_light",
+      "hcl": "_terraform_light",
+      "nix": "_nix_light",
+      "test.js": "_test_light",
+      "test.ts": "_test_light",
+      "test.jsx": "_test_light",
+      "test.tsx": "_test_light",
+      "test.mjs": "_test_light",
+      "test.cjs": "_test_light",
+      "spec.js": "_test_light",
+      "spec.ts": "_test_light",
+      "spec.jsx": "_test_light",
+      "spec.tsx": "_test_light",
+      "spec.mjs": "_test_light",
+      "test.dart": "_test_light",
+      "test.py": "_test_light",
+      "url": "_link_light",
+      "webloc": "_link_light",
+      "lnk": "_link_light",
+      "torrent": "_torrent_light",
+      "ics": "_calendar_light",
+      "vcf": "_contact_light",
+      "eml": "_mail_light",
+      "msg": "_mail_light",
+      "mbox": "_mail_light",
+      "gpx": "_location_light",
+      "kml": "_location_light",
+      "kmz": "_location_light",
+      "geojson": "_location_light",
+      "tmp": "_temp_light",
+      "temp": "_temp_light",
+      "cache": "_temp_light",
+      "swp": "_temp_light",
+      "swo": "_temp_light",
+      "bak": "_backup_light",
+      "old": "_backup_light",
+      "orig": "_backup_light",
+      "backup": "_backup_light",
+      "graphifyrc": "_graphify_light",
+      "graphifyignore": "_graphify_light",
+      "graphify_root": "_graphify_light",
+      "graphify_version": "_graphify_light",
+      "code-workspace": "_vscode_light",
+      "code-snippets": "_vscode_light",
+      "vscodeignore": "_vscode_light",
+      "mk": "_makefile_light",
+      "mak": "_makefile_light",
+      "cmake": "_makefile_light",
+      "ninja": "_makefile_light",
+      "npmrc": "_nodejs_light",
+      "nvmrc": "_nodejs_light",
+      "npmignore": "_nodejs_light",
+      "node-version": "_nodejs_light",
+      "eslintrc": "_lint_light",
+      "eslintignore": "_lint_light",
+      "pylintrc": "_lint_light",
+      "flake8": "_lint_light",
+      "stylelintrc": "_lint_light",
+      "hintrc": "_lint_light",
+      "prettierrc": "_format_light",
+      "prettierignore": "_format_light",
+      "clang-format": "_format_light",
+      "swiftformat": "_format_light",
+      "tool-versions": "_version_light",
+      "swift-version": "_version_light",
+      "ruby-version": "_version_light",
+      "java-version": "_version_light",
+      "python-version": "_version_light",
+      "xcode-version": "_version_light"
+    },
+    "fileNames": {
+      "readme": "_readme_light",
+      "readme.md": "_readme_light",
+      "readme.txt": "_readme_light",
+      "readme.rst": "_readme_light",
+      "license": "_license_light",
+      "license.txt": "_license_light",
+      "license.md": "_license_light",
+      "licence": "_license_light",
+      "licence.txt": "_license_light",
+      "licence.md": "_license_light",
+      "copying": "_license_light",
+      "copying.txt": "_license_light",
+      "license-mit": "_license_light",
+      "license-apache": "_license_light",
+      "unlicense": "_license_light",
+      "copyright": "_license_light",
+      "eula.txt": "_license_light",
+      "patents": "_license_light",
+      "notice": "_notice_light",
+      "notice.txt": "_notice_light",
+      "notice.md": "_notice_light",
+      "third_party_notices": "_notice_light",
+      "third-party-notices.txt": "_notice_light",
+      "thirdpartynotices.txt": "_notice_light",
+      "changelog": "_changelog_light",
+      "changelog.md": "_changelog_light",
+      "changelog.txt": "_changelog_light",
+      "changes": "_changelog_light",
+      "changes.md": "_changelog_light",
+      "history.md": "_changelog_light",
+      "releases.md": "_changelog_light",
+      "release_notes.md": "_changelog_light",
+      "news": "_changelog_light",
+      "news.md": "_changelog_light",
+      "todo": "_todo_light",
+      "todo.md": "_todo_light",
+      "todo.txt": "_todo_light",
+      "tasks.md": "_todo_light",
+      "roadmap.md": "_roadmap_light",
+      "contributing": "_contributing_light",
+      "contributing.md": "_contributing_light",
+      "code_of_conduct.md": "_contributing_light",
+      "governance.md": "_contributing_light",
+      "support.md": "_contributing_light",
+      "authors": "_authors_light",
+      "authors.md": "_authors_light",
+      "authors.txt": "_authors_light",
+      "contributors": "_authors_light",
+      "contributors.md": "_authors_light",
+      "maintainers": "_authors_light",
+      "codeowners": "_authors_light",
+      "humans.txt": "_authors_light",
+      "credits": "_authors_light",
+      "credits.md": "_authors_light",
+      "security": "_security_light",
+      "security.md": "_security_light",
+      "security.txt": "_security_light",
+      "agents.md": "_agent_light",
+      "agent.md": "_agent_light",
+      "claude.md": "_agent_light",
+      "claude.local.md": "_agent_light",
+      "gemini.md": "_agent_light",
+      ".cursorrules": "_agent_light",
+      ".windsurfrules": "_agent_light",
+      ".clinerules": "_agent_light",
+      "copilot-instructions.md": "_agent_light",
+      "llms.txt": "_agent_light",
+      "llms-full.txt": "_agent_light",
+      ".claudeignore": "_agent_light",
+      ".cursorignore": "_agent_light",
+      ".geminiignore": "_agent_light",
+      "skill.md": "_skill_light",
+      ".mcp.json": "_mcp_light",
+      "mcp.json": "_mcp_light",
+      "spec.md": "_spec_light",
+      "plan.md": "_spec_light",
+      "constitution.md": "_spec_light",
+      "checklist.md": "_spec_light",
+      "user_rejected_spec.md": "_spec_light",
+      "memory.md": "_memory_light",
+      "reflexion_memory_log.md": "_memory_light",
+      "symbolic_memory_graph.md": "_memory_light",
+      "graph_report.md": "_graphify_light",
+      "code_graph_wiki.md": "_graphify_light",
+      "dockerfile": "_docker_light",
+      "containerfile": "_docker_light",
+      "docker-compose.yml": "_docker_light",
+      "docker-compose.yaml": "_docker_light",
+      "docker-compose.override.yml": "_docker_light",
+      "compose.yml": "_docker_light",
+      "compose.yaml": "_docker_light",
+      "makefile": "_makefile_light",
+      "gnumakefile": "_makefile_light",
+      "cmakelists.txt": "_makefile_light",
+      "justfile": "_makefile_light",
+      "taskfile.yml": "_makefile_light",
+      "rakefile": "_makefile_light",
+      "meson.build": "_makefile_light",
+      "build": "_makefile_light",
+      "build.bazel": "_makefile_light",
+      "workspace": "_makefile_light",
+      "sconstruct": "_makefile_light",
+      "package.json": "_nodejs_light",
+      "package-lock.json": "_lock_light",
+      "yarn.lock": "_lock_light",
+      "pnpm-lock.yaml": "_lock_light",
+      "package.resolved": "_lock_light",
+      "podfile.lock": "_lock_light",
+      "gemfile.lock": "_lock_light",
+      "composer.lock": "_lock_light",
+      "cargo.lock": "_lock_light",
+      "poetry.lock": "_lock_light",
+      "pipfile.lock": "_lock_light",
+      "uv.lock": "_lock_light",
+      "pubspec.lock": "_lock_light",
+      "flake.lock": "_lock_light",
+      "packages.lock.json": "_lock_light",
+      "gradle.lockfile": "_lock_light",
+      "go.sum": "_lock_light",
+      "mix.lock": "_lock_light",
+      "brewfile.lock.json": "_lock_light",
+      "tsconfig.json": "_tsconfig_light",
+      "jsconfig.json": "_tsconfig_light",
+      "tsconfig.base.json": "_tsconfig_light",
+      "tsconfig.build.json": "_tsconfig_light",
+      "tsconfig.app.json": "_tsconfig_light",
+      "tsconfig.node.json": "_tsconfig_light",
+      ".eslintrc.js": "_lint_light",
+      ".eslintrc.cjs": "_lint_light",
+      ".eslintrc.json": "_lint_light",
+      ".eslintrc.yml": "_lint_light",
+      "eslint.config.js": "_lint_light",
+      "eslint.config.mjs": "_lint_light",
+      "eslint.config.ts": "_lint_light",
+      ".swiftlint.yml": "_lint_light",
+      ".markdownlint.json": "_lint_light",
+      ".markdownlint.yaml": "_lint_light",
+      "ruff.toml": "_lint_light",
+      ".rubocop.yml": "_lint_light",
+      "analysis_options.yaml": "_lint_light",
+      "detekt.yml": "_lint_light",
+      "biome.json": "_lint_light",
+      ".clang-tidy": "_lint_light",
+      "phpstan.neon": "_lint_light",
+      "phpcs.xml": "_lint_light",
+      ".prettierrc.json": "_format_light",
+      ".prettierrc.js": "_format_light",
+      ".prettierrc.yml": "_format_light",
+      "prettier.config.js": "_format_light",
+      ".swift-format": "_format_light",
+      "rustfmt.toml": "_format_light",
+      ".rustfmt.toml": "_format_light",
+      ".style.yapf": "_format_light",
+      ".env.local": "_env_light",
+      ".env.development": "_env_light",
+      ".env.production": "_env_light",
+      ".env.test": "_env_light",
+      ".env.example": "_env_light",
+      ".env.sample": "_env_light",
+      ".env.staging": "_env_light",
+      "package.swift": "_swift-package_light",
+      "requirements.txt": "_python-misc_light",
+      "requirements-dev.txt": "_python-misc_light",
+      "pyproject.toml": "_python-misc_light",
+      "pipfile": "_python-misc_light",
+      "setup.py": "_python-misc_light",
+      "setup.cfg": "_python-misc_light",
+      "tox.ini": "_python-misc_light",
+      "manifest.in": "_python-misc_light",
+      "conftest.py": "_python-misc_light",
+      "pytest.ini": "_python-misc_light",
+      "environment.yml": "_python-misc_light",
+      "pubspec.yaml": "_dart-misc_light",
+      "pubspec_overrides.yaml": "_dart-misc_light",
+      ".metadata": "_dart-misc_light",
+      ".flutter-plugins": "_dart-misc_light",
+      ".flutter-plugins-dependencies": "_dart-misc_light",
+      "l10n.yaml": "_dart-misc_light",
+      "build.gradle.kts": "_gradle_light",
+      "settings.gradle.kts": "_gradle_light",
+      "gradle.properties": "_gradle_light",
+      "gradlew": "_gradle_light",
+      "gradlew.bat": "_gradle_light",
+      "gradle-wrapper.properties": "_gradle_light",
+      "gradle-wrapper.jar": "_gradle_light",
+      "libs.versions.toml": "_gradle_light",
+      "local.properties": "_gradle_light",
+      "pom.xml": "_gradle_light",
+      "mvnw": "_gradle_light",
+      "mvnw.cmd": "_gradle_light",
+      "cargo.toml": "_rust-misc_light",
+      "rust-toolchain": "_rust-misc_light",
+      "rust-toolchain.toml": "_rust-misc_light",
+      "go.mod": "_go-misc_light",
+      "go.work": "_go-misc_light",
+      "gemfile": "_ruby_light",
+      "podfile": "_ruby_light",
+      "fastfile": "_ruby_light",
+      "appfile": "_ruby_light",
+      "vagrantfile": "_ruby_light",
+      "guardfile": "_ruby_light",
+      "dangerfile": "_ruby_light",
+      "composer.json": "_php-misc_light",
+      "phpunit.xml": "_php-misc_light",
+      "phpunit.xml.dist": "_php-misc_light",
+      "androidmanifest.xml": "_android_light",
+      "proguard-rules.pro": "_android_light",
+      "directory.build.props": "_visualstudio_light",
+      "directory.packages.props": "_visualstudio_light",
+      "nuget.config": "_visualstudio_light",
+      "global.json": "_visualstudio_light",
+      "launchsettings.json": "_settings_light",
+      "appsettings.json": "_settings_light",
+      "appsettings.development.json": "_settings_light",
+      "procfile": "_settings_light",
+      ".tmux.conf": "_settings_light",
+      ".vimrc": "_settings_light",
+      ".wgetrc": "_settings_light",
+      ".curlrc": "_settings_light",
+      ".inputrc": "_settings_light",
+      "settings.json": "_vscode_light",
+      "launch.json": "_vscode_light",
+      "tasks.json": "_vscode_light",
+      "extensions.json": "_vscode_light",
+      "keybindings.json": "_vscode_light",
+      ".gitlab-ci.yml": "_ci_light",
+      "jenkinsfile": "_ci_light",
+      "azure-pipelines.yml": "_ci_light",
+      ".travis.yml": "_ci_light",
+      "bitbucket-pipelines.yml": "_ci_light",
+      ".drone.yml": "_ci_light",
+      "appveyor.yml": "_ci_light",
+      "codemagic.yaml": "_ci_light",
+      "cloudbuild.yaml": "_ci_light",
+      "dependabot.yml": "_ci_light",
+      "renovate.json": "_ci_light",
+      "vercel.json": "_cloud_light",
+      "netlify.toml": "_cloud_light",
+      "firebase.json": "_cloud_light",
+      ".firebaserc": "_cloud_light",
+      "wrangler.toml": "_cloud_light",
+      "fly.toml": "_cloud_light",
+      "render.yaml": "_cloud_light",
+      "app.yaml": "_cloud_light",
+      "serverless.yml": "_cloud_light",
+      "robots.txt": "_robots_light",
+      "sitemap.xml": "_sitemap_light",
+      "favicon.ico": "_favicon_light",
+      "favicon.png": "_favicon_light",
+      "favicon.svg": "_favicon_light",
+      ".ds_store": "_system_light",
+      "thumbs.db": "_system_light",
+      "desktop.ini": "_system_light",
+      ".localized": "_system_light",
+      "known_hosts": "_key_light",
+      "authorized_keys": "_key_light",
+      "id_rsa": "_key_light",
+      "id_ed25519": "_key_light",
+      "id_rsa.pub": "_key_light",
+      "id_ed25519.pub": "_key_light",
+      "release.sh": "_release_light",
+      "package.sh": "_release_light",
+      "build_app.sh": "_release_light",
+      "deploy.sh": "_release_light",
+      "publish.sh": "_release_light",
+      "install.sh": "_release_light",
+      "yayimla.command": "_release_light",
+      "paketle.command": "_release_light",
+      "version": "_version_light",
+      "version.txt": "_version_light",
+      ".version": "_version_light",
+      "brewfile": "_brew_light",
+      "postinstall": "_shell_light",
+      "preinstall": "_shell_light",
+      "postflight": "_shell_light",
+      "preflight": "_shell_light",
+      "coderesources": "_signature_light",
+      "sha256sums": "_checksum_light",
+      "sha512sums": "_checksum_light",
+      "md5sums": "_checksum_light",
+      "palettes.json": "_palette_light",
+      "theme.json": "_palette_light",
+      ".git-blame-ignore-revs": "_git_light",
+      "info.plist": "_plist_light"
+    },
+    "folderNames": {
+      "src": "_folder-src_light",
+      "source": "_folder-src_light",
+      "sources": "_folder-src_light",
+      "srcs": "_folder-src_light",
+      "lib": "_folder-lib_light",
+      "libs": "_folder-lib_light",
+      "library": "_folder-lib_light",
+      "libraries": "_folder-lib_light",
+      "vendor": "_folder-lib_light",
+      "vendors": "_folder-lib_light",
+      "third_party": "_folder-lib_light",
+      "thirdparty": "_folder-lib_light",
+      "external": "_folder-lib_light",
+      "deps": "_folder-lib_light",
+      "dependencies": "_folder-lib_light",
+      "packages": "_folder-packages_light",
+      "pkg": "_folder-packages_light",
+      "package": "_folder-packages_light",
+      "node_modules": "_folder-packages_light",
+      "bower_components": "_folder-packages_light",
+      ".pub-cache": "_folder-packages_light",
+      "pods": "_folder-packages_light",
+      "carthage": "_folder-packages_light",
+      "test": "_folder-test_light",
+      "tests": "_folder-test_light",
+      "__tests__": "_folder-test_light",
+      "spec": "_folder-test_light",
+      "specs": "_folder-test_light",
+      "uitests": "_folder-test_light",
+      "unittests": "_folder-test_light",
+      "e2e": "_folder-test_light",
+      "integration": "_folder-test_light",
+      "testing": "_folder-test_light",
+      "testdata": "_folder-test_light",
+      "docs": "_folder-docs_light",
+      "doc": "_folder-docs_light",
+      "documentation": "_folder-docs_light",
+      "wiki": "_folder-docs_light",
+      "guides": "_folder-docs_light",
+      "manual": "_folder-docs_light",
+      "references": "_folder-docs_light",
+      "scripts": "_folder-scripts_light",
+      "script": "_folder-scripts_light",
+      "bin": "_folder-scripts_light",
+      "tools": "_folder-scripts_light",
+      "tool": "_folder-scripts_light",
+      "tooling": "_folder-scripts_light",
+      "cmd": "_folder-scripts_light",
+      "cli": "_folder-scripts_light",
+      "commands": "_folder-scripts_light",
+      "build": "_folder-build_light",
+      "dist": "_folder-build_light",
+      "out": "_folder-build_light",
+      "output": "_folder-build_light",
+      "target": "_folder-build_light",
+      "obj": "_folder-build_light",
+      ".build": "_folder-build_light",
+      "deriveddata": "_folder-build_light",
+      "artifacts": "_folder-build_light",
+      "publish": "_folder-build_light",
+      ".next": "_folder-build_light",
+      ".nuxt": "_folder-build_light",
+      ".output": "_folder-build_light",
+      "config": "_folder-config_light",
+      "configs": "_folder-config_light",
+      "configuration": "_folder-config_light",
+      "settings": "_folder-config_light",
+      "conf": "_folder-config_light",
+      ".config": "_folder-config_light",
+      "etc": "_folder-config_light",
+      "preferences": "_folder-config_light",
+      "properties": "_folder-config_light",
+      "assets": "_folder-assets_light",
+      "resources": "_folder-assets_light",
+      "res": "_folder-assets_light",
+      "static": "_folder-assets_light",
+      "public": "_folder-assets_light",
+      "media": "_folder-assets_light",
+      "assets.xcassets": "_folder-assets_light",
+      "images": "_folder-images_light",
+      "img": "_folder-images_light",
+      "imgs": "_folder-images_light",
+      "icons": "_folder-images_light",
+      "icon": "_folder-images_light",
+      "screenshots": "_folder-images_light",
+      "pictures": "_folder-images_light",
+      "photos": "_folder-images_light",
+      "art": "_folder-images_light",
+      "logos": "_folder-images_light",
+      "documenticons": "_folder-images_light",
+      "appicon.appiconset": "_folder-images_light",
+      "drawable": "_folder-images_light",
+      "drawable-mdpi": "_folder-images_light",
+      "drawable-hdpi": "_folder-images_light",
+      "drawable-xhdpi": "_folder-images_light",
+      "drawable-xxhdpi": "_folder-images_light",
+      "drawable-xxxhdpi": "_folder-images_light",
+      "mipmap-mdpi": "_folder-images_light",
+      "mipmap-hdpi": "_folder-images_light",
+      "mipmap-xhdpi": "_folder-images_light",
+      "mipmap-xxhdpi": "_folder-images_light",
+      "mipmap-xxxhdpi": "_folder-images_light",
+      "mipmap-anydpi-v26": "_folder-images_light",
+      "fonts": "_folder-fonts_light",
+      "font": "_folder-fonts_light",
+      "audio": "_folder-audio_light",
+      "sounds": "_folder-audio_light",
+      "sound": "_folder-audio_light",
+      "music": "_folder-audio_light",
+      "sfx": "_folder-audio_light",
+      "video": "_folder-video_light",
+      "videos": "_folder-video_light",
+      "movies": "_folder-video_light",
+      ".git": "_folder-git_light",
+      ".github": "_folder-github_light",
+      ".gitlab": "_folder-github_light",
+      ".gitea": "_folder-github_light",
+      ".forgejo": "_folder-github_light",
+      "workflows": "_folder-workflows_light",
+      "ci": "_folder-workflows_light",
+      ".circleci": "_folder-workflows_light",
+      ".buildkite": "_folder-workflows_light",
+      "pipelines": "_folder-workflows_light",
+      ".vscode": "_folder-vscode_light",
+      ".vscode-test": "_folder-vscode_light",
+      ".idea": "_folder-vscode_light",
+      ".zed": "_folder-vscode_light",
+      ".fleet": "_folder-vscode_light",
+      ".agents": "_folder-agents_light",
+      "agents": "_folder-agents_light",
+      ".claude": "_folder-agents_light",
+      ".gemini": "_folder-agents_light",
+      ".cursor": "_folder-agents_light",
+      ".codex": "_folder-agents_light",
+      ".copilot": "_folder-agents_light",
+      ".windsurf": "_folder-agents_light",
+      ".cline": "_folder-agents_light",
+      ".opencode": "_folder-agents_light",
+      ".aider": "_folder-agents_light",
+      "skills": "_folder-skills_light",
+      "skill": "_folder-skills_light",
+      "rules": "_folder-rules_light",
+      "policies": "_folder-rules_light",
+      "policy": "_folder-rules_light",
+      "context": "_folder-context_light",
+      "contexts": "_folder-context_light",
+      "prompts": "_folder-prompts_light",
+      "prompt": "_folder-prompts_light",
+      "instructions": "_folder-prompts_light",
+      ".specify": "_folder-specs_light",
+      "specifications": "_folder-specs_light",
+      "plans": "_folder-specs_light",
+      "memory": "_folder-memory_light",
+      "memories": "_folder-memory_light",
+      "templates": "_folder-templates_light",
+      "template": "_folder-templates_light",
+      "presets": "_folder-templates_light",
+      "scaffolds": "_folder-templates_light",
+      "snippets": "_folder-templates_light",
+      "graphify-out": "_folder-graphify_light",
+      "graphify": "_folder-graphify_light",
+      "graph": "_folder-graphify_light",
+      "graphs": "_folder-graphify_light",
+      "cache": "_folder-cache_light",
+      ".cache": "_folder-cache_light",
+      "__pycache__": "_folder-cache_light",
+      ".pytest_cache": "_folder-cache_light",
+      ".mypy_cache": "_folder-cache_light",
+      ".ruff_cache": "_folder-cache_light",
+      ".gradle": "_folder-cache_light",
+      ".kotlin": "_folder-cache_light",
+      ".dart_tool": "_folder-cache_light",
+      "tmp": "_folder-cache_light",
+      "temp": "_folder-cache_light",
+      ".tmp": "_folder-cache_light",
+      ".temp": "_folder-cache_light",
+      ".venv": "_folder-venv_light",
+      "venv": "_folder-venv_light",
+      "env": "_folder-venv_light",
+      ".env": "_folder-venv_light",
+      "virtualenv": "_folder-venv_light",
+      "site-packages": "_folder-venv_light",
+      "views": "_folder-views_light",
+      "view": "_folder-views_light",
+      "screens": "_folder-views_light",
+      "screen": "_folder-views_light",
+      "pages": "_folder-views_light",
+      "page": "_folder-views_light",
+      "layouts": "_folder-views_light",
+      "layout": "_folder-views_light",
+      "ui": "_folder-views_light",
+      "components": "_folder-components_light",
+      "component": "_folder-components_light",
+      "widgets": "_folder-components_light",
+      "widget": "_folder-components_light",
+      "controls": "_folder-components_light",
+      "elements": "_folder-components_light",
+      "models": "_folder-models_light",
+      "model": "_folder-models_light",
+      "entities": "_folder-models_light",
+      "entity": "_folder-models_light",
+      "domain": "_folder-models_light",
+      "types": "_folder-models_light",
+      "schemas": "_folder-models_light",
+      "schema": "_folder-models_light",
+      "dto": "_folder-models_light",
+      "services": "_folder-services_light",
+      "service": "_folder-services_light",
+      "api": "_folder-services_light",
+      "apis": "_folder-services_light",
+      "network": "_folder-services_light",
+      "networking": "_folder-services_light",
+      "providers": "_folder-services_light",
+      "repositories": "_folder-services_light",
+      "controllers": "_folder-controllers_light",
+      "controller": "_folder-controllers_light",
+      "handlers": "_folder-controllers_light",
+      "viewmodels": "_folder-controllers_light",
+      "viewmodel": "_folder-controllers_light",
+      "managers": "_folder-controllers_light",
+      "presenters": "_folder-controllers_light",
+      "utils": "_folder-utils_light",
+      "util": "_folder-utils_light",
+      "utilities": "_folder-utils_light",
+      "helpers": "_folder-utils_light",
+      "helper": "_folder-utils_light",
+      "common": "_folder-utils_light",
+      "shared": "_folder-utils_light",
+      "support": "_folder-utils_light",
+      "core": "_folder-utils_light",
+      "extensions": "_folder-utils_light",
+      "hooks": "_folder-hooks_light",
+      "hook": "_folder-hooks_light",
+      ".husky": "_folder-hooks_light",
+      "middleware": "_folder-hooks_light",
+      "middlewares": "_folder-hooks_light",
+      "interceptors": "_folder-hooks_light",
+      "routes": "_folder-routes_light",
+      "router": "_folder-routes_light",
+      "routing": "_folder-routes_light",
+      "navigation": "_folder-routes_light",
+      "store": "_folder-store_light",
+      "stores": "_folder-store_light",
+      "state": "_folder-store_light",
+      "redux": "_folder-store_light",
+      "bloc": "_folder-store_light",
+      "blocs": "_folder-store_light",
+      "data": "_folder-data_light",
+      "database": "_folder-data_light",
+      "db": "_folder-data_light",
+      "migrations": "_folder-data_light",
+      "sql": "_folder-data_light",
+      "storage": "_folder-data_light",
+      "fixtures": "_folder-data_light",
+      "seeds": "_folder-data_light",
+      "seeders": "_folder-data_light",
+      "localization": "_folder-i18n_light",
+      "localizations": "_folder-i18n_light",
+      "l10n": "_folder-i18n_light",
+      "i18n": "_folder-i18n_light",
+      "locales": "_folder-i18n_light",
+      "locale": "_folder-i18n_light",
+      "lang": "_folder-i18n_light",
+      "languages": "_folder-i18n_light",
+      "translations": "_folder-i18n_light",
+      "en.lproj": "_folder-i18n_light",
+      "tr.lproj": "_folder-i18n_light",
+      "ro.lproj": "_folder-i18n_light",
+      "de.lproj": "_folder-i18n_light",
+      "fr.lproj": "_folder-i18n_light",
+      "es.lproj": "_folder-i18n_light",
+      "it.lproj": "_folder-i18n_light",
+      "base.lproj": "_folder-i18n_light",
+      "da.lproj": "_folder-i18n_light",
+      "sv.lproj": "_folder-i18n_light",
+      "ko.lproj": "_folder-i18n_light",
+      "no.lproj": "_folder-i18n_light",
+      "fi.lproj": "_folder-i18n_light",
+      "nl.lproj": "_folder-i18n_light",
+      "pt.lproj": "_folder-i18n_light",
+      "ja.lproj": "_folder-i18n_light",
+      "ru.lproj": "_folder-i18n_light",
+      "pl.lproj": "_folder-i18n_light",
+      "ar.lproj": "_folder-i18n_light",
+      "el.lproj": "_folder-i18n_light",
+      "hu.lproj": "_folder-i18n_light",
+      "cs.lproj": "_folder-i18n_light",
+      "uk.lproj": "_folder-i18n_light",
+      "zh_cn.lproj": "_folder-i18n_light",
+      "zh_tw.lproj": "_folder-i18n_light",
+      "zh-hans.lproj": "_folder-i18n_light",
+      "zh-hant.lproj": "_folder-i18n_light",
+      "pt-br.lproj": "_folder-i18n_light",
+      "en-us": "_folder-i18n_light",
+      "tr-tr": "_folder-i18n_light",
+      "values-tr": "_folder-i18n_light",
+      "values-ro": "_folder-i18n_light",
+      "values-de": "_folder-i18n_light",
+      "values-en": "_folder-i18n_light",
+      "android": "_folder-mobile_light",
+      "ios": "_folder-mobile_light",
+      "mobile": "_folder-mobile_light",
+      "harmonyos": "_folder-mobile_light",
+      "ohos": "_folder-mobile_light",
+      "flutter": "_folder-mobile_light",
+      "runner": "_folder-mobile_light",
+      "macos": "_folder-desktop_light",
+      "windows": "_folder-desktop_light",
+      "linux": "_folder-desktop_light",
+      "desktop": "_folder-desktop_light",
+      "apple": "_folder-desktop_light",
+      "darwin": "_folder-desktop_light",
+      "web": "_folder-web_light",
+      "www": "_folder-web_light",
+      "site": "_folder-web_light",
+      "public_html": "_folder-web_light",
+      "wwwroot": "_folder-web_light",
+      "website": "_folder-web_light",
+      "wp-content": "_folder-web_light",
+      "wp-admin": "_folder-web_light",
+      "wp-includes": "_folder-web_light",
+      "secrets": "_folder-secure_light",
+      ".secrets": "_folder-secure_light",
+      "keys": "_folder-secure_light",
+      "certs": "_folder-secure_light",
+      "certificates": "_folder-secure_light",
+      "private": "_folder-secure_light",
+      ".ssh": "_folder-secure_light",
+      "security": "_folder-secure_light",
+      "auth": "_folder-secure_light",
+      "credentials": "_folder-secure_light",
+      "logs": "_folder-logs_light",
+      "log": "_folder-logs_light",
+      "examples": "_folder-examples_light",
+      "example": "_folder-examples_light",
+      "samples": "_folder-examples_light",
+      "sample": "_folder-examples_light",
+      "demo": "_folder-examples_light",
+      "demos": "_folder-examples_light",
+      "showcase": "_folder-examples_light",
+      "packaging": "_folder-release_light",
+      "installer": "_folder-release_light",
+      "deploy": "_folder-release_light",
+      "deployment": "_folder-release_light",
+      "release": "_folder-release_light",
+      "releases": "_folder-release_light",
+      "distribution": "_folder-release_light",
+      "docker": "_folder-docker_light",
+      ".docker": "_folder-docker_light",
+      "containers": "_folder-docker_light",
+      ".devcontainer": "_folder-docker_light",
+      "k8s": "_folder-docker_light",
+      "kubernetes": "_folder-docker_light",
+      "helm": "_folder-docker_light",
+      "charts": "_folder-docker_light",
+      "terraform": "_folder-infra_light",
+      "infra": "_folder-infra_light",
+      "infrastructure": "_folder-infra_light",
+      "server": "_folder-infra_light",
+      "servers": "_folder-infra_light",
+      "backend": "_folder-infra_light",
+      "client": "_folder-client_light",
+      "clients": "_folder-client_light",
+      "frontend": "_folder-client_light",
+      "front": "_folder-client_light",
+      "app": "_folder-client_light",
+      "apps": "_folder-client_light",
+      "application": "_folder-client_light",
+      "download": "_folder-download_light",
+      "downloads": "_folder-download_light",
+      "backup": "_folder-archive_light",
+      "backups": "_folder-archive_light",
+      "archive": "_folder-archive_light",
+      "archived": "_folder-archive_light",
+      "old": "_folder-archive_light",
+      "legacy": "_folder-archive_light",
+      "deprecated": "_folder-archive_light",
+      "attic": "_folder-archive_light",
+      "include": "_folder-include_light",
+      "includes": "_folder-include_light",
+      "inc": "_folder-include_light",
+      "headers": "_folder-include_light",
+      "plugins": "_folder-plugins_light",
+      "plugin": "_folder-plugins_light",
+      "addons": "_folder-plugins_light",
+      "modules": "_folder-plugins_light",
+      "mods": "_folder-plugins_light",
+      "themes": "_folder-themes_light",
+      "theme": "_folder-themes_light",
+      "styles": "_folder-themes_light",
+      "style": "_folder-themes_light",
+      "css": "_folder-themes_light",
+      "scss": "_folder-themes_light",
+      "sass": "_folder-themes_light",
+      "stylesheets": "_folder-themes_light",
+      "vscode-themes": "_folder-themes_light",
+      "icon_themes": "_folder-themes_light",
+      "tasks": "_folder-tasks_light",
+      "jobs": "_folder-tasks_light",
+      "cron": "_folder-tasks_light",
+      "schedules": "_folder-tasks_light",
+      "queue": "_folder-tasks_light",
+      "queues": "_folder-tasks_light",
+      "mock": "_folder-mocks_light",
+      "mocks": "_folder-mocks_light",
+      "__mocks__": "_folder-mocks_light",
+      "stubs": "_folder-mocks_light",
+      "fakes": "_folder-mocks_light",
+      "benchmark": "_folder-benchmark_light",
+      "benchmarks": "_folder-benchmark_light",
+      "perf": "_folder-benchmark_light",
+      "performance": "_folder-benchmark_light",
+      "profiling": "_folder-benchmark_light",
+      "reports": "_folder-reports_light",
+      "report": "_folder-reports_light",
+      "analytics": "_folder-reports_light",
+      "metrics": "_folder-reports_light",
+      "stats": "_folder-reports_light",
+      "coverage": "_folder-reports_light",
+      "notebooks": "_folder-notebooks_light",
+      "notebook": "_folder-notebooks_light",
+      "drivers": "_folder-drivers_light",
+      "driver": "_folder-drivers_light",
+      "firmware": "_folder-drivers_light",
+      "hardware": "_folder-drivers_light",
+      "kernel": "_folder-drivers_light",
+      "patch": "_folder-patches_light",
+      "patches": "_folder-patches_light",
+      "diffs": "_folder-patches_light",
+      "upstream-check": "_folder-patches_light",
+      "sessions": "_folder-sessions_light",
+      "history": "_folder-sessions_light",
+      "admin": "_folder-users_light",
+      "user": "_folder-users_light",
+      "users": "_folder-users_light",
+      "account": "_folder-users_light",
+      "accounts": "_folder-users_light",
+      "profile": "_folder-users_light",
+      "profiles": "_folder-users_light",
+      "members": "_folder-users_light",
+      "people": "_folder-users_light",
+      "team": "_folder-users_light",
+      "mail": "_folder-mail_light",
+      "email": "_folder-mail_light",
+      "emails": "_folder-mail_light",
+      "messages": "_folder-mail_light",
+      "notifications": "_folder-mail_light",
+      "dev": "_folder-debug_light",
+      "development": "_folder-debug_light",
+      "debug": "_folder-debug_light",
+      "experimental": "_folder-experimental_light",
+      "experiments": "_folder-experimental_light",
+      "sandbox": "_folder-experimental_light",
+      "lab": "_folder-experimental_light",
+      "labs": "_folder-experimental_light",
+      "research": "_folder-experimental_light",
+      "poc": "_folder-experimental_light",
+      "prototypes": "_folder-experimental_light",
+      "scratch": "_folder-experimental_light",
+      "playground": "_folder-experimental_light",
+      "main": "_folder-home_light",
+      "home": "_folder-home_light",
+      "root": "_folder-home_light",
+      "gradle": "_folder-gradle_light",
+      "wrapper": "_folder-gradle_light",
+      "buildsrc": "_folder-gradle_light",
+      "xcshareddata": "_folder-xcode_light",
+      "xcschemes": "_folder-xcode_light",
+      "xcuserdata": "_folder-xcode_light",
+      "project.xcworkspace": "_folder-xcode_light",
+      ".swiftpm": "_folder-xcode_light",
+      "swiftpm": "_folder-xcode_light",
+      "xcode": "_folder-xcode_light",
+      "java": "_folder-languages_light",
+      "kotlin": "_folder-languages_light",
+      "swift": "_folder-languages_light",
+      "js": "_folder-languages_light",
+      "ts": "_folder-languages_light",
+      "python": "_folder-languages_light",
+      "php": "_folder-languages_light",
+      "dart": "_folder-languages_light",
+      "go": "_folder-languages_light",
+      "rust": "_folder-languages_light",
+      "csharp": "_folder-languages_light",
+      "cpp": "_folder-languages_light",
+      "update": "_folder-update_light",
+      "updates": "_folder-update_light",
+      "updater": "_folder-update_light"
+    },
+    "folderNamesExpanded": {
+      "src": "_folder-src-open_light",
+      "source": "_folder-src-open_light",
+      "sources": "_folder-src-open_light",
+      "srcs": "_folder-src-open_light",
+      "lib": "_folder-lib-open_light",
+      "libs": "_folder-lib-open_light",
+      "library": "_folder-lib-open_light",
+      "libraries": "_folder-lib-open_light",
+      "vendor": "_folder-lib-open_light",
+      "vendors": "_folder-lib-open_light",
+      "third_party": "_folder-lib-open_light",
+      "thirdparty": "_folder-lib-open_light",
+      "external": "_folder-lib-open_light",
+      "deps": "_folder-lib-open_light",
+      "dependencies": "_folder-lib-open_light",
+      "packages": "_folder-packages-open_light",
+      "pkg": "_folder-packages-open_light",
+      "package": "_folder-packages-open_light",
+      "node_modules": "_folder-packages-open_light",
+      "bower_components": "_folder-packages-open_light",
+      ".pub-cache": "_folder-packages-open_light",
+      "pods": "_folder-packages-open_light",
+      "carthage": "_folder-packages-open_light",
+      "test": "_folder-test-open_light",
+      "tests": "_folder-test-open_light",
+      "__tests__": "_folder-test-open_light",
+      "spec": "_folder-test-open_light",
+      "specs": "_folder-test-open_light",
+      "uitests": "_folder-test-open_light",
+      "unittests": "_folder-test-open_light",
+      "e2e": "_folder-test-open_light",
+      "integration": "_folder-test-open_light",
+      "testing": "_folder-test-open_light",
+      "testdata": "_folder-test-open_light",
+      "docs": "_folder-docs-open_light",
+      "doc": "_folder-docs-open_light",
+      "documentation": "_folder-docs-open_light",
+      "wiki": "_folder-docs-open_light",
+      "guides": "_folder-docs-open_light",
+      "manual": "_folder-docs-open_light",
+      "references": "_folder-docs-open_light",
+      "scripts": "_folder-scripts-open_light",
+      "script": "_folder-scripts-open_light",
+      "bin": "_folder-scripts-open_light",
+      "tools": "_folder-scripts-open_light",
+      "tool": "_folder-scripts-open_light",
+      "tooling": "_folder-scripts-open_light",
+      "cmd": "_folder-scripts-open_light",
+      "cli": "_folder-scripts-open_light",
+      "commands": "_folder-scripts-open_light",
+      "build": "_folder-build-open_light",
+      "dist": "_folder-build-open_light",
+      "out": "_folder-build-open_light",
+      "output": "_folder-build-open_light",
+      "target": "_folder-build-open_light",
+      "obj": "_folder-build-open_light",
+      ".build": "_folder-build-open_light",
+      "deriveddata": "_folder-build-open_light",
+      "artifacts": "_folder-build-open_light",
+      "publish": "_folder-build-open_light",
+      ".next": "_folder-build-open_light",
+      ".nuxt": "_folder-build-open_light",
+      ".output": "_folder-build-open_light",
+      "config": "_folder-config-open_light",
+      "configs": "_folder-config-open_light",
+      "configuration": "_folder-config-open_light",
+      "settings": "_folder-config-open_light",
+      "conf": "_folder-config-open_light",
+      ".config": "_folder-config-open_light",
+      "etc": "_folder-config-open_light",
+      "preferences": "_folder-config-open_light",
+      "properties": "_folder-config-open_light",
+      "assets": "_folder-assets-open_light",
+      "resources": "_folder-assets-open_light",
+      "res": "_folder-assets-open_light",
+      "static": "_folder-assets-open_light",
+      "public": "_folder-assets-open_light",
+      "media": "_folder-assets-open_light",
+      "assets.xcassets": "_folder-assets-open_light",
+      "images": "_folder-images-open_light",
+      "img": "_folder-images-open_light",
+      "imgs": "_folder-images-open_light",
+      "icons": "_folder-images-open_light",
+      "icon": "_folder-images-open_light",
+      "screenshots": "_folder-images-open_light",
+      "pictures": "_folder-images-open_light",
+      "photos": "_folder-images-open_light",
+      "art": "_folder-images-open_light",
+      "logos": "_folder-images-open_light",
+      "documenticons": "_folder-images-open_light",
+      "appicon.appiconset": "_folder-images-open_light",
+      "drawable": "_folder-images-open_light",
+      "drawable-mdpi": "_folder-images-open_light",
+      "drawable-hdpi": "_folder-images-open_light",
+      "drawable-xhdpi": "_folder-images-open_light",
+      "drawable-xxhdpi": "_folder-images-open_light",
+      "drawable-xxxhdpi": "_folder-images-open_light",
+      "mipmap-mdpi": "_folder-images-open_light",
+      "mipmap-hdpi": "_folder-images-open_light",
+      "mipmap-xhdpi": "_folder-images-open_light",
+      "mipmap-xxhdpi": "_folder-images-open_light",
+      "mipmap-xxxhdpi": "_folder-images-open_light",
+      "mipmap-anydpi-v26": "_folder-images-open_light",
+      "fonts": "_folder-fonts-open_light",
+      "font": "_folder-fonts-open_light",
+      "audio": "_folder-audio-open_light",
+      "sounds": "_folder-audio-open_light",
+      "sound": "_folder-audio-open_light",
+      "music": "_folder-audio-open_light",
+      "sfx": "_folder-audio-open_light",
+      "video": "_folder-video-open_light",
+      "videos": "_folder-video-open_light",
+      "movies": "_folder-video-open_light",
+      ".git": "_folder-git-open_light",
+      ".github": "_folder-github-open_light",
+      ".gitlab": "_folder-github-open_light",
+      ".gitea": "_folder-github-open_light",
+      ".forgejo": "_folder-github-open_light",
+      "workflows": "_folder-workflows-open_light",
+      "ci": "_folder-workflows-open_light",
+      ".circleci": "_folder-workflows-open_light",
+      ".buildkite": "_folder-workflows-open_light",
+      "pipelines": "_folder-workflows-open_light",
+      ".vscode": "_folder-vscode-open_light",
+      ".vscode-test": "_folder-vscode-open_light",
+      ".idea": "_folder-vscode-open_light",
+      ".zed": "_folder-vscode-open_light",
+      ".fleet": "_folder-vscode-open_light",
+      ".agents": "_folder-agents-open_light",
+      "agents": "_folder-agents-open_light",
+      ".claude": "_folder-agents-open_light",
+      ".gemini": "_folder-agents-open_light",
+      ".cursor": "_folder-agents-open_light",
+      ".codex": "_folder-agents-open_light",
+      ".copilot": "_folder-agents-open_light",
+      ".windsurf": "_folder-agents-open_light",
+      ".cline": "_folder-agents-open_light",
+      ".opencode": "_folder-agents-open_light",
+      ".aider": "_folder-agents-open_light",
+      "skills": "_folder-skills-open_light",
+      "skill": "_folder-skills-open_light",
+      "rules": "_folder-rules-open_light",
+      "policies": "_folder-rules-open_light",
+      "policy": "_folder-rules-open_light",
+      "context": "_folder-context-open_light",
+      "contexts": "_folder-context-open_light",
+      "prompts": "_folder-prompts-open_light",
+      "prompt": "_folder-prompts-open_light",
+      "instructions": "_folder-prompts-open_light",
+      ".specify": "_folder-specs-open_light",
+      "specifications": "_folder-specs-open_light",
+      "plans": "_folder-specs-open_light",
+      "memory": "_folder-memory-open_light",
+      "memories": "_folder-memory-open_light",
+      "templates": "_folder-templates-open_light",
+      "template": "_folder-templates-open_light",
+      "presets": "_folder-templates-open_light",
+      "scaffolds": "_folder-templates-open_light",
+      "snippets": "_folder-templates-open_light",
+      "graphify-out": "_folder-graphify-open_light",
+      "graphify": "_folder-graphify-open_light",
+      "graph": "_folder-graphify-open_light",
+      "graphs": "_folder-graphify-open_light",
+      "cache": "_folder-cache-open_light",
+      ".cache": "_folder-cache-open_light",
+      "__pycache__": "_folder-cache-open_light",
+      ".pytest_cache": "_folder-cache-open_light",
+      ".mypy_cache": "_folder-cache-open_light",
+      ".ruff_cache": "_folder-cache-open_light",
+      ".gradle": "_folder-cache-open_light",
+      ".kotlin": "_folder-cache-open_light",
+      ".dart_tool": "_folder-cache-open_light",
+      "tmp": "_folder-cache-open_light",
+      "temp": "_folder-cache-open_light",
+      ".tmp": "_folder-cache-open_light",
+      ".temp": "_folder-cache-open_light",
+      ".venv": "_folder-venv-open_light",
+      "venv": "_folder-venv-open_light",
+      "env": "_folder-venv-open_light",
+      ".env": "_folder-venv-open_light",
+      "virtualenv": "_folder-venv-open_light",
+      "site-packages": "_folder-venv-open_light",
+      "views": "_folder-views-open_light",
+      "view": "_folder-views-open_light",
+      "screens": "_folder-views-open_light",
+      "screen": "_folder-views-open_light",
+      "pages": "_folder-views-open_light",
+      "page": "_folder-views-open_light",
+      "layouts": "_folder-views-open_light",
+      "layout": "_folder-views-open_light",
+      "ui": "_folder-views-open_light",
+      "components": "_folder-components-open_light",
+      "component": "_folder-components-open_light",
+      "widgets": "_folder-components-open_light",
+      "widget": "_folder-components-open_light",
+      "controls": "_folder-components-open_light",
+      "elements": "_folder-components-open_light",
+      "models": "_folder-models-open_light",
+      "model": "_folder-models-open_light",
+      "entities": "_folder-models-open_light",
+      "entity": "_folder-models-open_light",
+      "domain": "_folder-models-open_light",
+      "types": "_folder-models-open_light",
+      "schemas": "_folder-models-open_light",
+      "schema": "_folder-models-open_light",
+      "dto": "_folder-models-open_light",
+      "services": "_folder-services-open_light",
+      "service": "_folder-services-open_light",
+      "api": "_folder-services-open_light",
+      "apis": "_folder-services-open_light",
+      "network": "_folder-services-open_light",
+      "networking": "_folder-services-open_light",
+      "providers": "_folder-services-open_light",
+      "repositories": "_folder-services-open_light",
+      "controllers": "_folder-controllers-open_light",
+      "controller": "_folder-controllers-open_light",
+      "handlers": "_folder-controllers-open_light",
+      "viewmodels": "_folder-controllers-open_light",
+      "viewmodel": "_folder-controllers-open_light",
+      "managers": "_folder-controllers-open_light",
+      "presenters": "_folder-controllers-open_light",
+      "utils": "_folder-utils-open_light",
+      "util": "_folder-utils-open_light",
+      "utilities": "_folder-utils-open_light",
+      "helpers": "_folder-utils-open_light",
+      "helper": "_folder-utils-open_light",
+      "common": "_folder-utils-open_light",
+      "shared": "_folder-utils-open_light",
+      "support": "_folder-utils-open_light",
+      "core": "_folder-utils-open_light",
+      "extensions": "_folder-utils-open_light",
+      "hooks": "_folder-hooks-open_light",
+      "hook": "_folder-hooks-open_light",
+      ".husky": "_folder-hooks-open_light",
+      "middleware": "_folder-hooks-open_light",
+      "middlewares": "_folder-hooks-open_light",
+      "interceptors": "_folder-hooks-open_light",
+      "routes": "_folder-routes-open_light",
+      "router": "_folder-routes-open_light",
+      "routing": "_folder-routes-open_light",
+      "navigation": "_folder-routes-open_light",
+      "store": "_folder-store-open_light",
+      "stores": "_folder-store-open_light",
+      "state": "_folder-store-open_light",
+      "redux": "_folder-store-open_light",
+      "bloc": "_folder-store-open_light",
+      "blocs": "_folder-store-open_light",
+      "data": "_folder-data-open_light",
+      "database": "_folder-data-open_light",
+      "db": "_folder-data-open_light",
+      "migrations": "_folder-data-open_light",
+      "sql": "_folder-data-open_light",
+      "storage": "_folder-data-open_light",
+      "fixtures": "_folder-data-open_light",
+      "seeds": "_folder-data-open_light",
+      "seeders": "_folder-data-open_light",
+      "localization": "_folder-i18n-open_light",
+      "localizations": "_folder-i18n-open_light",
+      "l10n": "_folder-i18n-open_light",
+      "i18n": "_folder-i18n-open_light",
+      "locales": "_folder-i18n-open_light",
+      "locale": "_folder-i18n-open_light",
+      "lang": "_folder-i18n-open_light",
+      "languages": "_folder-i18n-open_light",
+      "translations": "_folder-i18n-open_light",
+      "en.lproj": "_folder-i18n-open_light",
+      "tr.lproj": "_folder-i18n-open_light",
+      "ro.lproj": "_folder-i18n-open_light",
+      "de.lproj": "_folder-i18n-open_light",
+      "fr.lproj": "_folder-i18n-open_light",
+      "es.lproj": "_folder-i18n-open_light",
+      "it.lproj": "_folder-i18n-open_light",
+      "base.lproj": "_folder-i18n-open_light",
+      "da.lproj": "_folder-i18n-open_light",
+      "sv.lproj": "_folder-i18n-open_light",
+      "ko.lproj": "_folder-i18n-open_light",
+      "no.lproj": "_folder-i18n-open_light",
+      "fi.lproj": "_folder-i18n-open_light",
+      "nl.lproj": "_folder-i18n-open_light",
+      "pt.lproj": "_folder-i18n-open_light",
+      "ja.lproj": "_folder-i18n-open_light",
+      "ru.lproj": "_folder-i18n-open_light",
+      "pl.lproj": "_folder-i18n-open_light",
+      "ar.lproj": "_folder-i18n-open_light",
+      "el.lproj": "_folder-i18n-open_light",
+      "hu.lproj": "_folder-i18n-open_light",
+      "cs.lproj": "_folder-i18n-open_light",
+      "uk.lproj": "_folder-i18n-open_light",
+      "zh_cn.lproj": "_folder-i18n-open_light",
+      "zh_tw.lproj": "_folder-i18n-open_light",
+      "zh-hans.lproj": "_folder-i18n-open_light",
+      "zh-hant.lproj": "_folder-i18n-open_light",
+      "pt-br.lproj": "_folder-i18n-open_light",
+      "en-us": "_folder-i18n-open_light",
+      "tr-tr": "_folder-i18n-open_light",
+      "values-tr": "_folder-i18n-open_light",
+      "values-ro": "_folder-i18n-open_light",
+      "values-de": "_folder-i18n-open_light",
+      "values-en": "_folder-i18n-open_light",
+      "android": "_folder-mobile-open_light",
+      "ios": "_folder-mobile-open_light",
+      "mobile": "_folder-mobile-open_light",
+      "harmonyos": "_folder-mobile-open_light",
+      "ohos": "_folder-mobile-open_light",
+      "flutter": "_folder-mobile-open_light",
+      "runner": "_folder-mobile-open_light",
+      "macos": "_folder-desktop-open_light",
+      "windows": "_folder-desktop-open_light",
+      "linux": "_folder-desktop-open_light",
+      "desktop": "_folder-desktop-open_light",
+      "apple": "_folder-desktop-open_light",
+      "darwin": "_folder-desktop-open_light",
+      "web": "_folder-web-open_light",
+      "www": "_folder-web-open_light",
+      "site": "_folder-web-open_light",
+      "public_html": "_folder-web-open_light",
+      "wwwroot": "_folder-web-open_light",
+      "website": "_folder-web-open_light",
+      "wp-content": "_folder-web-open_light",
+      "wp-admin": "_folder-web-open_light",
+      "wp-includes": "_folder-web-open_light",
+      "secrets": "_folder-secure-open_light",
+      ".secrets": "_folder-secure-open_light",
+      "keys": "_folder-secure-open_light",
+      "certs": "_folder-secure-open_light",
+      "certificates": "_folder-secure-open_light",
+      "private": "_folder-secure-open_light",
+      ".ssh": "_folder-secure-open_light",
+      "security": "_folder-secure-open_light",
+      "auth": "_folder-secure-open_light",
+      "credentials": "_folder-secure-open_light",
+      "logs": "_folder-logs-open_light",
+      "log": "_folder-logs-open_light",
+      "examples": "_folder-examples-open_light",
+      "example": "_folder-examples-open_light",
+      "samples": "_folder-examples-open_light",
+      "sample": "_folder-examples-open_light",
+      "demo": "_folder-examples-open_light",
+      "demos": "_folder-examples-open_light",
+      "showcase": "_folder-examples-open_light",
+      "packaging": "_folder-release-open_light",
+      "installer": "_folder-release-open_light",
+      "deploy": "_folder-release-open_light",
+      "deployment": "_folder-release-open_light",
+      "release": "_folder-release-open_light",
+      "releases": "_folder-release-open_light",
+      "distribution": "_folder-release-open_light",
+      "docker": "_folder-docker-open_light",
+      ".docker": "_folder-docker-open_light",
+      "containers": "_folder-docker-open_light",
+      ".devcontainer": "_folder-docker-open_light",
+      "k8s": "_folder-docker-open_light",
+      "kubernetes": "_folder-docker-open_light",
+      "helm": "_folder-docker-open_light",
+      "charts": "_folder-docker-open_light",
+      "terraform": "_folder-infra-open_light",
+      "infra": "_folder-infra-open_light",
+      "infrastructure": "_folder-infra-open_light",
+      "server": "_folder-infra-open_light",
+      "servers": "_folder-infra-open_light",
+      "backend": "_folder-infra-open_light",
+      "client": "_folder-client-open_light",
+      "clients": "_folder-client-open_light",
+      "frontend": "_folder-client-open_light",
+      "front": "_folder-client-open_light",
+      "app": "_folder-client-open_light",
+      "apps": "_folder-client-open_light",
+      "application": "_folder-client-open_light",
+      "download": "_folder-download-open_light",
+      "downloads": "_folder-download-open_light",
+      "backup": "_folder-archive-open_light",
+      "backups": "_folder-archive-open_light",
+      "archive": "_folder-archive-open_light",
+      "archived": "_folder-archive-open_light",
+      "old": "_folder-archive-open_light",
+      "legacy": "_folder-archive-open_light",
+      "deprecated": "_folder-archive-open_light",
+      "attic": "_folder-archive-open_light",
+      "include": "_folder-include-open_light",
+      "includes": "_folder-include-open_light",
+      "inc": "_folder-include-open_light",
+      "headers": "_folder-include-open_light",
+      "plugins": "_folder-plugins-open_light",
+      "plugin": "_folder-plugins-open_light",
+      "addons": "_folder-plugins-open_light",
+      "modules": "_folder-plugins-open_light",
+      "mods": "_folder-plugins-open_light",
+      "themes": "_folder-themes-open_light",
+      "theme": "_folder-themes-open_light",
+      "styles": "_folder-themes-open_light",
+      "style": "_folder-themes-open_light",
+      "css": "_folder-themes-open_light",
+      "scss": "_folder-themes-open_light",
+      "sass": "_folder-themes-open_light",
+      "stylesheets": "_folder-themes-open_light",
+      "vscode-themes": "_folder-themes-open_light",
+      "icon_themes": "_folder-themes-open_light",
+      "tasks": "_folder-tasks-open_light",
+      "jobs": "_folder-tasks-open_light",
+      "cron": "_folder-tasks-open_light",
+      "schedules": "_folder-tasks-open_light",
+      "queue": "_folder-tasks-open_light",
+      "queues": "_folder-tasks-open_light",
+      "mock": "_folder-mocks-open_light",
+      "mocks": "_folder-mocks-open_light",
+      "__mocks__": "_folder-mocks-open_light",
+      "stubs": "_folder-mocks-open_light",
+      "fakes": "_folder-mocks-open_light",
+      "benchmark": "_folder-benchmark-open_light",
+      "benchmarks": "_folder-benchmark-open_light",
+      "perf": "_folder-benchmark-open_light",
+      "performance": "_folder-benchmark-open_light",
+      "profiling": "_folder-benchmark-open_light",
+      "reports": "_folder-reports-open_light",
+      "report": "_folder-reports-open_light",
+      "analytics": "_folder-reports-open_light",
+      "metrics": "_folder-reports-open_light",
+      "stats": "_folder-reports-open_light",
+      "coverage": "_folder-reports-open_light",
+      "notebooks": "_folder-notebooks-open_light",
+      "notebook": "_folder-notebooks-open_light",
+      "drivers": "_folder-drivers-open_light",
+      "driver": "_folder-drivers-open_light",
+      "firmware": "_folder-drivers-open_light",
+      "hardware": "_folder-drivers-open_light",
+      "kernel": "_folder-drivers-open_light",
+      "patch": "_folder-patches-open_light",
+      "patches": "_folder-patches-open_light",
+      "diffs": "_folder-patches-open_light",
+      "upstream-check": "_folder-patches-open_light",
+      "sessions": "_folder-sessions-open_light",
+      "history": "_folder-sessions-open_light",
+      "admin": "_folder-users-open_light",
+      "user": "_folder-users-open_light",
+      "users": "_folder-users-open_light",
+      "account": "_folder-users-open_light",
+      "accounts": "_folder-users-open_light",
+      "profile": "_folder-users-open_light",
+      "profiles": "_folder-users-open_light",
+      "members": "_folder-users-open_light",
+      "people": "_folder-users-open_light",
+      "team": "_folder-users-open_light",
+      "mail": "_folder-mail-open_light",
+      "email": "_folder-mail-open_light",
+      "emails": "_folder-mail-open_light",
+      "messages": "_folder-mail-open_light",
+      "notifications": "_folder-mail-open_light",
+      "dev": "_folder-debug-open_light",
+      "development": "_folder-debug-open_light",
+      "debug": "_folder-debug-open_light",
+      "experimental": "_folder-experimental-open_light",
+      "experiments": "_folder-experimental-open_light",
+      "sandbox": "_folder-experimental-open_light",
+      "lab": "_folder-experimental-open_light",
+      "labs": "_folder-experimental-open_light",
+      "research": "_folder-experimental-open_light",
+      "poc": "_folder-experimental-open_light",
+      "prototypes": "_folder-experimental-open_light",
+      "scratch": "_folder-experimental-open_light",
+      "playground": "_folder-experimental-open_light",
+      "main": "_folder-home-open_light",
+      "home": "_folder-home-open_light",
+      "root": "_folder-home-open_light",
+      "gradle": "_folder-gradle-open_light",
+      "wrapper": "_folder-gradle-open_light",
+      "buildsrc": "_folder-gradle-open_light",
+      "xcshareddata": "_folder-xcode-open_light",
+      "xcschemes": "_folder-xcode-open_light",
+      "xcuserdata": "_folder-xcode-open_light",
+      "project.xcworkspace": "_folder-xcode-open_light",
+      ".swiftpm": "_folder-xcode-open_light",
+      "swiftpm": "_folder-xcode-open_light",
+      "xcode": "_folder-xcode-open_light",
+      "java": "_folder-languages-open_light",
+      "kotlin": "_folder-languages-open_light",
+      "swift": "_folder-languages-open_light",
+      "js": "_folder-languages-open_light",
+      "ts": "_folder-languages-open_light",
+      "python": "_folder-languages-open_light",
+      "php": "_folder-languages-open_light",
+      "dart": "_folder-languages-open_light",
+      "go": "_folder-languages-open_light",
+      "rust": "_folder-languages-open_light",
+      "csharp": "_folder-languages-open_light",
+      "cpp": "_folder-languages-open_light",
+      "update": "_folder-update-open_light",
+      "updates": "_folder-update-open_light",
+      "updater": "_folder-update-open_light"
+    },
+    "languageIds": {
+      "swift": "_swift_light",
+      "dart": "_dart_light",
+      "kotlin": "_kotlin_light",
+      "python": "_python_light",
+      "javascript": "_javascript_light",
+      "typescript": "_typescript_light",
+      "javascriptreact": "_react_light",
+      "typescriptreact": "_react-ts_light",
+      "c": "_c_light",
+      "cpp": "_cpp_light",
+      "cuda-cpp": "_cpp_light",
+      "csharp": "_csharp_light",
+      "objective-c": "_objc_light",
+      "objective-cpp": "_objcpp_light",
+      "java": "_java_light",
+      "go": "_go_light",
+      "rust": "_rust_light",
+      "ruby": "_ruby_light",
+      "php": "_php_light",
+      "lua": "_lua_light",
+      "r": "_r_light",
+      "perl": "_perl_light",
+      "perl6": "_perl_light",
+      "raku": "_perl_light",
+      "shellscript": "_shell_light",
+      "bat": "_batch_light",
+      "powershell": "_powershell_light",
+      "html": "_html_light",
+      "css": "_css_light",
+      "scss": "_sass_light",
+      "sass": "_sass_light",
+      "less": "_less_light",
+      "xml": "_xml_light",
+      "xsl": "_xml_light",
+      "json": "_json_light",
+      "jsonc": "_json_light",
+      "jsonl": "_json_light",
+      "yaml": "_yaml_light",
+      "toml": "_toml_light",
+      "ini": "_settings_light",
+      "properties": "_settings_light",
+      "dotenv": "_env_light",
+      "markdown": "_markdown_light",
+      "plaintext": "_text_light",
+      "log": "_log_light",
+      "sql": "_sql_light",
+      "dockerfile": "_docker_light",
+      "dockercompose": "_docker_light",
+      "makefile": "_makefile_light",
+      "git-commit": "_git_light",
+      "git-rebase": "_git_light",
+      "ignore": "_git_light",
+      "diff": "_diff_light",
+      "latex": "_tex_light",
+      "tex": "_tex_light",
+      "bibtex": "_tex_light",
+      "vue": "_vue_light",
+      "svelte": "_svelte_light",
+      "astro": "_astro_light",
+      "graphql": "_graphql_light",
+      "proto3": "_proto_light",
+      "terraform": "_terraform_light",
+      "groovy": "_groovy_light",
+      "fsharp": "_fsharp_light",
+      "vb": "_vb_light",
+      "clojure": "_clojure_light",
+      "haskell": "_haskell_light",
+      "elixir": "_elixir_light",
+      "erlang": "_erlang_light",
+      "julia": "_julia_light",
+      "scala": "_scala_light",
+      "razor": "_razor_light",
+      "aspnetcorerazor": "_razor_light",
+      "jupyter": "_notebook_light",
+      "ets": "_arkts_light",
+      "applescript": "_applescript_light",
+      "instructions": "_agent_light",
+      "skill": "_skill_light",
+      "jinja": "_template_light",
+      "handlebars": "_template_light",
+      "pug": "_template_light",
+      "twig": "_template_light"
+    }
+  }
+}

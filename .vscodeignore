@@ -5,6 +5,7 @@
 vsc-extension-quickstart.md
 extension.toml
 themes/**
+icon_themes/**
 palettes.json
 scripts/**
 main.jpg

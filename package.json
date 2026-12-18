@@ -32,7 +32,8 @@
         "devora",
         "dark",
         "light",
-        "theme"
+        "theme",
+        "icons"
     ],
     "scripts": {
         "build": "python3 scripts/build.py",
@@ -59,6 +60,20 @@
                 "label": "DevoraBB Light",
                 "uiTheme": "vs",
                 "path": "./vscode-themes/DevoraBB-light-color-theme.json"
+            }
+        ],
+        "iconThemes": [
+            {
+                "id": "devorabb-icons",
+                "label": "DevoraBB Icons",
+                "path": "./vscode-themes/DevoraBB-icon-theme.json"
+            }
+        ],
+        "productIconThemes": [
+            {
+                "id": "devorabb-product-icons",
+                "label": "DevoraBB Product Icons",
+                "path": "./vscode-themes/DevoraBB-product-icon-theme.json"
             }
         ]
     }
