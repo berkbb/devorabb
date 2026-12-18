@@ -14,6 +14,7 @@ import io
 import json
 import math
 import pathlib
+import re
 from typing import Any, Iterable
 
 FILE_STROKE = 1.15
@@ -22,6 +23,9 @@ MATERIAL_DATA_PATH = pathlib.Path(__file__).with_name("material_symbols.json")
 FONT_UPM = 1000
 FONT_FIRST_CODEPOINT = 0xE000
 ZED_ICON_SCHEMA = "https://zed.dev/schema/icon_themes/v0.3.0.json"
+# Zed refuses extensions that ship themes together with icon themes, so the icon theme is its own
+# extension in this sub-directory. The SVG files live there too and VS Code reads them from it.
+ZED_ICON_DIR = "icon-theme"
 MIN_ICON_CONTRAST = 3.0
 HALO_WIDTH = 1.3  # outline in the side bar colour; keeps icons legible on accent-coloured selections
 FONT_TIMESTAMP = 3850070400  # fixed head.created/modified (2026-01-01, 1904 epoch) for reproducible builds
@@ -1597,7 +1601,7 @@ def vscode_icon_theme(svgs: list[str]) -> dict[str, Any]:
     defs: dict[str, Any] = {}
     for mode, suffix in (("dark", ""), ("light", "_light")):
         for name in svgs:
-            defs[f"_{name}{suffix}"] = {"iconPath": f"../icons/{mode}/{name}.svg"}
+            defs[f"_{name}{suffix}"] = {"iconPath": f"../{ZED_ICON_DIR}/icons/{mode}/{name}.svg"}
     theme: dict[str, Any] = {"hidesExplorerArrows": False, "iconDefinitions": defs}
     theme.update(section(""))
     theme["light"] = section("_light")
@@ -1734,9 +1738,26 @@ def paths(spec: dict[str, Any], root: pathlib.Path) -> dict[str, pathlib.Path]:
         "vscode_icons": root / "vscode-themes" / f"{fam}-icon-theme.json",
         "vscode_product": root / "vscode-themes" / f"{fam}-product-icon-theme.json",
         "font": root / "vscode-themes" / f"{fam}-product-icons.woff",
-        "zed_icons": root / "icon_themes" / f"{fam.lower()}-icons.json",
-        "svg_dir": root / "icons",
+        "zed_icons": root / ZED_ICON_DIR / "icon_themes" / f"{fam.lower()}-icons.json",
+        "zed_manifest": root / ZED_ICON_DIR / "extension.toml",
+        "svg_dir": root / ZED_ICON_DIR / "icons",
     }
+
+
+def zed_icon_manifest(spec: dict[str, Any], root: pathlib.Path) -> str:
+    """Manifest of the Zed icon extension; version, authors and repository follow the theme's."""
+    theme = (root / "extension.toml").read_text(encoding="utf-8")
+    field = lambda key: re.search(rf"^{key} = .*$", theme, re.M).group(0)  # noqa: E731
+    fam = spec["family"]
+    return "\n".join([
+        f'id = "{fam.lower()}-icons"',
+        f'name = "{fam} Icons"',
+        field("version"),
+        "schema_version = 1",
+        field("authors"),
+        f'description = "File and folder icons for the {fam} theme: Material Symbols and language monograms in dark and light sets."',
+        field("repository"),
+    ]) + "\n"
 
 
 def text_outputs(spec: dict[str, Any], root: pathlib.Path) -> list[tuple[pathlib.Path, str]]:
@@ -1752,6 +1773,9 @@ def text_outputs(spec: dict[str, Any], root: pathlib.Path) -> list[tuple[pathlib
             out.append((p["svg_dir"] / mode / f"{name}.svg", render_svg(shapes, colors[role], variant["ui"]["sideBarBg"])))
     out.append((p["vscode_icons"], dump(vscode_icon_theme(svgs))))
     out.append((p["zed_icons"], dump(zed_icon_theme(spec, svgs))))
+    out.append((p["zed_manifest"], zed_icon_manifest(spec, root)))
+    for name in ("LICENSE.txt", "NOTICE"):  # the Zed icon extension is packaged from its own directory
+        out.append((root / ZED_ICON_DIR / name, (root / name).read_text(encoding="utf-8")))
     out.append((p["vscode_product"], dump(product_icon_theme(spec))))
     return out
 

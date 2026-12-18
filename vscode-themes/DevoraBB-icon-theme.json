@@ -2,1954 +2,1954 @@
   "hidesExplorerArrows": false,
   "iconDefinitions": {
     "_3d": {
-      "iconPath": "../icons/dark/3d.svg"
+      "iconPath": "../icon-theme/icons/dark/3d.svg"
     },
     "_agent": {
-      "iconPath": "../icons/dark/agent.svg"
+      "iconPath": "../icon-theme/icons/dark/agent.svg"
     },
     "_android": {
-      "iconPath": "../icons/dark/android.svg"
+      "iconPath": "../icon-theme/icons/dark/android.svg"
     },
     "_applescript": {
-      "iconPath": "../icons/dark/applescript.svg"
+      "iconPath": "../icon-theme/icons/dark/applescript.svg"
     },
     "_archive": {
-      "iconPath": "../icons/dark/archive.svg"
+      "iconPath": "../icon-theme/icons/dark/archive.svg"
     },
     "_arkts": {
-      "iconPath": "../icons/dark/arkts.svg"
+      "iconPath": "../icon-theme/icons/dark/arkts.svg"
     },
     "_asm": {
-      "iconPath": "../icons/dark/asm.svg"
+      "iconPath": "../icon-theme/icons/dark/asm.svg"
     },
     "_astro": {
-      "iconPath": "../icons/dark/astro.svg"
+      "iconPath": "../icon-theme/icons/dark/astro.svg"
     },
     "_audio": {
-      "iconPath": "../icons/dark/audio.svg"
+      "iconPath": "../icon-theme/icons/dark/audio.svg"
     },
     "_authors": {
-      "iconPath": "../icons/dark/authors.svg"
+      "iconPath": "../icon-theme/icons/dark/authors.svg"
     },
     "_backup": {
-      "iconPath": "../icons/dark/backup.svg"
+      "iconPath": "../icon-theme/icons/dark/backup.svg"
     },
     "_batch": {
-      "iconPath": "../icons/dark/batch.svg"
+      "iconPath": "../icon-theme/icons/dark/batch.svg"
     },
     "_binary": {
-      "iconPath": "../icons/dark/binary.svg"
+      "iconPath": "../icon-theme/icons/dark/binary.svg"
     },
     "_brew": {
-      "iconPath": "../icons/dark/brew.svg"
+      "iconPath": "../icon-theme/icons/dark/brew.svg"
     },
     "_c": {
-      "iconPath": "../icons/dark/c.svg"
+      "iconPath": "../icon-theme/icons/dark/c.svg"
     },
     "_calendar": {
-      "iconPath": "../icons/dark/calendar.svg"
+      "iconPath": "../icon-theme/icons/dark/calendar.svg"
     },
     "_certificate": {
-      "iconPath": "../icons/dark/certificate.svg"
+      "iconPath": "../icon-theme/icons/dark/certificate.svg"
     },
     "_changelog": {
-      "iconPath": "../icons/dark/changelog.svg"
+      "iconPath": "../icon-theme/icons/dark/changelog.svg"
     },
     "_checksum": {
-      "iconPath": "../icons/dark/checksum.svg"
+      "iconPath": "../icon-theme/icons/dark/checksum.svg"
     },
     "_chevron-down": {
-      "iconPath": "../icons/dark/chevron-down.svg"
+      "iconPath": "../icon-theme/icons/dark/chevron-down.svg"
     },
     "_chevron-right": {
-      "iconPath": "../icons/dark/chevron-right.svg"
+      "iconPath": "../icon-theme/icons/dark/chevron-right.svg"
     },
     "_ci": {
-      "iconPath": "../icons/dark/ci.svg"
+      "iconPath": "../icon-theme/icons/dark/ci.svg"
     },
     "_clojure": {
-      "iconPath": "../icons/dark/clojure.svg"
+      "iconPath": "../icon-theme/icons/dark/clojure.svg"
     },
     "_cloud": {
-      "iconPath": "../icons/dark/cloud.svg"
+      "iconPath": "../icon-theme/icons/dark/cloud.svg"
     },
     "_cobol": {
-      "iconPath": "../icons/dark/cobol.svg"
+      "iconPath": "../icon-theme/icons/dark/cobol.svg"
     },
     "_console": {
-      "iconPath": "../icons/dark/console.svg"
+      "iconPath": "../icon-theme/icons/dark/console.svg"
     },
     "_contact": {
-      "iconPath": "../icons/dark/contact.svg"
+      "iconPath": "../icon-theme/icons/dark/contact.svg"
     },
     "_contributing": {
-      "iconPath": "../icons/dark/contributing.svg"
+      "iconPath": "../icon-theme/icons/dark/contributing.svg"
     },
     "_cpp": {
-      "iconPath": "../icons/dark/cpp.svg"
+      "iconPath": "../icon-theme/icons/dark/cpp.svg"
     },
     "_crystal": {
-      "iconPath": "../icons/dark/crystal.svg"
+      "iconPath": "../icon-theme/icons/dark/crystal.svg"
     },
     "_csharp": {
-      "iconPath": "../icons/dark/csharp.svg"
+      "iconPath": "../icon-theme/icons/dark/csharp.svg"
     },
     "_css": {
-      "iconPath": "../icons/dark/css.svg"
+      "iconPath": "../icon-theme/icons/dark/css.svg"
     },
     "_cuda": {
-      "iconPath": "../icons/dark/cuda.svg"
+      "iconPath": "../icon-theme/icons/dark/cuda.svg"
     },
     "_dart": {
-      "iconPath": "../icons/dark/dart.svg"
+      "iconPath": "../icon-theme/icons/dark/dart.svg"
     },
     "_dart-misc": {
-      "iconPath": "../icons/dark/dart-misc.svg"
+      "iconPath": "../icon-theme/icons/dark/dart-misc.svg"
     },
     "_data": {
-      "iconPath": "../icons/dark/data.svg"
+      "iconPath": "../icon-theme/icons/dark/data.svg"
     },
     "_database": {
-      "iconPath": "../icons/dark/database.svg"
+      "iconPath": "../icon-theme/icons/dark/database.svg"
     },
     "_design": {
-      "iconPath": "../icons/dark/design.svg"
+      "iconPath": "../icon-theme/icons/dark/design.svg"
     },
     "_diff": {
-      "iconPath": "../icons/dark/diff.svg"
+      "iconPath": "../icon-theme/icons/dark/diff.svg"
     },
     "_disc": {
-      "iconPath": "../icons/dark/disc.svg"
+      "iconPath": "../icon-theme/icons/dark/disc.svg"
     },
     "_dlang": {
-      "iconPath": "../icons/dark/dlang.svg"
+      "iconPath": "../icon-theme/icons/dark/dlang.svg"
     },
     "_docker": {
-      "iconPath": "../icons/dark/docker.svg"
+      "iconPath": "../icon-theme/icons/dark/docker.svg"
     },
     "_document": {
-      "iconPath": "../icons/dark/document.svg"
+      "iconPath": "../icon-theme/icons/dark/document.svg"
     },
     "_editorconfig": {
-      "iconPath": "../icons/dark/editorconfig.svg"
+      "iconPath": "../icon-theme/icons/dark/editorconfig.svg"
     },
     "_elixir": {
-      "iconPath": "../icons/dark/elixir.svg"
+      "iconPath": "../icon-theme/icons/dark/elixir.svg"
     },
     "_elm": {
-      "iconPath": "../icons/dark/elm.svg"
+      "iconPath": "../icon-theme/icons/dark/elm.svg"
     },
     "_env": {
-      "iconPath": "../icons/dark/env.svg"
+      "iconPath": "../icon-theme/icons/dark/env.svg"
     },
     "_erlang": {
-      "iconPath": "../icons/dark/erlang.svg"
+      "iconPath": "../icon-theme/icons/dark/erlang.svg"
     },
     "_favicon": {
-      "iconPath": "../icons/dark/favicon.svg"
+      "iconPath": "../icon-theme/icons/dark/favicon.svg"
     },
     "_file": {
-      "iconPath": "../icons/dark/file.svg"
+      "iconPath": "../icon-theme/icons/dark/file.svg"
     },
     "_folder": {
-      "iconPath": "../icons/dark/folder.svg"
+      "iconPath": "../icon-theme/icons/dark/folder.svg"
     },
     "_folder-agents": {
-      "iconPath": "../icons/dark/folder-agents.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-agents.svg"
     },
     "_folder-agents-open": {
-      "iconPath": "../icons/dark/folder-agents-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-agents-open.svg"
     },
     "_folder-archive": {
-      "iconPath": "../icons/dark/folder-archive.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-archive.svg"
     },
     "_folder-archive-open": {
-      "iconPath": "../icons/dark/folder-archive-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-archive-open.svg"
     },
     "_folder-assets": {
-      "iconPath": "../icons/dark/folder-assets.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-assets.svg"
     },
     "_folder-assets-open": {
-      "iconPath": "../icons/dark/folder-assets-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-assets-open.svg"
     },
     "_folder-audio": {
-      "iconPath": "../icons/dark/folder-audio.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-audio.svg"
     },
     "_folder-audio-open": {
-      "iconPath": "../icons/dark/folder-audio-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-audio-open.svg"
     },
     "_folder-benchmark": {
-      "iconPath": "../icons/dark/folder-benchmark.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-benchmark.svg"
     },
     "_folder-benchmark-open": {
-      "iconPath": "../icons/dark/folder-benchmark-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-benchmark-open.svg"
     },
     "_folder-build": {
-      "iconPath": "../icons/dark/folder-build.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-build.svg"
     },
     "_folder-build-open": {
-      "iconPath": "../icons/dark/folder-build-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-build-open.svg"
     },
     "_folder-cache": {
-      "iconPath": "../icons/dark/folder-cache.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-cache.svg"
     },
     "_folder-cache-open": {
-      "iconPath": "../icons/dark/folder-cache-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-cache-open.svg"
     },
     "_folder-client": {
-      "iconPath": "../icons/dark/folder-client.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-client.svg"
     },
     "_folder-client-open": {
-      "iconPath": "../icons/dark/folder-client-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-client-open.svg"
     },
     "_folder-components": {
-      "iconPath": "../icons/dark/folder-components.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-components.svg"
     },
     "_folder-components-open": {
-      "iconPath": "../icons/dark/folder-components-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-components-open.svg"
     },
     "_folder-config": {
-      "iconPath": "../icons/dark/folder-config.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-config.svg"
     },
     "_folder-config-open": {
-      "iconPath": "../icons/dark/folder-config-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-config-open.svg"
     },
     "_folder-context": {
-      "iconPath": "../icons/dark/folder-context.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-context.svg"
     },
     "_folder-context-open": {
-      "iconPath": "../icons/dark/folder-context-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-context-open.svg"
     },
     "_folder-controllers": {
-      "iconPath": "../icons/dark/folder-controllers.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-controllers.svg"
     },
     "_folder-controllers-open": {
-      "iconPath": "../icons/dark/folder-controllers-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-controllers-open.svg"
     },
     "_folder-data": {
-      "iconPath": "../icons/dark/folder-data.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-data.svg"
     },
     "_folder-data-open": {
-      "iconPath": "../icons/dark/folder-data-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-data-open.svg"
     },
     "_folder-debug": {
-      "iconPath": "../icons/dark/folder-debug.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-debug.svg"
     },
     "_folder-debug-open": {
-      "iconPath": "../icons/dark/folder-debug-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-debug-open.svg"
     },
     "_folder-desktop": {
-      "iconPath": "../icons/dark/folder-desktop.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-desktop.svg"
     },
     "_folder-desktop-open": {
-      "iconPath": "../icons/dark/folder-desktop-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-desktop-open.svg"
     },
     "_folder-docker": {
-      "iconPath": "../icons/dark/folder-docker.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-docker.svg"
     },
     "_folder-docker-open": {
-      "iconPath": "../icons/dark/folder-docker-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-docker-open.svg"
     },
     "_folder-docs": {
-      "iconPath": "../icons/dark/folder-docs.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-docs.svg"
     },
     "_folder-docs-open": {
-      "iconPath": "../icons/dark/folder-docs-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-docs-open.svg"
     },
     "_folder-download": {
-      "iconPath": "../icons/dark/folder-download.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-download.svg"
     },
     "_folder-download-open": {
-      "iconPath": "../icons/dark/folder-download-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-download-open.svg"
     },
     "_folder-drivers": {
-      "iconPath": "../icons/dark/folder-drivers.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-drivers.svg"
     },
     "_folder-drivers-open": {
-      "iconPath": "../icons/dark/folder-drivers-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-drivers-open.svg"
     },
     "_folder-examples": {
-      "iconPath": "../icons/dark/folder-examples.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-examples.svg"
     },
     "_folder-examples-open": {
-      "iconPath": "../icons/dark/folder-examples-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-examples-open.svg"
     },
     "_folder-experimental": {
-      "iconPath": "../icons/dark/folder-experimental.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-experimental.svg"
     },
     "_folder-experimental-open": {
-      "iconPath": "../icons/dark/folder-experimental-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-experimental-open.svg"
     },
     "_folder-fonts": {
-      "iconPath": "../icons/dark/folder-fonts.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-fonts.svg"
     },
     "_folder-fonts-open": {
-      "iconPath": "../icons/dark/folder-fonts-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-fonts-open.svg"
     },
     "_folder-git": {
-      "iconPath": "../icons/dark/folder-git.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-git.svg"
     },
     "_folder-git-open": {
-      "iconPath": "../icons/dark/folder-git-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-git-open.svg"
     },
     "_folder-github": {
-      "iconPath": "../icons/dark/folder-github.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-github.svg"
     },
     "_folder-github-open": {
-      "iconPath": "../icons/dark/folder-github-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-github-open.svg"
     },
     "_folder-gradle": {
-      "iconPath": "../icons/dark/folder-gradle.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-gradle.svg"
     },
     "_folder-gradle-open": {
-      "iconPath": "../icons/dark/folder-gradle-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-gradle-open.svg"
     },
     "_folder-graphify": {
-      "iconPath": "../icons/dark/folder-graphify.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-graphify.svg"
     },
     "_folder-graphify-open": {
-      "iconPath": "../icons/dark/folder-graphify-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-graphify-open.svg"
     },
     "_folder-home": {
-      "iconPath": "../icons/dark/folder-home.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-home.svg"
     },
     "_folder-home-open": {
-      "iconPath": "../icons/dark/folder-home-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-home-open.svg"
     },
     "_folder-hooks": {
-      "iconPath": "../icons/dark/folder-hooks.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-hooks.svg"
     },
     "_folder-hooks-open": {
-      "iconPath": "../icons/dark/folder-hooks-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-hooks-open.svg"
     },
     "_folder-i18n": {
-      "iconPath": "../icons/dark/folder-i18n.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-i18n.svg"
     },
     "_folder-i18n-open": {
-      "iconPath": "../icons/dark/folder-i18n-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-i18n-open.svg"
     },
     "_folder-images": {
-      "iconPath": "../icons/dark/folder-images.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-images.svg"
     },
     "_folder-images-open": {
-      "iconPath": "../icons/dark/folder-images-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-images-open.svg"
     },
     "_folder-include": {
-      "iconPath": "../icons/dark/folder-include.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-include.svg"
     },
     "_folder-include-open": {
-      "iconPath": "../icons/dark/folder-include-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-include-open.svg"
     },
     "_folder-infra": {
-      "iconPath": "../icons/dark/folder-infra.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-infra.svg"
     },
     "_folder-infra-open": {
-      "iconPath": "../icons/dark/folder-infra-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-infra-open.svg"
     },
     "_folder-languages": {
-      "iconPath": "../icons/dark/folder-languages.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-languages.svg"
     },
     "_folder-languages-open": {
-      "iconPath": "../icons/dark/folder-languages-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-languages-open.svg"
     },
     "_folder-lib": {
-      "iconPath": "../icons/dark/folder-lib.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-lib.svg"
     },
     "_folder-lib-open": {
-      "iconPath": "../icons/dark/folder-lib-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-lib-open.svg"
     },
     "_folder-logs": {
-      "iconPath": "../icons/dark/folder-logs.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-logs.svg"
     },
     "_folder-logs-open": {
-      "iconPath": "../icons/dark/folder-logs-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-logs-open.svg"
     },
     "_folder-mail": {
-      "iconPath": "../icons/dark/folder-mail.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-mail.svg"
     },
     "_folder-mail-open": {
-      "iconPath": "../icons/dark/folder-mail-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-mail-open.svg"
     },
     "_folder-memory": {
-      "iconPath": "../icons/dark/folder-memory.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-memory.svg"
     },
     "_folder-memory-open": {
-      "iconPath": "../icons/dark/folder-memory-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-memory-open.svg"
     },
     "_folder-mobile": {
-      "iconPath": "../icons/dark/folder-mobile.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-mobile.svg"
     },
     "_folder-mobile-open": {
-      "iconPath": "../icons/dark/folder-mobile-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-mobile-open.svg"
     },
     "_folder-mocks": {
-      "iconPath": "../icons/dark/folder-mocks.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-mocks.svg"
     },
     "_folder-mocks-open": {
-      "iconPath": "../icons/dark/folder-mocks-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-mocks-open.svg"
     },
     "_folder-models": {
-      "iconPath": "../icons/dark/folder-models.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-models.svg"
     },
     "_folder-models-open": {
-      "iconPath": "../icons/dark/folder-models-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-models-open.svg"
     },
     "_folder-notebooks": {
-      "iconPath": "../icons/dark/folder-notebooks.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-notebooks.svg"
     },
     "_folder-notebooks-open": {
-      "iconPath": "../icons/dark/folder-notebooks-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-notebooks-open.svg"
     },
     "_folder-open": {
-      "iconPath": "../icons/dark/folder-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-open.svg"
     },
     "_folder-packages": {
-      "iconPath": "../icons/dark/folder-packages.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-packages.svg"
     },
     "_folder-packages-open": {
-      "iconPath": "../icons/dark/folder-packages-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-packages-open.svg"
     },
     "_folder-patches": {
-      "iconPath": "../icons/dark/folder-patches.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-patches.svg"
     },
     "_folder-patches-open": {
-      "iconPath": "../icons/dark/folder-patches-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-patches-open.svg"
     },
     "_folder-plugins": {
-      "iconPath": "../icons/dark/folder-plugins.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-plugins.svg"
     },
     "_folder-plugins-open": {
-      "iconPath": "../icons/dark/folder-plugins-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-plugins-open.svg"
     },
     "_folder-prompts": {
-      "iconPath": "../icons/dark/folder-prompts.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-prompts.svg"
     },
     "_folder-prompts-open": {
-      "iconPath": "../icons/dark/folder-prompts-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-prompts-open.svg"
     },
     "_folder-release": {
-      "iconPath": "../icons/dark/folder-release.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-release.svg"
     },
     "_folder-release-open": {
-      "iconPath": "../icons/dark/folder-release-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-release-open.svg"
     },
     "_folder-reports": {
-      "iconPath": "../icons/dark/folder-reports.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-reports.svg"
     },
     "_folder-reports-open": {
-      "iconPath": "../icons/dark/folder-reports-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-reports-open.svg"
     },
     "_folder-root": {
-      "iconPath": "../icons/dark/folder-root.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-root.svg"
     },
     "_folder-root-open": {
-      "iconPath": "../icons/dark/folder-root-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-root-open.svg"
     },
     "_folder-routes": {
-      "iconPath": "../icons/dark/folder-routes.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-routes.svg"
     },
     "_folder-routes-open": {
-      "iconPath": "../icons/dark/folder-routes-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-routes-open.svg"
     },
     "_folder-rules": {
-      "iconPath": "../icons/dark/folder-rules.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-rules.svg"
     },
     "_folder-rules-open": {
-      "iconPath": "../icons/dark/folder-rules-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-rules-open.svg"
     },
     "_folder-scripts": {
-      "iconPath": "../icons/dark/folder-scripts.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-scripts.svg"
     },
     "_folder-scripts-open": {
-      "iconPath": "../icons/dark/folder-scripts-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-scripts-open.svg"
     },
     "_folder-secure": {
-      "iconPath": "../icons/dark/folder-secure.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-secure.svg"
     },
     "_folder-secure-open": {
-      "iconPath": "../icons/dark/folder-secure-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-secure-open.svg"
     },
     "_folder-services": {
-      "iconPath": "../icons/dark/folder-services.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-services.svg"
     },
     "_folder-services-open": {
-      "iconPath": "../icons/dark/folder-services-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-services-open.svg"
     },
     "_folder-sessions": {
-      "iconPath": "../icons/dark/folder-sessions.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-sessions.svg"
     },
     "_folder-sessions-open": {
-      "iconPath": "../icons/dark/folder-sessions-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-sessions-open.svg"
     },
     "_folder-skills": {
-      "iconPath": "../icons/dark/folder-skills.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-skills.svg"
     },
     "_folder-skills-open": {
-      "iconPath": "../icons/dark/folder-skills-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-skills-open.svg"
     },
     "_folder-specs": {
-      "iconPath": "../icons/dark/folder-specs.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-specs.svg"
     },
     "_folder-specs-open": {
-      "iconPath": "../icons/dark/folder-specs-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-specs-open.svg"
     },
     "_folder-src": {
-      "iconPath": "../icons/dark/folder-src.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-src.svg"
     },
     "_folder-src-open": {
-      "iconPath": "../icons/dark/folder-src-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-src-open.svg"
     },
     "_folder-store": {
-      "iconPath": "../icons/dark/folder-store.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-store.svg"
     },
     "_folder-store-open": {
-      "iconPath": "../icons/dark/folder-store-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-store-open.svg"
     },
     "_folder-tasks": {
-      "iconPath": "../icons/dark/folder-tasks.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-tasks.svg"
     },
     "_folder-tasks-open": {
-      "iconPath": "../icons/dark/folder-tasks-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-tasks-open.svg"
     },
     "_folder-templates": {
-      "iconPath": "../icons/dark/folder-templates.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-templates.svg"
     },
     "_folder-templates-open": {
-      "iconPath": "../icons/dark/folder-templates-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-templates-open.svg"
     },
     "_folder-test": {
-      "iconPath": "../icons/dark/folder-test.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-test.svg"
     },
     "_folder-test-open": {
-      "iconPath": "../icons/dark/folder-test-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-test-open.svg"
     },
     "_folder-themes": {
-      "iconPath": "../icons/dark/folder-themes.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-themes.svg"
     },
     "_folder-themes-open": {
-      "iconPath": "../icons/dark/folder-themes-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-themes-open.svg"
     },
     "_folder-update": {
-      "iconPath": "../icons/dark/folder-update.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-update.svg"
     },
     "_folder-update-open": {
-      "iconPath": "../icons/dark/folder-update-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-update-open.svg"
     },
     "_folder-users": {
-      "iconPath": "../icons/dark/folder-users.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-users.svg"
     },
     "_folder-users-open": {
-      "iconPath": "../icons/dark/folder-users-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-users-open.svg"
     },
     "_folder-utils": {
-      "iconPath": "../icons/dark/folder-utils.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-utils.svg"
     },
     "_folder-utils-open": {
-      "iconPath": "../icons/dark/folder-utils-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-utils-open.svg"
     },
     "_folder-venv": {
-      "iconPath": "../icons/dark/folder-venv.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-venv.svg"
     },
     "_folder-venv-open": {
-      "iconPath": "../icons/dark/folder-venv-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-venv-open.svg"
     },
     "_folder-video": {
-      "iconPath": "../icons/dark/folder-video.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-video.svg"
     },
     "_folder-video-open": {
-      "iconPath": "../icons/dark/folder-video-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-video-open.svg"
     },
     "_folder-views": {
-      "iconPath": "../icons/dark/folder-views.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-views.svg"
     },
     "_folder-views-open": {
-      "iconPath": "../icons/dark/folder-views-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-views-open.svg"
     },
     "_folder-vscode": {
-      "iconPath": "../icons/dark/folder-vscode.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-vscode.svg"
     },
     "_folder-vscode-open": {
-      "iconPath": "../icons/dark/folder-vscode-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-vscode-open.svg"
     },
     "_folder-web": {
-      "iconPath": "../icons/dark/folder-web.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-web.svg"
     },
     "_folder-web-open": {
-      "iconPath": "../icons/dark/folder-web-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-web-open.svg"
     },
     "_folder-workflows": {
-      "iconPath": "../icons/dark/folder-workflows.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-workflows.svg"
     },
     "_folder-workflows-open": {
-      "iconPath": "../icons/dark/folder-workflows-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-workflows-open.svg"
     },
     "_folder-xcode": {
-      "iconPath": "../icons/dark/folder-xcode.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-xcode.svg"
     },
     "_folder-xcode-open": {
-      "iconPath": "../icons/dark/folder-xcode-open.svg"
+      "iconPath": "../icon-theme/icons/dark/folder-xcode-open.svg"
     },
     "_font": {
-      "iconPath": "../icons/dark/font.svg"
+      "iconPath": "../icon-theme/icons/dark/font.svg"
     },
     "_format": {
-      "iconPath": "../icons/dark/format.svg"
+      "iconPath": "../icon-theme/icons/dark/format.svg"
     },
     "_fortran": {
-      "iconPath": "../icons/dark/fortran.svg"
+      "iconPath": "../icon-theme/icons/dark/fortran.svg"
     },
     "_fsharp": {
-      "iconPath": "../icons/dark/fsharp.svg"
+      "iconPath": "../icon-theme/icons/dark/fsharp.svg"
     },
     "_gdscript": {
-      "iconPath": "../icons/dark/gdscript.svg"
+      "iconPath": "../icon-theme/icons/dark/gdscript.svg"
     },
     "_git": {
-      "iconPath": "../icons/dark/git.svg"
+      "iconPath": "../icon-theme/icons/dark/git.svg"
     },
     "_go": {
-      "iconPath": "../icons/dark/go.svg"
+      "iconPath": "../icon-theme/icons/dark/go.svg"
     },
     "_go-misc": {
-      "iconPath": "../icons/dark/go-misc.svg"
+      "iconPath": "../icon-theme/icons/dark/go-misc.svg"
     },
     "_gradle": {
-      "iconPath": "../icons/dark/gradle.svg"
+      "iconPath": "../icon-theme/icons/dark/gradle.svg"
     },
     "_graphify": {
-      "iconPath": "../icons/dark/graphify.svg"
+      "iconPath": "../icon-theme/icons/dark/graphify.svg"
     },
     "_graphql": {
-      "iconPath": "../icons/dark/graphql.svg"
+      "iconPath": "../icon-theme/icons/dark/graphql.svg"
     },
     "_groovy": {
-      "iconPath": "../icons/dark/groovy.svg"
+      "iconPath": "../icon-theme/icons/dark/groovy.svg"
     },
     "_haskell": {
-      "iconPath": "../icons/dark/haskell.svg"
+      "iconPath": "../icon-theme/icons/dark/haskell.svg"
     },
     "_hdl": {
-      "iconPath": "../icons/dark/hdl.svg"
+      "iconPath": "../icon-theme/icons/dark/hdl.svg"
     },
     "_header": {
-      "iconPath": "../icons/dark/header.svg"
+      "iconPath": "../icon-theme/icons/dark/header.svg"
     },
     "_hpp": {
-      "iconPath": "../icons/dark/hpp.svg"
+      "iconPath": "../icon-theme/icons/dark/hpp.svg"
     },
     "_html": {
-      "iconPath": "../icons/dark/html.svg"
+      "iconPath": "../icon-theme/icons/dark/html.svg"
     },
     "_http": {
-      "iconPath": "../icons/dark/http.svg"
+      "iconPath": "../icon-theme/icons/dark/http.svg"
     },
     "_i18n": {
-      "iconPath": "../icons/dark/i18n.svg"
+      "iconPath": "../icon-theme/icons/dark/i18n.svg"
     },
     "_idea": {
-      "iconPath": "../icons/dark/idea.svg"
+      "iconPath": "../icon-theme/icons/dark/idea.svg"
     },
     "_image": {
-      "iconPath": "../icons/dark/image.svg"
+      "iconPath": "../icon-theme/icons/dark/image.svg"
     },
     "_jar": {
-      "iconPath": "../icons/dark/jar.svg"
+      "iconPath": "../icon-theme/icons/dark/jar.svg"
     },
     "_java": {
-      "iconPath": "../icons/dark/java.svg"
+      "iconPath": "../icon-theme/icons/dark/java.svg"
     },
     "_java-class": {
-      "iconPath": "../icons/dark/java-class.svg"
+      "iconPath": "../icon-theme/icons/dark/java-class.svg"
     },
     "_javascript": {
-      "iconPath": "../icons/dark/javascript.svg"
+      "iconPath": "../icon-theme/icons/dark/javascript.svg"
     },
     "_json": {
-      "iconPath": "../icons/dark/json.svg"
+      "iconPath": "../icon-theme/icons/dark/json.svg"
     },
     "_julia": {
-      "iconPath": "../icons/dark/julia.svg"
+      "iconPath": "../icon-theme/icons/dark/julia.svg"
     },
     "_key": {
-      "iconPath": "../icons/dark/key.svg"
+      "iconPath": "../icon-theme/icons/dark/key.svg"
     },
     "_kotlin": {
-      "iconPath": "../icons/dark/kotlin.svg"
+      "iconPath": "../icon-theme/icons/dark/kotlin.svg"
     },
     "_kubernetes": {
-      "iconPath": "../icons/dark/kubernetes.svg"
+      "iconPath": "../icon-theme/icons/dark/kubernetes.svg"
     },
     "_less": {
-      "iconPath": "../icons/dark/less.svg"
+      "iconPath": "../icon-theme/icons/dark/less.svg"
     },
     "_library": {
-      "iconPath": "../icons/dark/library.svg"
+      "iconPath": "../icon-theme/icons/dark/library.svg"
     },
     "_license": {
-      "iconPath": "../icons/dark/license.svg"
+      "iconPath": "../icon-theme/icons/dark/license.svg"
     },
     "_link": {
-      "iconPath": "../icons/dark/link.svg"
+      "iconPath": "../icon-theme/icons/dark/link.svg"
     },
     "_lint": {
-      "iconPath": "../icons/dark/lint.svg"
+      "iconPath": "../icon-theme/icons/dark/lint.svg"
     },
     "_lisp": {
-      "iconPath": "../icons/dark/lisp.svg"
+      "iconPath": "../icon-theme/icons/dark/lisp.svg"
     },
     "_location": {
-      "iconPath": "../icons/dark/location.svg"
+      "iconPath": "../icon-theme/icons/dark/location.svg"
     },
     "_lock": {
-      "iconPath": "../icons/dark/lock.svg"
+      "iconPath": "../icon-theme/icons/dark/lock.svg"
     },
     "_log": {
-      "iconPath": "../icons/dark/log.svg"
+      "iconPath": "../icon-theme/icons/dark/log.svg"
     },
     "_lua": {
-      "iconPath": "../icons/dark/lua.svg"
+      "iconPath": "../icon-theme/icons/dark/lua.svg"
     },
     "_mail": {
-      "iconPath": "../icons/dark/mail.svg"
+      "iconPath": "../icon-theme/icons/dark/mail.svg"
     },
     "_makefile": {
-      "iconPath": "../icons/dark/makefile.svg"
+      "iconPath": "../icon-theme/icons/dark/makefile.svg"
     },
     "_markdown": {
-      "iconPath": "../icons/dark/markdown.svg"
+      "iconPath": "../icon-theme/icons/dark/markdown.svg"
     },
     "_matlab": {
-      "iconPath": "../icons/dark/matlab.svg"
+      "iconPath": "../icon-theme/icons/dark/matlab.svg"
     },
     "_mcp": {
-      "iconPath": "../icons/dark/mcp.svg"
+      "iconPath": "../icon-theme/icons/dark/mcp.svg"
     },
     "_mdx": {
-      "iconPath": "../icons/dark/mdx.svg"
+      "iconPath": "../icon-theme/icons/dark/mdx.svg"
     },
     "_memory": {
-      "iconPath": "../icons/dark/memory.svg"
+      "iconPath": "../icon-theme/icons/dark/memory.svg"
     },
     "_mobile-app": {
-      "iconPath": "../icons/dark/mobile-app.svg"
+      "iconPath": "../icon-theme/icons/dark/mobile-app.svg"
     },
     "_nim": {
-      "iconPath": "../icons/dark/nim.svg"
+      "iconPath": "../icon-theme/icons/dark/nim.svg"
     },
     "_nix": {
-      "iconPath": "../icons/dark/nix.svg"
+      "iconPath": "../icon-theme/icons/dark/nix.svg"
     },
     "_nodejs": {
-      "iconPath": "../icons/dark/nodejs.svg"
+      "iconPath": "../icon-theme/icons/dark/nodejs.svg"
     },
     "_notebook": {
-      "iconPath": "../icons/dark/notebook.svg"
+      "iconPath": "../icon-theme/icons/dark/notebook.svg"
     },
     "_notice": {
-      "iconPath": "../icons/dark/notice.svg"
+      "iconPath": "../icon-theme/icons/dark/notice.svg"
     },
     "_objc": {
-      "iconPath": "../icons/dark/objc.svg"
+      "iconPath": "../icon-theme/icons/dark/objc.svg"
     },
     "_objcpp": {
-      "iconPath": "../icons/dark/objcpp.svg"
+      "iconPath": "../icon-theme/icons/dark/objcpp.svg"
     },
     "_ocaml": {
-      "iconPath": "../icons/dark/ocaml.svg"
+      "iconPath": "../icon-theme/icons/dark/ocaml.svg"
     },
     "_package": {
-      "iconPath": "../icons/dark/package.svg"
+      "iconPath": "../icon-theme/icons/dark/package.svg"
     },
     "_palette": {
-      "iconPath": "../icons/dark/palette.svg"
+      "iconPath": "../icon-theme/icons/dark/palette.svg"
     },
     "_pascal": {
-      "iconPath": "../icons/dark/pascal.svg"
+      "iconPath": "../icon-theme/icons/dark/pascal.svg"
     },
     "_pdf": {
-      "iconPath": "../icons/dark/pdf.svg"
+      "iconPath": "../icon-theme/icons/dark/pdf.svg"
     },
     "_perl": {
-      "iconPath": "../icons/dark/perl.svg"
+      "iconPath": "../icon-theme/icons/dark/perl.svg"
     },
     "_php": {
-      "iconPath": "../icons/dark/php.svg"
+      "iconPath": "../icon-theme/icons/dark/php.svg"
     },
     "_php-misc": {
-      "iconPath": "../icons/dark/php-misc.svg"
+      "iconPath": "../icon-theme/icons/dark/php-misc.svg"
     },
     "_plist": {
-      "iconPath": "../icons/dark/plist.svg"
+      "iconPath": "../icon-theme/icons/dark/plist.svg"
     },
     "_powershell": {
-      "iconPath": "../icons/dark/powershell.svg"
+      "iconPath": "../icon-theme/icons/dark/powershell.svg"
     },
     "_proto": {
-      "iconPath": "../icons/dark/proto.svg"
+      "iconPath": "../icon-theme/icons/dark/proto.svg"
     },
     "_python": {
-      "iconPath": "../icons/dark/python.svg"
+      "iconPath": "../icon-theme/icons/dark/python.svg"
     },
     "_python-misc": {
-      "iconPath": "../icons/dark/python-misc.svg"
+      "iconPath": "../icon-theme/icons/dark/python-misc.svg"
     },
     "_qsharp": {
-      "iconPath": "../icons/dark/qsharp.svg"
+      "iconPath": "../icon-theme/icons/dark/qsharp.svg"
     },
     "_r": {
-      "iconPath": "../icons/dark/r.svg"
+      "iconPath": "../icon-theme/icons/dark/r.svg"
     },
     "_razor": {
-      "iconPath": "../icons/dark/razor.svg"
+      "iconPath": "../icon-theme/icons/dark/razor.svg"
     },
     "_react": {
-      "iconPath": "../icons/dark/react.svg"
+      "iconPath": "../icon-theme/icons/dark/react.svg"
     },
     "_react-ts": {
-      "iconPath": "../icons/dark/react-ts.svg"
+      "iconPath": "../icon-theme/icons/dark/react-ts.svg"
     },
     "_readme": {
-      "iconPath": "../icons/dark/readme.svg"
+      "iconPath": "../icon-theme/icons/dark/readme.svg"
     },
     "_release": {
-      "iconPath": "../icons/dark/release.svg"
+      "iconPath": "../icon-theme/icons/dark/release.svg"
     },
     "_roadmap": {
-      "iconPath": "../icons/dark/roadmap.svg"
+      "iconPath": "../icon-theme/icons/dark/roadmap.svg"
     },
     "_robots": {
-      "iconPath": "../icons/dark/robots.svg"
+      "iconPath": "../icon-theme/icons/dark/robots.svg"
     },
     "_ruby": {
-      "iconPath": "../icons/dark/ruby.svg"
+      "iconPath": "../icon-theme/icons/dark/ruby.svg"
     },
     "_rust": {
-      "iconPath": "../icons/dark/rust.svg"
+      "iconPath": "../icon-theme/icons/dark/rust.svg"
     },
     "_rust-misc": {
-      "iconPath": "../icons/dark/rust-misc.svg"
+      "iconPath": "../icon-theme/icons/dark/rust-misc.svg"
     },
     "_sass": {
-      "iconPath": "../icons/dark/sass.svg"
+      "iconPath": "../icon-theme/icons/dark/sass.svg"
     },
     "_scala": {
-      "iconPath": "../icons/dark/scala.svg"
+      "iconPath": "../icon-theme/icons/dark/scala.svg"
     },
     "_security": {
-      "iconPath": "../icons/dark/security.svg"
+      "iconPath": "../icon-theme/icons/dark/security.svg"
     },
     "_settings": {
-      "iconPath": "../icons/dark/settings.svg"
+      "iconPath": "../icon-theme/icons/dark/settings.svg"
     },
     "_shader": {
-      "iconPath": "../icons/dark/shader.svg"
+      "iconPath": "../icon-theme/icons/dark/shader.svg"
     },
     "_shell": {
-      "iconPath": "../icons/dark/shell.svg"
+      "iconPath": "../icon-theme/icons/dark/shell.svg"
     },
     "_shield": {
-      "iconPath": "../icons/dark/shield.svg"
+      "iconPath": "../icon-theme/icons/dark/shield.svg"
     },
     "_signature": {
-      "iconPath": "../icons/dark/signature.svg"
+      "iconPath": "../icon-theme/icons/dark/signature.svg"
     },
     "_sitemap": {
-      "iconPath": "../icons/dark/sitemap.svg"
+      "iconPath": "../icon-theme/icons/dark/sitemap.svg"
     },
     "_skill": {
-      "iconPath": "../icons/dark/skill.svg"
+      "iconPath": "../icon-theme/icons/dark/skill.svg"
     },
     "_slides": {
-      "iconPath": "../icons/dark/slides.svg"
+      "iconPath": "../icon-theme/icons/dark/slides.svg"
     },
     "_solidity": {
-      "iconPath": "../icons/dark/solidity.svg"
+      "iconPath": "../icon-theme/icons/dark/solidity.svg"
     },
     "_spec": {
-      "iconPath": "../icons/dark/spec.svg"
+      "iconPath": "../icon-theme/icons/dark/spec.svg"
     },
     "_sql": {
-      "iconPath": "../icons/dark/sql.svg"
+      "iconPath": "../icon-theme/icons/dark/sql.svg"
     },
     "_stylus": {
-      "iconPath": "../icons/dark/stylus.svg"
+      "iconPath": "../icon-theme/icons/dark/stylus.svg"
     },
     "_subtitles": {
-      "iconPath": "../icons/dark/subtitles.svg"
+      "iconPath": "../icon-theme/icons/dark/subtitles.svg"
     },
     "_svelte": {
-      "iconPath": "../icons/dark/svelte.svg"
+      "iconPath": "../icon-theme/icons/dark/svelte.svg"
     },
     "_svg": {
-      "iconPath": "../icons/dark/svg.svg"
+      "iconPath": "../icon-theme/icons/dark/svg.svg"
     },
     "_swift": {
-      "iconPath": "../icons/dark/swift.svg"
+      "iconPath": "../icon-theme/icons/dark/swift.svg"
     },
     "_swift-package": {
-      "iconPath": "../icons/dark/swift-package.svg"
+      "iconPath": "../icon-theme/icons/dark/swift-package.svg"
     },
     "_system": {
-      "iconPath": "../icons/dark/system.svg"
+      "iconPath": "../icon-theme/icons/dark/system.svg"
     },
     "_table": {
-      "iconPath": "../icons/dark/table.svg"
+      "iconPath": "../icon-theme/icons/dark/table.svg"
     },
     "_temp": {
-      "iconPath": "../icons/dark/temp.svg"
+      "iconPath": "../icon-theme/icons/dark/temp.svg"
     },
     "_template": {
-      "iconPath": "../icons/dark/template.svg"
+      "iconPath": "../icon-theme/icons/dark/template.svg"
     },
     "_terraform": {
-      "iconPath": "../icons/dark/terraform.svg"
+      "iconPath": "../icon-theme/icons/dark/terraform.svg"
     },
     "_test": {
-      "iconPath": "../icons/dark/test.svg"
+      "iconPath": "../icon-theme/icons/dark/test.svg"
     },
     "_tex": {
-      "iconPath": "../icons/dark/tex.svg"
+      "iconPath": "../icon-theme/icons/dark/tex.svg"
     },
     "_text": {
-      "iconPath": "../icons/dark/text.svg"
+      "iconPath": "../icon-theme/icons/dark/text.svg"
     },
     "_todo": {
-      "iconPath": "../icons/dark/todo.svg"
+      "iconPath": "../icon-theme/icons/dark/todo.svg"
     },
     "_toml": {
-      "iconPath": "../icons/dark/toml.svg"
+      "iconPath": "../icon-theme/icons/dark/toml.svg"
     },
     "_torrent": {
-      "iconPath": "../icons/dark/torrent.svg"
+      "iconPath": "../icon-theme/icons/dark/torrent.svg"
     },
     "_tsconfig": {
-      "iconPath": "../icons/dark/tsconfig.svg"
+      "iconPath": "../icon-theme/icons/dark/tsconfig.svg"
     },
     "_typescript": {
-      "iconPath": "../icons/dark/typescript.svg"
+      "iconPath": "../icon-theme/icons/dark/typescript.svg"
     },
     "_typescript-def": {
-      "iconPath": "../icons/dark/typescript-def.svg"
+      "iconPath": "../icon-theme/icons/dark/typescript-def.svg"
     },
     "_typst": {
-      "iconPath": "../icons/dark/typst.svg"
+      "iconPath": "../icon-theme/icons/dark/typst.svg"
     },
     "_ui": {
-      "iconPath": "../icons/dark/ui.svg"
+      "iconPath": "../icon-theme/icons/dark/ui.svg"
     },
     "_vb": {
-      "iconPath": "../icons/dark/vb.svg"
+      "iconPath": "../icon-theme/icons/dark/vb.svg"
     },
     "_version": {
-      "iconPath": "../icons/dark/version.svg"
+      "iconPath": "../icon-theme/icons/dark/version.svg"
     },
     "_video": {
-      "iconPath": "../icons/dark/video.svg"
+      "iconPath": "../icon-theme/icons/dark/video.svg"
     },
     "_visualstudio": {
-      "iconPath": "../icons/dark/visualstudio.svg"
+      "iconPath": "../icon-theme/icons/dark/visualstudio.svg"
     },
     "_vscode": {
-      "iconPath": "../icons/dark/vscode.svg"
+      "iconPath": "../icon-theme/icons/dark/vscode.svg"
     },
     "_vue": {
-      "iconPath": "../icons/dark/vue.svg"
+      "iconPath": "../icon-theme/icons/dark/vue.svg"
     },
     "_wasm": {
-      "iconPath": "../icons/dark/wasm.svg"
+      "iconPath": "../icon-theme/icons/dark/wasm.svg"
     },
     "_word": {
-      "iconPath": "../icons/dark/word.svg"
+      "iconPath": "../icon-theme/icons/dark/word.svg"
     },
     "_xaml": {
-      "iconPath": "../icons/dark/xaml.svg"
+      "iconPath": "../icon-theme/icons/dark/xaml.svg"
     },
     "_xcode": {
-      "iconPath": "../icons/dark/xcode.svg"
+      "iconPath": "../icon-theme/icons/dark/xcode.svg"
     },
     "_xml": {
-      "iconPath": "../icons/dark/xml.svg"
+      "iconPath": "../icon-theme/icons/dark/xml.svg"
     },
     "_yaml": {
-      "iconPath": "../icons/dark/yaml.svg"
+      "iconPath": "../icon-theme/icons/dark/yaml.svg"
     },
     "_zig": {
-      "iconPath": "../icons/dark/zig.svg"
+      "iconPath": "../icon-theme/icons/dark/zig.svg"
     },
     "_3d_light": {
-      "iconPath": "../icons/light/3d.svg"
+      "iconPath": "../icon-theme/icons/light/3d.svg"
     },
     "_agent_light": {
-      "iconPath": "../icons/light/agent.svg"
+      "iconPath": "../icon-theme/icons/light/agent.svg"
     },
     "_android_light": {
-      "iconPath": "../icons/light/android.svg"
+      "iconPath": "../icon-theme/icons/light/android.svg"
     },
     "_applescript_light": {
-      "iconPath": "../icons/light/applescript.svg"
+      "iconPath": "../icon-theme/icons/light/applescript.svg"
     },
     "_archive_light": {
-      "iconPath": "../icons/light/archive.svg"
+      "iconPath": "../icon-theme/icons/light/archive.svg"
     },
     "_arkts_light": {
-      "iconPath": "../icons/light/arkts.svg"
+      "iconPath": "../icon-theme/icons/light/arkts.svg"
     },
     "_asm_light": {
-      "iconPath": "../icons/light/asm.svg"
+      "iconPath": "../icon-theme/icons/light/asm.svg"
     },
     "_astro_light": {
-      "iconPath": "../icons/light/astro.svg"
+      "iconPath": "../icon-theme/icons/light/astro.svg"
     },
     "_audio_light": {
-      "iconPath": "../icons/light/audio.svg"
+      "iconPath": "../icon-theme/icons/light/audio.svg"
     },
     "_authors_light": {
-      "iconPath": "../icons/light/authors.svg"
+      "iconPath": "../icon-theme/icons/light/authors.svg"
     },
     "_backup_light": {
-      "iconPath": "../icons/light/backup.svg"
+      "iconPath": "../icon-theme/icons/light/backup.svg"
     },
     "_batch_light": {
-      "iconPath": "../icons/light/batch.svg"
+      "iconPath": "../icon-theme/icons/light/batch.svg"
     },
     "_binary_light": {
-      "iconPath": "../icons/light/binary.svg"
+      "iconPath": "../icon-theme/icons/light/binary.svg"
     },
     "_brew_light": {
-      "iconPath": "../icons/light/brew.svg"
+      "iconPath": "../icon-theme/icons/light/brew.svg"
     },
     "_c_light": {
-      "iconPath": "../icons/light/c.svg"
+      "iconPath": "../icon-theme/icons/light/c.svg"
     },
     "_calendar_light": {
-      "iconPath": "../icons/light/calendar.svg"
+      "iconPath": "../icon-theme/icons/light/calendar.svg"
     },
     "_certificate_light": {
-      "iconPath": "../icons/light/certificate.svg"
+      "iconPath": "../icon-theme/icons/light/certificate.svg"
     },
     "_changelog_light": {
-      "iconPath": "../icons/light/changelog.svg"
+      "iconPath": "../icon-theme/icons/light/changelog.svg"
     },
     "_checksum_light": {
-      "iconPath": "../icons/light/checksum.svg"
+      "iconPath": "../icon-theme/icons/light/checksum.svg"
     },
     "_chevron-down_light": {
-      "iconPath": "../icons/light/chevron-down.svg"
+      "iconPath": "../icon-theme/icons/light/chevron-down.svg"
     },
     "_chevron-right_light": {
-      "iconPath": "../icons/light/chevron-right.svg"
+      "iconPath": "../icon-theme/icons/light/chevron-right.svg"
     },
     "_ci_light": {
-      "iconPath": "../icons/light/ci.svg"
+      "iconPath": "../icon-theme/icons/light/ci.svg"
     },
     "_clojure_light": {
-      "iconPath": "../icons/light/clojure.svg"
+      "iconPath": "../icon-theme/icons/light/clojure.svg"
     },
     "_cloud_light": {
-      "iconPath": "../icons/light/cloud.svg"
+      "iconPath": "../icon-theme/icons/light/cloud.svg"
     },
     "_cobol_light": {
-      "iconPath": "../icons/light/cobol.svg"
+      "iconPath": "../icon-theme/icons/light/cobol.svg"
     },
     "_console_light": {
-      "iconPath": "../icons/light/console.svg"
+      "iconPath": "../icon-theme/icons/light/console.svg"
     },
     "_contact_light": {
-      "iconPath": "../icons/light/contact.svg"
+      "iconPath": "../icon-theme/icons/light/contact.svg"
     },
     "_contributing_light": {
-      "iconPath": "../icons/light/contributing.svg"
+      "iconPath": "../icon-theme/icons/light/contributing.svg"
     },
     "_cpp_light": {
-      "iconPath": "../icons/light/cpp.svg"
+      "iconPath": "../icon-theme/icons/light/cpp.svg"
     },
     "_crystal_light": {
-      "iconPath": "../icons/light/crystal.svg"
+      "iconPath": "../icon-theme/icons/light/crystal.svg"
     },
     "_csharp_light": {
-      "iconPath": "../icons/light/csharp.svg"
+      "iconPath": "../icon-theme/icons/light/csharp.svg"
     },
     "_css_light": {
-      "iconPath": "../icons/light/css.svg"
+      "iconPath": "../icon-theme/icons/light/css.svg"
     },
     "_cuda_light": {
-      "iconPath": "../icons/light/cuda.svg"
+      "iconPath": "../icon-theme/icons/light/cuda.svg"
     },
     "_dart_light": {
-      "iconPath": "../icons/light/dart.svg"
+      "iconPath": "../icon-theme/icons/light/dart.svg"
     },
     "_dart-misc_light": {
-      "iconPath": "../icons/light/dart-misc.svg"
+      "iconPath": "../icon-theme/icons/light/dart-misc.svg"
     },
     "_data_light": {
-      "iconPath": "../icons/light/data.svg"
+      "iconPath": "../icon-theme/icons/light/data.svg"
     },
     "_database_light": {
-      "iconPath": "../icons/light/database.svg"
+      "iconPath": "../icon-theme/icons/light/database.svg"
     },
     "_design_light": {
-      "iconPath": "../icons/light/design.svg"
+      "iconPath": "../icon-theme/icons/light/design.svg"
     },
     "_diff_light": {
-      "iconPath": "../icons/light/diff.svg"
+      "iconPath": "../icon-theme/icons/light/diff.svg"
     },
     "_disc_light": {
-      "iconPath": "../icons/light/disc.svg"
+      "iconPath": "../icon-theme/icons/light/disc.svg"
     },
     "_dlang_light": {
-      "iconPath": "../icons/light/dlang.svg"
+      "iconPath": "../icon-theme/icons/light/dlang.svg"
     },
     "_docker_light": {
-      "iconPath": "../icons/light/docker.svg"
+      "iconPath": "../icon-theme/icons/light/docker.svg"
     },
     "_document_light": {
-      "iconPath": "../icons/light/document.svg"
+      "iconPath": "../icon-theme/icons/light/document.svg"
     },
     "_editorconfig_light": {
-      "iconPath": "../icons/light/editorconfig.svg"
+      "iconPath": "../icon-theme/icons/light/editorconfig.svg"
     },
     "_elixir_light": {
-      "iconPath": "../icons/light/elixir.svg"
+      "iconPath": "../icon-theme/icons/light/elixir.svg"
     },
     "_elm_light": {
-      "iconPath": "../icons/light/elm.svg"
+      "iconPath": "../icon-theme/icons/light/elm.svg"
     },
     "_env_light": {
-      "iconPath": "../icons/light/env.svg"
+      "iconPath": "../icon-theme/icons/light/env.svg"
     },
     "_erlang_light": {
-      "iconPath": "../icons/light/erlang.svg"
+      "iconPath": "../icon-theme/icons/light/erlang.svg"
     },
     "_favicon_light": {
-      "iconPath": "../icons/light/favicon.svg"
+      "iconPath": "../icon-theme/icons/light/favicon.svg"
     },
     "_file_light": {
-      "iconPath": "../icons/light/file.svg"
+      "iconPath": "../icon-theme/icons/light/file.svg"
     },
     "_folder_light": {
-      "iconPath": "../icons/light/folder.svg"
+      "iconPath": "../icon-theme/icons/light/folder.svg"
     },
     "_folder-agents_light": {
-      "iconPath": "../icons/light/folder-agents.svg"
+      "iconPath": "../icon-theme/icons/light/folder-agents.svg"
     },
     "_folder-agents-open_light": {
-      "iconPath": "../icons/light/folder-agents-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-agents-open.svg"
     },
     "_folder-archive_light": {
-      "iconPath": "../icons/light/folder-archive.svg"
+      "iconPath": "../icon-theme/icons/light/folder-archive.svg"
     },
     "_folder-archive-open_light": {
-      "iconPath": "../icons/light/folder-archive-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-archive-open.svg"
     },
     "_folder-assets_light": {
-      "iconPath": "../icons/light/folder-assets.svg"
+      "iconPath": "../icon-theme/icons/light/folder-assets.svg"
     },
     "_folder-assets-open_light": {
-      "iconPath": "../icons/light/folder-assets-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-assets-open.svg"
     },
     "_folder-audio_light": {
-      "iconPath": "../icons/light/folder-audio.svg"
+      "iconPath": "../icon-theme/icons/light/folder-audio.svg"
     },
     "_folder-audio-open_light": {
-      "iconPath": "../icons/light/folder-audio-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-audio-open.svg"
     },
     "_folder-benchmark_light": {
-      "iconPath": "../icons/light/folder-benchmark.svg"
+      "iconPath": "../icon-theme/icons/light/folder-benchmark.svg"
     },
     "_folder-benchmark-open_light": {
-      "iconPath": "../icons/light/folder-benchmark-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-benchmark-open.svg"
     },
     "_folder-build_light": {
-      "iconPath": "../icons/light/folder-build.svg"
+      "iconPath": "../icon-theme/icons/light/folder-build.svg"
     },
     "_folder-build-open_light": {
-      "iconPath": "../icons/light/folder-build-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-build-open.svg"
     },
     "_folder-cache_light": {
-      "iconPath": "../icons/light/folder-cache.svg"
+      "iconPath": "../icon-theme/icons/light/folder-cache.svg"
     },
     "_folder-cache-open_light": {
-      "iconPath": "../icons/light/folder-cache-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-cache-open.svg"
     },
     "_folder-client_light": {
-      "iconPath": "../icons/light/folder-client.svg"
+      "iconPath": "../icon-theme/icons/light/folder-client.svg"
     },
     "_folder-client-open_light": {
-      "iconPath": "../icons/light/folder-client-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-client-open.svg"
     },
     "_folder-components_light": {
-      "iconPath": "../icons/light/folder-components.svg"
+      "iconPath": "../icon-theme/icons/light/folder-components.svg"
     },
     "_folder-components-open_light": {
-      "iconPath": "../icons/light/folder-components-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-components-open.svg"
     },
     "_folder-config_light": {
-      "iconPath": "../icons/light/folder-config.svg"
+      "iconPath": "../icon-theme/icons/light/folder-config.svg"
     },
     "_folder-config-open_light": {
-      "iconPath": "../icons/light/folder-config-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-config-open.svg"
     },
     "_folder-context_light": {
-      "iconPath": "../icons/light/folder-context.svg"
+      "iconPath": "../icon-theme/icons/light/folder-context.svg"
     },
     "_folder-context-open_light": {
-      "iconPath": "../icons/light/folder-context-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-context-open.svg"
     },
     "_folder-controllers_light": {
-      "iconPath": "../icons/light/folder-controllers.svg"
+      "iconPath": "../icon-theme/icons/light/folder-controllers.svg"
     },
     "_folder-controllers-open_light": {
-      "iconPath": "../icons/light/folder-controllers-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-controllers-open.svg"
     },
     "_folder-data_light": {
-      "iconPath": "../icons/light/folder-data.svg"
+      "iconPath": "../icon-theme/icons/light/folder-data.svg"
     },
     "_folder-data-open_light": {
-      "iconPath": "../icons/light/folder-data-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-data-open.svg"
     },
     "_folder-debug_light": {
-      "iconPath": "../icons/light/folder-debug.svg"
+      "iconPath": "../icon-theme/icons/light/folder-debug.svg"
     },
     "_folder-debug-open_light": {
-      "iconPath": "../icons/light/folder-debug-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-debug-open.svg"
     },
     "_folder-desktop_light": {
-      "iconPath": "../icons/light/folder-desktop.svg"
+      "iconPath": "../icon-theme/icons/light/folder-desktop.svg"
     },
     "_folder-desktop-open_light": {
-      "iconPath": "../icons/light/folder-desktop-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-desktop-open.svg"
     },
     "_folder-docker_light": {
-      "iconPath": "../icons/light/folder-docker.svg"
+      "iconPath": "../icon-theme/icons/light/folder-docker.svg"
     },
     "_folder-docker-open_light": {
-      "iconPath": "../icons/light/folder-docker-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-docker-open.svg"
     },
     "_folder-docs_light": {
-      "iconPath": "../icons/light/folder-docs.svg"
+      "iconPath": "../icon-theme/icons/light/folder-docs.svg"
     },
     "_folder-docs-open_light": {
-      "iconPath": "../icons/light/folder-docs-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-docs-open.svg"
     },
     "_folder-download_light": {
-      "iconPath": "../icons/light/folder-download.svg"
+      "iconPath": "../icon-theme/icons/light/folder-download.svg"
     },
     "_folder-download-open_light": {
-      "iconPath": "../icons/light/folder-download-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-download-open.svg"
     },
     "_folder-drivers_light": {
-      "iconPath": "../icons/light/folder-drivers.svg"
+      "iconPath": "../icon-theme/icons/light/folder-drivers.svg"
     },
     "_folder-drivers-open_light": {
-      "iconPath": "../icons/light/folder-drivers-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-drivers-open.svg"
     },
     "_folder-examples_light": {
-      "iconPath": "../icons/light/folder-examples.svg"
+      "iconPath": "../icon-theme/icons/light/folder-examples.svg"
     },
     "_folder-examples-open_light": {
-      "iconPath": "../icons/light/folder-examples-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-examples-open.svg"
     },
     "_folder-experimental_light": {
-      "iconPath": "../icons/light/folder-experimental.svg"
+      "iconPath": "../icon-theme/icons/light/folder-experimental.svg"
     },
     "_folder-experimental-open_light": {
-      "iconPath": "../icons/light/folder-experimental-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-experimental-open.svg"
     },
     "_folder-fonts_light": {
-      "iconPath": "../icons/light/folder-fonts.svg"
+      "iconPath": "../icon-theme/icons/light/folder-fonts.svg"
     },
     "_folder-fonts-open_light": {
-      "iconPath": "../icons/light/folder-fonts-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-fonts-open.svg"
     },
     "_folder-git_light": {
-      "iconPath": "../icons/light/folder-git.svg"
+      "iconPath": "../icon-theme/icons/light/folder-git.svg"
     },
     "_folder-git-open_light": {
-      "iconPath": "../icons/light/folder-git-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-git-open.svg"
     },
     "_folder-github_light": {
-      "iconPath": "../icons/light/folder-github.svg"
+      "iconPath": "../icon-theme/icons/light/folder-github.svg"
     },
     "_folder-github-open_light": {
-      "iconPath": "../icons/light/folder-github-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-github-open.svg"
     },
     "_folder-gradle_light": {
-      "iconPath": "../icons/light/folder-gradle.svg"
+      "iconPath": "../icon-theme/icons/light/folder-gradle.svg"
     },
     "_folder-gradle-open_light": {
-      "iconPath": "../icons/light/folder-gradle-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-gradle-open.svg"
     },
     "_folder-graphify_light": {
-      "iconPath": "../icons/light/folder-graphify.svg"
+      "iconPath": "../icon-theme/icons/light/folder-graphify.svg"
     },
     "_folder-graphify-open_light": {
-      "iconPath": "../icons/light/folder-graphify-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-graphify-open.svg"
     },
     "_folder-home_light": {
-      "iconPath": "../icons/light/folder-home.svg"
+      "iconPath": "../icon-theme/icons/light/folder-home.svg"
     },
     "_folder-home-open_light": {
-      "iconPath": "../icons/light/folder-home-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-home-open.svg"
     },
     "_folder-hooks_light": {
-      "iconPath": "../icons/light/folder-hooks.svg"
+      "iconPath": "../icon-theme/icons/light/folder-hooks.svg"
     },
     "_folder-hooks-open_light": {
-      "iconPath": "../icons/light/folder-hooks-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-hooks-open.svg"
     },
     "_folder-i18n_light": {
-      "iconPath": "../icons/light/folder-i18n.svg"
+      "iconPath": "../icon-theme/icons/light/folder-i18n.svg"
     },
     "_folder-i18n-open_light": {
-      "iconPath": "../icons/light/folder-i18n-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-i18n-open.svg"
     },
     "_folder-images_light": {
-      "iconPath": "../icons/light/folder-images.svg"
+      "iconPath": "../icon-theme/icons/light/folder-images.svg"
     },
     "_folder-images-open_light": {
-      "iconPath": "../icons/light/folder-images-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-images-open.svg"
     },
     "_folder-include_light": {
-      "iconPath": "../icons/light/folder-include.svg"
+      "iconPath": "../icon-theme/icons/light/folder-include.svg"
     },
     "_folder-include-open_light": {
-      "iconPath": "../icons/light/folder-include-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-include-open.svg"
     },
     "_folder-infra_light": {
-      "iconPath": "../icons/light/folder-infra.svg"
+      "iconPath": "../icon-theme/icons/light/folder-infra.svg"
     },
     "_folder-infra-open_light": {
-      "iconPath": "../icons/light/folder-infra-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-infra-open.svg"
     },
     "_folder-languages_light": {
-      "iconPath": "../icons/light/folder-languages.svg"
+      "iconPath": "../icon-theme/icons/light/folder-languages.svg"
     },
     "_folder-languages-open_light": {
-      "iconPath": "../icons/light/folder-languages-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-languages-open.svg"
     },
     "_folder-lib_light": {
-      "iconPath": "../icons/light/folder-lib.svg"
+      "iconPath": "../icon-theme/icons/light/folder-lib.svg"
     },
     "_folder-lib-open_light": {
-      "iconPath": "../icons/light/folder-lib-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-lib-open.svg"
     },
     "_folder-logs_light": {
-      "iconPath": "../icons/light/folder-logs.svg"
+      "iconPath": "../icon-theme/icons/light/folder-logs.svg"
     },
     "_folder-logs-open_light": {
-      "iconPath": "../icons/light/folder-logs-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-logs-open.svg"
     },
     "_folder-mail_light": {
-      "iconPath": "../icons/light/folder-mail.svg"
+      "iconPath": "../icon-theme/icons/light/folder-mail.svg"
     },
     "_folder-mail-open_light": {
-      "iconPath": "../icons/light/folder-mail-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-mail-open.svg"
     },
     "_folder-memory_light": {
-      "iconPath": "../icons/light/folder-memory.svg"
+      "iconPath": "../icon-theme/icons/light/folder-memory.svg"
     },
     "_folder-memory-open_light": {
-      "iconPath": "../icons/light/folder-memory-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-memory-open.svg"
     },
     "_folder-mobile_light": {
-      "iconPath": "../icons/light/folder-mobile.svg"
+      "iconPath": "../icon-theme/icons/light/folder-mobile.svg"
     },
     "_folder-mobile-open_light": {
-      "iconPath": "../icons/light/folder-mobile-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-mobile-open.svg"
     },
     "_folder-mocks_light": {
-      "iconPath": "../icons/light/folder-mocks.svg"
+      "iconPath": "../icon-theme/icons/light/folder-mocks.svg"
     },
     "_folder-mocks-open_light": {
-      "iconPath": "../icons/light/folder-mocks-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-mocks-open.svg"
     },
     "_folder-models_light": {
-      "iconPath": "../icons/light/folder-models.svg"
+      "iconPath": "../icon-theme/icons/light/folder-models.svg"
     },
     "_folder-models-open_light": {
-      "iconPath": "../icons/light/folder-models-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-models-open.svg"
     },
     "_folder-notebooks_light": {
-      "iconPath": "../icons/light/folder-notebooks.svg"
+      "iconPath": "../icon-theme/icons/light/folder-notebooks.svg"
     },
     "_folder-notebooks-open_light": {
-      "iconPath": "../icons/light/folder-notebooks-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-notebooks-open.svg"
     },
     "_folder-open_light": {
-      "iconPath": "../icons/light/folder-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-open.svg"
     },
     "_folder-packages_light": {
-      "iconPath": "../icons/light/folder-packages.svg"
+      "iconPath": "../icon-theme/icons/light/folder-packages.svg"
     },
     "_folder-packages-open_light": {
-      "iconPath": "../icons/light/folder-packages-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-packages-open.svg"
     },
     "_folder-patches_light": {
-      "iconPath": "../icons/light/folder-patches.svg"
+      "iconPath": "../icon-theme/icons/light/folder-patches.svg"
     },
     "_folder-patches-open_light": {
-      "iconPath": "../icons/light/folder-patches-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-patches-open.svg"
     },
     "_folder-plugins_light": {
-      "iconPath": "../icons/light/folder-plugins.svg"
+      "iconPath": "../icon-theme/icons/light/folder-plugins.svg"
     },
     "_folder-plugins-open_light": {
-      "iconPath": "../icons/light/folder-plugins-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-plugins-open.svg"
     },
     "_folder-prompts_light": {
-      "iconPath": "../icons/light/folder-prompts.svg"
+      "iconPath": "../icon-theme/icons/light/folder-prompts.svg"
     },
     "_folder-prompts-open_light": {
-      "iconPath": "../icons/light/folder-prompts-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-prompts-open.svg"
     },
     "_folder-release_light": {
-      "iconPath": "../icons/light/folder-release.svg"
+      "iconPath": "../icon-theme/icons/light/folder-release.svg"
     },
     "_folder-release-open_light": {
-      "iconPath": "../icons/light/folder-release-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-release-open.svg"
     },
     "_folder-reports_light": {
-      "iconPath": "../icons/light/folder-reports.svg"
+      "iconPath": "../icon-theme/icons/light/folder-reports.svg"
     },
     "_folder-reports-open_light": {
-      "iconPath": "../icons/light/folder-reports-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-reports-open.svg"
     },
     "_folder-root_light": {
-      "iconPath": "../icons/light/folder-root.svg"
+      "iconPath": "../icon-theme/icons/light/folder-root.svg"
     },
     "_folder-root-open_light": {
-      "iconPath": "../icons/light/folder-root-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-root-open.svg"
     },
     "_folder-routes_light": {
-      "iconPath": "../icons/light/folder-routes.svg"
+      "iconPath": "../icon-theme/icons/light/folder-routes.svg"
     },
     "_folder-routes-open_light": {
-      "iconPath": "../icons/light/folder-routes-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-routes-open.svg"
     },
     "_folder-rules_light": {
-      "iconPath": "../icons/light/folder-rules.svg"
+      "iconPath": "../icon-theme/icons/light/folder-rules.svg"
     },
     "_folder-rules-open_light": {
-      "iconPath": "../icons/light/folder-rules-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-rules-open.svg"
     },
     "_folder-scripts_light": {
-      "iconPath": "../icons/light/folder-scripts.svg"
+      "iconPath": "../icon-theme/icons/light/folder-scripts.svg"
     },
     "_folder-scripts-open_light": {
-      "iconPath": "../icons/light/folder-scripts-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-scripts-open.svg"
     },
     "_folder-secure_light": {
-      "iconPath": "../icons/light/folder-secure.svg"
+      "iconPath": "../icon-theme/icons/light/folder-secure.svg"
     },
     "_folder-secure-open_light": {
-      "iconPath": "../icons/light/folder-secure-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-secure-open.svg"
     },
     "_folder-services_light": {
-      "iconPath": "../icons/light/folder-services.svg"
+      "iconPath": "../icon-theme/icons/light/folder-services.svg"
     },
     "_folder-services-open_light": {
-      "iconPath": "../icons/light/folder-services-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-services-open.svg"
     },
     "_folder-sessions_light": {
-      "iconPath": "../icons/light/folder-sessions.svg"
+      "iconPath": "../icon-theme/icons/light/folder-sessions.svg"
     },
     "_folder-sessions-open_light": {
-      "iconPath": "../icons/light/folder-sessions-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-sessions-open.svg"
     },
     "_folder-skills_light": {
-      "iconPath": "../icons/light/folder-skills.svg"
+      "iconPath": "../icon-theme/icons/light/folder-skills.svg"
     },
     "_folder-skills-open_light": {
-      "iconPath": "../icons/light/folder-skills-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-skills-open.svg"
     },
     "_folder-specs_light": {
-      "iconPath": "../icons/light/folder-specs.svg"
+      "iconPath": "../icon-theme/icons/light/folder-specs.svg"
     },
     "_folder-specs-open_light": {
-      "iconPath": "../icons/light/folder-specs-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-specs-open.svg"
     },
     "_folder-src_light": {
-      "iconPath": "../icons/light/folder-src.svg"
+      "iconPath": "../icon-theme/icons/light/folder-src.svg"
     },
     "_folder-src-open_light": {
-      "iconPath": "../icons/light/folder-src-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-src-open.svg"
     },
     "_folder-store_light": {
-      "iconPath": "../icons/light/folder-store.svg"
+      "iconPath": "../icon-theme/icons/light/folder-store.svg"
     },
     "_folder-store-open_light": {
-      "iconPath": "../icons/light/folder-store-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-store-open.svg"
     },
     "_folder-tasks_light": {
-      "iconPath": "../icons/light/folder-tasks.svg"
+      "iconPath": "../icon-theme/icons/light/folder-tasks.svg"
     },
     "_folder-tasks-open_light": {
-      "iconPath": "../icons/light/folder-tasks-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-tasks-open.svg"
     },
     "_folder-templates_light": {
-      "iconPath": "../icons/light/folder-templates.svg"
+      "iconPath": "../icon-theme/icons/light/folder-templates.svg"
     },
     "_folder-templates-open_light": {
-      "iconPath": "../icons/light/folder-templates-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-templates-open.svg"
     },
     "_folder-test_light": {
-      "iconPath": "../icons/light/folder-test.svg"
+      "iconPath": "../icon-theme/icons/light/folder-test.svg"
     },
     "_folder-test-open_light": {
-      "iconPath": "../icons/light/folder-test-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-test-open.svg"
     },
     "_folder-themes_light": {
-      "iconPath": "../icons/light/folder-themes.svg"
+      "iconPath": "../icon-theme/icons/light/folder-themes.svg"
     },
     "_folder-themes-open_light": {
-      "iconPath": "../icons/light/folder-themes-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-themes-open.svg"
     },
     "_folder-update_light": {
-      "iconPath": "../icons/light/folder-update.svg"
+      "iconPath": "../icon-theme/icons/light/folder-update.svg"
     },
     "_folder-update-open_light": {
-      "iconPath": "../icons/light/folder-update-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-update-open.svg"
     },
     "_folder-users_light": {
-      "iconPath": "../icons/light/folder-users.svg"
+      "iconPath": "../icon-theme/icons/light/folder-users.svg"
     },
     "_folder-users-open_light": {
-      "iconPath": "../icons/light/folder-users-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-users-open.svg"
     },
     "_folder-utils_light": {
-      "iconPath": "../icons/light/folder-utils.svg"
+      "iconPath": "../icon-theme/icons/light/folder-utils.svg"
     },
     "_folder-utils-open_light": {
-      "iconPath": "../icons/light/folder-utils-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-utils-open.svg"
     },
     "_folder-venv_light": {
-      "iconPath": "../icons/light/folder-venv.svg"
+      "iconPath": "../icon-theme/icons/light/folder-venv.svg"
     },
     "_folder-venv-open_light": {
-      "iconPath": "../icons/light/folder-venv-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-venv-open.svg"
     },
     "_folder-video_light": {
-      "iconPath": "../icons/light/folder-video.svg"
+      "iconPath": "../icon-theme/icons/light/folder-video.svg"
     },
     "_folder-video-open_light": {
-      "iconPath": "../icons/light/folder-video-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-video-open.svg"
     },
     "_folder-views_light": {
-      "iconPath": "../icons/light/folder-views.svg"
+      "iconPath": "../icon-theme/icons/light/folder-views.svg"
     },
     "_folder-views-open_light": {
-      "iconPath": "../icons/light/folder-views-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-views-open.svg"
     },
     "_folder-vscode_light": {
-      "iconPath": "../icons/light/folder-vscode.svg"
+      "iconPath": "../icon-theme/icons/light/folder-vscode.svg"
     },
     "_folder-vscode-open_light": {
-      "iconPath": "../icons/light/folder-vscode-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-vscode-open.svg"
     },
     "_folder-web_light": {
-      "iconPath": "../icons/light/folder-web.svg"
+      "iconPath": "../icon-theme/icons/light/folder-web.svg"
     },
     "_folder-web-open_light": {
-      "iconPath": "../icons/light/folder-web-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-web-open.svg"
     },
     "_folder-workflows_light": {
-      "iconPath": "../icons/light/folder-workflows.svg"
+      "iconPath": "../icon-theme/icons/light/folder-workflows.svg"
     },
     "_folder-workflows-open_light": {
-      "iconPath": "../icons/light/folder-workflows-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-workflows-open.svg"
     },
     "_folder-xcode_light": {
-      "iconPath": "../icons/light/folder-xcode.svg"
+      "iconPath": "../icon-theme/icons/light/folder-xcode.svg"
     },
     "_folder-xcode-open_light": {
-      "iconPath": "../icons/light/folder-xcode-open.svg"
+      "iconPath": "../icon-theme/icons/light/folder-xcode-open.svg"
     },
     "_font_light": {
-      "iconPath": "../icons/light/font.svg"
+      "iconPath": "../icon-theme/icons/light/font.svg"
     },
     "_format_light": {
-      "iconPath": "../icons/light/format.svg"
+      "iconPath": "../icon-theme/icons/light/format.svg"
     },
     "_fortran_light": {
-      "iconPath": "../icons/light/fortran.svg"
+      "iconPath": "../icon-theme/icons/light/fortran.svg"
     },
     "_fsharp_light": {
-      "iconPath": "../icons/light/fsharp.svg"
+      "iconPath": "../icon-theme/icons/light/fsharp.svg"
     },
     "_gdscript_light": {
-      "iconPath": "../icons/light/gdscript.svg"
+      "iconPath": "../icon-theme/icons/light/gdscript.svg"
     },
     "_git_light": {
-      "iconPath": "../icons/light/git.svg"
+      "iconPath": "../icon-theme/icons/light/git.svg"
     },
     "_go_light": {
-      "iconPath": "../icons/light/go.svg"
+      "iconPath": "../icon-theme/icons/light/go.svg"
     },
     "_go-misc_light": {
-      "iconPath": "../icons/light/go-misc.svg"
+      "iconPath": "../icon-theme/icons/light/go-misc.svg"
     },
     "_gradle_light": {
-      "iconPath": "../icons/light/gradle.svg"
+      "iconPath": "../icon-theme/icons/light/gradle.svg"
     },
     "_graphify_light": {
-      "iconPath": "../icons/light/graphify.svg"
+      "iconPath": "../icon-theme/icons/light/graphify.svg"
     },
     "_graphql_light": {
-      "iconPath": "../icons/light/graphql.svg"
+      "iconPath": "../icon-theme/icons/light/graphql.svg"
     },
     "_groovy_light": {
-      "iconPath": "../icons/light/groovy.svg"
+      "iconPath": "../icon-theme/icons/light/groovy.svg"
     },
     "_haskell_light": {
-      "iconPath": "../icons/light/haskell.svg"
+      "iconPath": "../icon-theme/icons/light/haskell.svg"
     },
     "_hdl_light": {
-      "iconPath": "../icons/light/hdl.svg"
+      "iconPath": "../icon-theme/icons/light/hdl.svg"
     },
     "_header_light": {
-      "iconPath": "../icons/light/header.svg"
+      "iconPath": "../icon-theme/icons/light/header.svg"
     },
     "_hpp_light": {
-      "iconPath": "../icons/light/hpp.svg"
+      "iconPath": "../icon-theme/icons/light/hpp.svg"
     },
     "_html_light": {
-      "iconPath": "../icons/light/html.svg"
+      "iconPath": "../icon-theme/icons/light/html.svg"
     },
     "_http_light": {
-      "iconPath": "../icons/light/http.svg"
+      "iconPath": "../icon-theme/icons/light/http.svg"
     },
     "_i18n_light": {
-      "iconPath": "../icons/light/i18n.svg"
+      "iconPath": "../icon-theme/icons/light/i18n.svg"
     },
     "_idea_light": {
-      "iconPath": "../icons/light/idea.svg"
+      "iconPath": "../icon-theme/icons/light/idea.svg"
     },
     "_image_light": {
-      "iconPath": "../icons/light/image.svg"
+      "iconPath": "../icon-theme/icons/light/image.svg"
     },
     "_jar_light": {
-      "iconPath": "../icons/light/jar.svg"
+      "iconPath": "../icon-theme/icons/light/jar.svg"
     },
     "_java_light": {
-      "iconPath": "../icons/light/java.svg"
+      "iconPath": "../icon-theme/icons/light/java.svg"
     },
     "_java-class_light": {
-      "iconPath": "../icons/light/java-class.svg"
+      "iconPath": "../icon-theme/icons/light/java-class.svg"
     },
     "_javascript_light": {
-      "iconPath": "../icons/light/javascript.svg"
+      "iconPath": "../icon-theme/icons/light/javascript.svg"
     },
     "_json_light": {
-      "iconPath": "../icons/light/json.svg"
+      "iconPath": "../icon-theme/icons/light/json.svg"
     },
     "_julia_light": {
-      "iconPath": "../icons/light/julia.svg"
+      "iconPath": "../icon-theme/icons/light/julia.svg"
     },
     "_key_light": {
-      "iconPath": "../icons/light/key.svg"
+      "iconPath": "../icon-theme/icons/light/key.svg"
     },
     "_kotlin_light": {
-      "iconPath": "../icons/light/kotlin.svg"
+      "iconPath": "../icon-theme/icons/light/kotlin.svg"
     },
     "_kubernetes_light": {
-      "iconPath": "../icons/light/kubernetes.svg"
+      "iconPath": "../icon-theme/icons/light/kubernetes.svg"
     },
     "_less_light": {
-      "iconPath": "../icons/light/less.svg"
+      "iconPath": "../icon-theme/icons/light/less.svg"
     },
     "_library_light": {
-      "iconPath": "../icons/light/library.svg"
+      "iconPath": "../icon-theme/icons/light/library.svg"
     },
     "_license_light": {
-      "iconPath": "../icons/light/license.svg"
+      "iconPath": "../icon-theme/icons/light/license.svg"
     },
     "_link_light": {
-      "iconPath": "../icons/light/link.svg"
+      "iconPath": "../icon-theme/icons/light/link.svg"
     },
     "_lint_light": {
-      "iconPath": "../icons/light/lint.svg"
+      "iconPath": "../icon-theme/icons/light/lint.svg"
     },
     "_lisp_light": {
-      "iconPath": "../icons/light/lisp.svg"
+      "iconPath": "../icon-theme/icons/light/lisp.svg"
     },
     "_location_light": {
-      "iconPath": "../icons/light/location.svg"
+      "iconPath": "../icon-theme/icons/light/location.svg"
     },
     "_lock_light": {
-      "iconPath": "../icons/light/lock.svg"
+      "iconPath": "../icon-theme/icons/light/lock.svg"
     },
     "_log_light": {
-      "iconPath": "../icons/light/log.svg"
+      "iconPath": "../icon-theme/icons/light/log.svg"
     },
     "_lua_light": {
-      "iconPath": "../icons/light/lua.svg"
+      "iconPath": "../icon-theme/icons/light/lua.svg"
     },
     "_mail_light": {
-      "iconPath": "../icons/light/mail.svg"
+      "iconPath": "../icon-theme/icons/light/mail.svg"
     },
     "_makefile_light": {
-      "iconPath": "../icons/light/makefile.svg"
+      "iconPath": "../icon-theme/icons/light/makefile.svg"
     },
     "_markdown_light": {
-      "iconPath": "../icons/light/markdown.svg"
+      "iconPath": "../icon-theme/icons/light/markdown.svg"
     },
     "_matlab_light": {
-      "iconPath": "../icons/light/matlab.svg"
+      "iconPath": "../icon-theme/icons/light/matlab.svg"
     },
     "_mcp_light": {
-      "iconPath": "../icons/light/mcp.svg"
+      "iconPath": "../icon-theme/icons/light/mcp.svg"
     },
     "_mdx_light": {
-      "iconPath": "../icons/light/mdx.svg"
+      "iconPath": "../icon-theme/icons/light/mdx.svg"
     },
     "_memory_light": {
-      "iconPath": "../icons/light/memory.svg"
+      "iconPath": "../icon-theme/icons/light/memory.svg"
     },
     "_mobile-app_light": {
-      "iconPath": "../icons/light/mobile-app.svg"
+      "iconPath": "../icon-theme/icons/light/mobile-app.svg"
     },
     "_nim_light": {
-      "iconPath": "../icons/light/nim.svg"
+      "iconPath": "../icon-theme/icons/light/nim.svg"
     },
     "_nix_light": {
-      "iconPath": "../icons/light/nix.svg"
+      "iconPath": "../icon-theme/icons/light/nix.svg"
     },
     "_nodejs_light": {
-      "iconPath": "../icons/light/nodejs.svg"
+      "iconPath": "../icon-theme/icons/light/nodejs.svg"
     },
     "_notebook_light": {
-      "iconPath": "../icons/light/notebook.svg"
+      "iconPath": "../icon-theme/icons/light/notebook.svg"
     },
     "_notice_light": {
-      "iconPath": "../icons/light/notice.svg"
+      "iconPath": "../icon-theme/icons/light/notice.svg"
     },
     "_objc_light": {
-      "iconPath": "../icons/light/objc.svg"
+      "iconPath": "../icon-theme/icons/light/objc.svg"
     },
     "_objcpp_light": {
-      "iconPath": "../icons/light/objcpp.svg"
+      "iconPath": "../icon-theme/icons/light/objcpp.svg"
     },
     "_ocaml_light": {
-      "iconPath": "../icons/light/ocaml.svg"
+      "iconPath": "../icon-theme/icons/light/ocaml.svg"
     },
     "_package_light": {
-      "iconPath": "../icons/light/package.svg"
+      "iconPath": "../icon-theme/icons/light/package.svg"
     },
     "_palette_light": {
-      "iconPath": "../icons/light/palette.svg"
+      "iconPath": "../icon-theme/icons/light/palette.svg"
     },
     "_pascal_light": {
-      "iconPath": "../icons/light/pascal.svg"
+      "iconPath": "../icon-theme/icons/light/pascal.svg"
     },
     "_pdf_light": {
-      "iconPath": "../icons/light/pdf.svg"
+      "iconPath": "../icon-theme/icons/light/pdf.svg"
     },
     "_perl_light": {
-      "iconPath": "../icons/light/perl.svg"
+      "iconPath": "../icon-theme/icons/light/perl.svg"
     },
     "_php_light": {
-      "iconPath": "../icons/light/php.svg"
+      "iconPath": "../icon-theme/icons/light/php.svg"
     },
     "_php-misc_light": {
-      "iconPath": "../icons/light/php-misc.svg"
+      "iconPath": "../icon-theme/icons/light/php-misc.svg"
     },
     "_plist_light": {
-      "iconPath": "../icons/light/plist.svg"
+      "iconPath": "../icon-theme/icons/light/plist.svg"
     },
     "_powershell_light": {
-      "iconPath": "../icons/light/powershell.svg"
+      "iconPath": "../icon-theme/icons/light/powershell.svg"
     },
     "_proto_light": {
-      "iconPath": "../icons/light/proto.svg"
+      "iconPath": "../icon-theme/icons/light/proto.svg"
     },
     "_python_light": {
-      "iconPath": "../icons/light/python.svg"
+      "iconPath": "../icon-theme/icons/light/python.svg"
     },
     "_python-misc_light": {
-      "iconPath": "../icons/light/python-misc.svg"
+      "iconPath": "../icon-theme/icons/light/python-misc.svg"
     },
     "_qsharp_light": {
-      "iconPath": "../icons/light/qsharp.svg"
+      "iconPath": "../icon-theme/icons/light/qsharp.svg"
     },
     "_r_light": {
-      "iconPath": "../icons/light/r.svg"
+      "iconPath": "../icon-theme/icons/light/r.svg"
     },
     "_razor_light": {
-      "iconPath": "../icons/light/razor.svg"
+      "iconPath": "../icon-theme/icons/light/razor.svg"
     },
     "_react_light": {
-      "iconPath": "../icons/light/react.svg"
+      "iconPath": "../icon-theme/icons/light/react.svg"
     },
     "_react-ts_light": {
-      "iconPath": "../icons/light/react-ts.svg"
+      "iconPath": "../icon-theme/icons/light/react-ts.svg"
     },
     "_readme_light": {
-      "iconPath": "../icons/light/readme.svg"
+      "iconPath": "../icon-theme/icons/light/readme.svg"
     },
     "_release_light": {
-      "iconPath": "../icons/light/release.svg"
+      "iconPath": "../icon-theme/icons/light/release.svg"
     },
     "_roadmap_light": {
-      "iconPath": "../icons/light/roadmap.svg"
+      "iconPath": "../icon-theme/icons/light/roadmap.svg"
     },
     "_robots_light": {
-      "iconPath": "../icons/light/robots.svg"
+      "iconPath": "../icon-theme/icons/light/robots.svg"
     },
     "_ruby_light": {
-      "iconPath": "../icons/light/ruby.svg"
+      "iconPath": "../icon-theme/icons/light/ruby.svg"
     },
     "_rust_light": {
-      "iconPath": "../icons/light/rust.svg"
+      "iconPath": "../icon-theme/icons/light/rust.svg"
     },
     "_rust-misc_light": {
-      "iconPath": "../icons/light/rust-misc.svg"
+      "iconPath": "../icon-theme/icons/light/rust-misc.svg"
     },
     "_sass_light": {
-      "iconPath": "../icons/light/sass.svg"
+      "iconPath": "../icon-theme/icons/light/sass.svg"
     },
     "_scala_light": {
-      "iconPath": "../icons/light/scala.svg"
+      "iconPath": "../icon-theme/icons/light/scala.svg"
     },
     "_security_light": {
-      "iconPath": "../icons/light/security.svg"
+      "iconPath": "../icon-theme/icons/light/security.svg"
     },
     "_settings_light": {
-      "iconPath": "../icons/light/settings.svg"
+      "iconPath": "../icon-theme/icons/light/settings.svg"
     },
     "_shader_light": {
-      "iconPath": "../icons/light/shader.svg"
+      "iconPath": "../icon-theme/icons/light/shader.svg"
     },
     "_shell_light": {
-      "iconPath": "../icons/light/shell.svg"
+      "iconPath": "../icon-theme/icons/light/shell.svg"
     },
     "_shield_light": {
-      "iconPath": "../icons/light/shield.svg"
+      "iconPath": "../icon-theme/icons/light/shield.svg"
     },
     "_signature_light": {
-      "iconPath": "../icons/light/signature.svg"
+      "iconPath": "../icon-theme/icons/light/signature.svg"
     },
     "_sitemap_light": {
-      "iconPath": "../icons/light/sitemap.svg"
+      "iconPath": "../icon-theme/icons/light/sitemap.svg"
     },
     "_skill_light": {
-      "iconPath": "../icons/light/skill.svg"
+      "iconPath": "../icon-theme/icons/light/skill.svg"
     },
     "_slides_light": {
-      "iconPath": "../icons/light/slides.svg"
+      "iconPath": "../icon-theme/icons/light/slides.svg"
     },
     "_solidity_light": {
-      "iconPath": "../icons/light/solidity.svg"
+      "iconPath": "../icon-theme/icons/light/solidity.svg"
     },
     "_spec_light": {
-      "iconPath": "../icons/light/spec.svg"
+      "iconPath": "../icon-theme/icons/light/spec.svg"
     },
     "_sql_light": {
-      "iconPath": "../icons/light/sql.svg"
+      "iconPath": "../icon-theme/icons/light/sql.svg"
     },
     "_stylus_light": {
-      "iconPath": "../icons/light/stylus.svg"
+      "iconPath": "../icon-theme/icons/light/stylus.svg"
     },
     "_subtitles_light": {
-      "iconPath": "../icons/light/subtitles.svg"
+      "iconPath": "../icon-theme/icons/light/subtitles.svg"
     },
     "_svelte_light": {
-      "iconPath": "../icons/light/svelte.svg"
+      "iconPath": "../icon-theme/icons/light/svelte.svg"
     },
     "_svg_light": {
-      "iconPath": "../icons/light/svg.svg"
+      "iconPath": "../icon-theme/icons/light/svg.svg"
     },
     "_swift_light": {
-      "iconPath": "../icons/light/swift.svg"
+      "iconPath": "../icon-theme/icons/light/swift.svg"
     },
     "_swift-package_light": {
-      "iconPath": "../icons/light/swift-package.svg"
+      "iconPath": "../icon-theme/icons/light/swift-package.svg"
     },
     "_system_light": {
-      "iconPath": "../icons/light/system.svg"
+      "iconPath": "../icon-theme/icons/light/system.svg"
     },
     "_table_light": {
-      "iconPath": "../icons/light/table.svg"
+      "iconPath": "../icon-theme/icons/light/table.svg"
     },
     "_temp_light": {
-      "iconPath": "../icons/light/temp.svg"
+      "iconPath": "../icon-theme/icons/light/temp.svg"
     },
     "_template_light": {
-      "iconPath": "../icons/light/template.svg"
+      "iconPath": "../icon-theme/icons/light/template.svg"
     },
     "_terraform_light": {
-      "iconPath": "../icons/light/terraform.svg"
+      "iconPath": "../icon-theme/icons/light/terraform.svg"
     },
     "_test_light": {
-      "iconPath": "../icons/light/test.svg"
+      "iconPath": "../icon-theme/icons/light/test.svg"
     },
     "_tex_light": {
-      "iconPath": "../icons/light/tex.svg"
+      "iconPath": "../icon-theme/icons/light/tex.svg"
     },
     "_text_light": {
-      "iconPath": "../icons/light/text.svg"
+      "iconPath": "../icon-theme/icons/light/text.svg"
     },
     "_todo_light": {
-      "iconPath": "../icons/light/todo.svg"
+      "iconPath": "../icon-theme/icons/light/todo.svg"
     },
     "_toml_light": {
-      "iconPath": "../icons/light/toml.svg"
+      "iconPath": "../icon-theme/icons/light/toml.svg"
     },
     "_torrent_light": {
-      "iconPath": "../icons/light/torrent.svg"
+      "iconPath": "../icon-theme/icons/light/torrent.svg"
     },
     "_tsconfig_light": {
-      "iconPath": "../icons/light/tsconfig.svg"
+      "iconPath": "../icon-theme/icons/light/tsconfig.svg"
     },
     "_typescript_light": {
-      "iconPath": "../icons/light/typescript.svg"
+      "iconPath": "../icon-theme/icons/light/typescript.svg"
     },
     "_typescript-def_light": {
-      "iconPath": "../icons/light/typescript-def.svg"
+      "iconPath": "../icon-theme/icons/light/typescript-def.svg"
     },
     "_typst_light": {
-      "iconPath": "../icons/light/typst.svg"
+      "iconPath": "../icon-theme/icons/light/typst.svg"
     },
     "_ui_light": {
-      "iconPath": "../icons/light/ui.svg"
+      "iconPath": "../icon-theme/icons/light/ui.svg"
     },
     "_vb_light": {
-      "iconPath": "../icons/light/vb.svg"
+      "iconPath": "../icon-theme/icons/light/vb.svg"
     },
     "_version_light": {
-      "iconPath": "../icons/light/version.svg"
+      "iconPath": "../icon-theme/icons/light/version.svg"
     },
     "_video_light": {
-      "iconPath": "../icons/light/video.svg"
+      "iconPath": "../icon-theme/icons/light/video.svg"
     },
     "_visualstudio_light": {
-      "iconPath": "../icons/light/visualstudio.svg"
+      "iconPath": "../icon-theme/icons/light/visualstudio.svg"
     },
     "_vscode_light": {
-      "iconPath": "../icons/light/vscode.svg"
+      "iconPath": "../icon-theme/icons/light/vscode.svg"
     },
     "_vue_light": {
-      "iconPath": "../icons/light/vue.svg"
+      "iconPath": "../icon-theme/icons/light/vue.svg"
     },
     "_wasm_light": {
-      "iconPath": "../icons/light/wasm.svg"
+      "iconPath": "../icon-theme/icons/light/wasm.svg"
     },
     "_word_light": {
-      "iconPath": "../icons/light/word.svg"
+      "iconPath": "../icon-theme/icons/light/word.svg"
     },
     "_xaml_light": {
-      "iconPath": "../icons/light/xaml.svg"
+      "iconPath": "../icon-theme/icons/light/xaml.svg"
     },
     "_xcode_light": {
-      "iconPath": "../icons/light/xcode.svg"
+      "iconPath": "../icon-theme/icons/light/xcode.svg"
     },
     "_xml_light": {
-      "iconPath": "../icons/light/xml.svg"
+      "iconPath": "../icon-theme/icons/light/xml.svg"
     },
     "_yaml_light": {
-      "iconPath": "../icons/light/yaml.svg"
+      "iconPath": "../icon-theme/icons/light/yaml.svg"
     },
     "_zig_light": {
-      "iconPath": "../icons/light/zig.svg"
+      "iconPath": "../icon-theme/icons/light/zig.svg"
     }
   },
   "file": "_file",

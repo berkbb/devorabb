@@ -1,0 +1,11 @@
+DevoraBB Theme
+Copyright (c) Berk Babadoğan. Licensed under the MIT License (see LICENSE.txt).
+
+This product includes icon artwork derived from Material Symbols
+(https://github.com/google/material-design-icons), Copyright Google LLC,
+licensed under the Apache License, Version 2.0
+(https://www.apache.org/licenses/LICENSE-2.0).
+
+The symbols were taken from the "@material-symbols/svg-400" package (rounded style),
+rescaled to a 16x16 grid, recoloured, and combined into the file icons under icons/
+and the product icon font vscode-themes/DevoraBB-product-icons.woff.

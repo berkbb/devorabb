@@ -1,0 +1,7 @@
+id = "devorabb-icons"
+name = "DevoraBB Icons"
+version = "0.0.9"
+schema_version = 1
+authors = ["Berk Babadoğan <https://github.com/berkbb>"]
+description = "File and folder icons for the DevoraBB theme: Material Symbols and language monograms in dark and light sets."
+repository = "https://github.com/berkbb/devorabb"
