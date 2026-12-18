@@ -20,6 +20,9 @@ from typing import Any, Iterable
 FILE_STROKE = 1.15
 PRODUCT_STROKE = 1.0
 MATERIAL_DATA_PATH = pathlib.Path(__file__).with_name("material_symbols.json")
+DEVICON_DATA_PATH = pathlib.Path(__file__).with_name("devicon.json")
+DEVELOPER_ICONS_DATA_PATH = pathlib.Path(__file__).with_name("developer_icons.json")
+MATERIAL_ICON_THEME_DATA_PATH = pathlib.Path(__file__).with_name("material_icon_theme.json")
 FONT_UPM = 1000
 FONT_FIRST_CODEPOINT = 0xE000
 ZED_ICON_SCHEMA = "https://zed.dev/schema/icon_themes/v0.3.0.json"
@@ -854,8 +857,8 @@ FILE_ICONS: dict[str, tuple[str, str]] = {
     "kotlin": ("=KT", "magenta"), "python": ("=PY", "blue"), "python-misc": ("=PY", "yellow"),
     "javascript": ("=JS", "yellow"), "typescript": ("=TS", "blue"), "typescript-def": ("=TS", "cyan"),
     "react": ("=JSX", "cyan"), "react-ts": ("=TSX", "blue"), "c": ("=C", "blue"), "cpp": ("=C++", "blue"),
-    "header": ("=H", "magenta"), "hpp": ("=H+", "magenta"), "csharp": ("=C#", "green"), "objc": ("=OC", "blue"),
-    "objcpp": ("=MM", "blue"), "java": ("coffee", "red"), "java-class": ("coffee", "neutral"), "jar": ("coffee", "orange"),
+    "header": ("=H", "magenta"), "hpp": ("=H+", "magenta"), "csharp": ("=C#", "green"), "objc": ("=OC", "orange"),
+    "objcpp": ("=MM", "orange"), "java": ("coffee", "red"), "java-class": ("coffee", "neutral"), "jar": ("coffee", "orange"),
     "go": ("=GO", "cyan"), "go-misc": ("=GO", "pink"), "rust": ("=RS", "orange"), "rust-misc": ("package", "red"),
     "ruby": ("ruby", "red"), "php": ("=PHP", "magenta"), "php-misc": ("package", "magenta"), "lua": ("=LUA", "blue"),
     "r": ("=R", "blue"), "perl": ("=PL", "cyan"), "scala": ("=SC", "red"), "haskell": ("=HS", "magenta"),
@@ -1214,14 +1217,65 @@ def _parse_material(d: str) -> list[list[tuple]]:
     return out
 
 
-def _load_material() -> dict[str, Any]:
-    if not MATERIAL_DATA_PATH.exists():
+def _load_vendored(path: pathlib.Path) -> dict[str, Any]:
+    if not path.exists():
         return {}
-    data = json.loads(MATERIAL_DATA_PATH.read_text(encoding="utf-8"))["glyphs"]
+    data = json.loads(path.read_text(encoding="utf-8"))["glyphs"]
     return {name: ("path", _parse_material(d)) for name, d in data.items()}
 
 
-MATERIAL = _load_material()
+MATERIAL = _load_vendored(MATERIAL_DATA_PATH)
+
+# ---------------------------------------------------------------------------
+# Devicon, Developer Icons and Material Icon Theme (all MIT): file icon -> language logo, vendored
+# by vendor_logos.py.
+# The Q# mark is redrawn from the MIT-licensed artwork of microsoft/qdk. These replace the
+# monogram of the same file icon; the logos remain trademarks of their respective owners. A logo
+# that is unreadable at 16 px in one source is taken from another or keeps its monogram.
+# ---------------------------------------------------------------------------
+
+DEVICONS: dict[str, str] = {
+    "swift": "swift-plain", "dart": "dart-plain", "dart-misc": "dart-plain", "kotlin": "kotlin-plain",
+    "python": "python-plain", "python-misc": "python-plain", "javascript": "javascript-plain",
+    "typescript": "typescript-plain", "typescript-def": "typescript-plain", "react": "react-original",
+    "react-ts": "react-original", "c": "c-original", "cpp": "cplusplus-plain", "csharp": "csharp-plain",
+    "go": "go-plain", "go-misc": "go-plain", "rust": "rust-original", "php": "php-plain", "lua": "lua-plain",
+    "r": "r-plain", "perl": "perl-plain", "scala": "scala-plain", "haskell": "haskell-plain",
+    "erlang": "erlang-plain", "fsharp": "fsharp-plain", "vb": "visualbasic-plain", "julia": "julia-plain",
+    "zig": "zig-original", "nim": "nim-plain", "ocaml": "ocaml-plain", "fortran": "fortran-original",
+    "matlab": "matlab-plain", "vue": "vuejs-plain", "svelte": "svelte-plain", "astro": "astro-plain",
+    "solidity": "solidity-plain", "wasm": "wasm-original", "elm": "elm-plain", "crystal": "crystal-original",
+    "gdscript": "godot-plain", "terraform": "terraform-plain", "nix": "nixos-plain",
+    "kubernetes": "kubernetes-plain", "xcode": "xcode-plain", "visualstudio": "visualstudio-plain",
+    "idea": "intellij-plain", "java": "java-plain", "ruby": "ruby-plain",
+}
+
+DEVELOPER_ICONS: dict[str, str] = {"clojure": "clojure", "dlang": "dlang", "elixir": "elixir"}
+
+MATERIAL_ICON_THEME: dict[str, str] = {
+    "objc": "objective-c", "objcpp": "objective-cpp", "cobol": "cobol", "groovy": "groovy", "tex": "tex",
+    "proto": "proto",
+}
+
+# prefix -> (mapping, vendored data file); vendor_logos.py fills the files, validate() checks them.
+LOGO_SOURCES: dict[str, tuple[dict[str, str], pathlib.Path]] = {
+    "devicon": (DEVICONS, DEVICON_DATA_PATH),
+    "developer-icons": (DEVELOPER_ICONS, DEVELOPER_ICONS_DATA_PATH),
+    "material-icon-theme": (MATERIAL_ICON_THEME, MATERIAL_ICON_THEME_DATA_PATH),
+}
+LOGOS = {prefix: _load_vendored(path) for prefix, (_m, path) in LOGO_SOURCES.items()}
+for _prefix, (_mapping, _path) in LOGO_SOURCES.items():
+    _data = LOGOS[_prefix]
+    for _name, _logo in _mapping.items():
+        if _logo in _data:
+            G[f"{_prefix}-{_logo}"] = _data[_logo]
+            FILE_ICONS[_name] = (f"{_prefix}-{_logo}", FILE_ICONS[_name][1])
+
+G["qsharp"] = [
+    LC(8, 1.25, 13.5, 4.44, 13.5, 10.77, 8, 13.96, 2.5, 10.77, 2.5, 4.44, w=1.3),
+    P(7.96, 12.35, 12.12, 14.77, 13.48, 13.96, 13.48, 12.37, 9.31, 9.93, 7.96, 10.92),
+]
+FILE_ICONS["qsharp"] = ("qsharp", FILE_ICONS["qsharp"][1])
 
 
 def _filled(key: str) -> str:
@@ -1824,6 +1878,14 @@ def validate(spec: dict[str, Any], root: pathlib.Path) -> list[str]:
     for key in MATERIAL_SYMBOLS:
         if key not in G and not key.endswith("-soft"):
             errors.append(f"[icons] Material mapping targets unknown glyph '{key}'")
+    for prefix, (mapping, path) in LOGO_SOURCES.items():
+        data = LOGOS[prefix]
+        for name in mapping:
+            if name not in FILE_ICONS:
+                errors.append(f"[icons] Logo mapping targets unknown file icon '{name}'")
+        lacking = sorted(set(mapping.values()) - set(data))
+        if lacking:
+            errors.append(f"[icons] {path.name} lacks {len(lacking)} logo(s) ({', '.join(lacking[:8])}); run scripts/vendor_logos.py")
     absent = sorted(material_symbol_names() - set(MATERIAL))
     if absent:
         errors.append(f"[icons] material_symbols.json lacks {len(absent)} symbol(s) ({', '.join(absent[:8])}); run scripts/vendor_material_symbols.py")
