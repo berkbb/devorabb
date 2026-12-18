@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Single-source-of-truth theme generator and WCAG validator for VS Code & Zed."""
+"""Single-source-of-truth theme and icon generator and WCAG validator for VS Code & Zed."""
 
 from __future__ import annotations
 
@@ -8,6 +8,8 @@ import json
 import pathlib
 import sys
 from typing import Any
+
+import icons
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PALETTES_PATH = ROOT / "palettes.json"
@@ -970,6 +972,7 @@ def main() -> int:
     }
 
     errors = validate_all(spec, vscode_themes, zed_doc)
+    errors += icons.validate(spec, ROOT)
     if errors:
         print(f"Validation FAILED ({len(errors)} issue(s)):", file=sys.stderr)
         for err in errors:
@@ -980,24 +983,47 @@ def main() -> int:
     for v, vs in vscode_themes:
         outputs.append((ROOT / v["vscode_file"], json.dumps(vs, indent=2, ensure_ascii=False) + "\n"))
     outputs.append((ROOT / spec["zed_file"], json.dumps(zed_doc, indent=2, ensure_ascii=False) + "\n"))
+    outputs += icons.text_outputs(spec, ROOT)
+    font_path = icons.paths(spec, ROOT)["font"]
+    orphans = icons.stale_svgs(spec, ROOT, [path for path, _ in outputs])
+    try:
+        font = icons.build_font(spec)
+        font_stale = not font_path.exists() or icons.font_signature(font_path.read_bytes()) != icons.font_signature(font)
+    except ImportError:
+        font, font_stale = None, False
 
     if args.check:
         stale = []
         for path, expected in outputs:
             if not path.exists() or path.read_text(encoding="utf-8") != expected:
                 stale.append(str(path.relative_to(ROOT)))
+        stale += [f"{path.relative_to(ROOT)} (orphan)" for path in orphans]
+        if font is None:
+            print("WARNING: fontTools is not installed; the product icon font was not checked.", file=sys.stderr)
+        elif font_stale:
+            stale.append(str(font_path.relative_to(ROOT)))
         if stale:
             print("Generated theme files are out of date:", file=sys.stderr)
             for s in stale:
                 print(f"  - {s}", file=sys.stderr)
             return 1
-        print(f"OK: {spec['family']} ({len(spec['variants'])} variants) passed all WCAG contrast, schema, and sync checks.")
+        print(f"OK: {spec['family']} ({len(spec['variants'])} variants + icon themes) passed all WCAG contrast, schema, and sync checks.")
         return 0
 
+    if font is None:
+        print("fontTools is required to build the product icon font: pip install fonttools", file=sys.stderr)
+        return 1
     for path, content in outputs:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
-    print(f"Built & validated {spec['family']} ({len(spec['variants'])} VS Code themes + 1 Zed family).")
+    for path in orphans:
+        path.unlink()
+    if font_stale:
+        font_path.write_bytes(font)
+    print(
+        f"Built & validated {spec['family']} ({len(spec['variants'])} VS Code themes + 1 Zed family, "
+        f"{len(icons.file_icon_layers())} file icons, {len(icons.product_icon_theme(spec)['iconDefinitions'])} product icons)."
+    )
     return 0
 
 
