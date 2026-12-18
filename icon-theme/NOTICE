@@ -9,3 +9,14 @@ licensed under the Apache License, Version 2.0
 The symbols were taken from the "@material-symbols/svg-400" package (rounded style),
 rescaled to a 16x16 grid, recoloured, and combined into the file icons under icons/
 and the product icon font vscode-themes/DevoraBB-product-icons.woff.
+
+This product also includes language logos derived from Devicon
+(https://github.com/devicons/devicon), Copyright (c) 2015 konpa, from Developer Icons
+(https://github.com/xandemon/developer-icons), Copyright (c) 2024 Sandesh Katwal aka
+xandemon, from Material Icon Theme
+(https://github.com/material-extensions/vscode-material-icon-theme), Copyright (c)
+Material Extensions, and a Q# mark redrawn from the Azure Quantum Development Kit
+(https://github.com/microsoft/qdk), Copyright (c) Microsoft Corporation, all licensed
+under the MIT License. The logos were fitted to the same 16x16 grid and recoloured for the file
+icons. The logos themselves are trademarks of their respective owners and are used
+only to identify the corresponding languages and tools.
