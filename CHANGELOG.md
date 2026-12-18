@@ -1,5 +1,12 @@
 # Change Log
 
+## [Version 0.0.8 - 18.12.2026]
+
+- **File Icon Theme (`DevoraBB Icons`):** 325 file and folder icons for VS Code and Zed, built from Material Symbols (Apache-2.0, see `NOTICE`) plus language monograms and mapped to 1,000+ file extensions, file names, and folder names (including `.agents`, Spec Kit, Graphify, Xcode, Gradle, and localization folders). Dark and light sets are coloured from `palettes.json` and switch with the editor appearance.
+- **Product Icon Theme (`DevoraBB Product Icons`):** Material Symbols based outline icon font for VS Code covering 843 workbench icon ids with 360 glyphs.
+- **Shared Icon Generator:** `scripts/icons.py` assembles every icon once from the vendored Material Symbols and its own primitives, and emits the SVG files, the Zed `v0.3.0` icon theme, the VS Code icon themes, and the WOFF font; `npm test` now also checks icon contrast, duplicate associations, and that generated icons are in sync.
+- **Selection-Safe Icons:** Each file icon has a thin outline in the side bar colour so it remains visible on accent-coloured selected rows and tabs.
+
 ## [Version 0.0.7 - 17.12.2026]
 
 - **New Preview Screenshots:** README now shows up-to-date previews of the dark (`main.png`) and light (`main-light.png`) variants.
