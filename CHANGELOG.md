@@ -1,5 +1,9 @@
 # Change Log
 
+## [Version 0.0.9 - 18.12.2026]
+
+- **Separate Zed Icon Extension:** The Zed icon theme moved to `icon-theme/` and is published as its own extension (`devorabb-icons`), because Zed does not accept themes and icon themes in one extension. The SVG files moved with it to `icon-theme/icons/`; the VS Code icon themes are unchanged for users.
+
 ## [Version 0.0.8 - 18.12.2026]
 
 - **File Icon Theme (`DevoraBB Icons`):** 325 file and folder icons for VS Code and Zed, built from Material Symbols (Apache-2.0, see `NOTICE`) plus language monograms and mapped to 1,000+ file extensions, file names, and folder names (including `.agents`, Spec Kit, Graphify, Xcode, Gradle, and localization folders). Dark and light sets are coloured from `palettes.json` and switch with the editor appearance.

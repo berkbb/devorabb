@@ -44,7 +44,7 @@ A custom vivid dark & light theme for **Visual Studio Code** and **Zed** by BB.
 2. Open the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`) and run `zed: install dev extension`.
 3. Select this repository folder (`devorabb`).
 4. Open the Theme Selector (`Cmd+K Cmd+T` / `Ctrl+K Ctrl+T`) and select `DevoraBB`, `DevoraBB Vibrant`, `DevoraBB Soft`, or `DevoraBB Light`.
-5. Optionally run `icon theme selector: toggle` and select `DevoraBB Icons` or `DevoraBB Icons Light`.
+5. For the file icons, run `zed: install dev extension` again and select the `icon-theme` folder of this repository, then run `icon theme selector: toggle` and select `DevoraBB Icons` or `DevoraBB Icons Light`.
 
 #### Option 2: Manual Theme File Copy
 Copy `themes/devorabb.json` directly into your local Zed themes directory:
@@ -73,10 +73,10 @@ File icons and the product icon font are assembled in `scripts/icons.py` from th
 - `package.json` & `vscode-themes/*.json`: Visual Studio Code extension manifest and generated theme definitions.
 - `scripts/icons.py`: Shared icon generator (glyph library, file/folder associations, product icon mapping), identical in the DevmateBB and DevoraBB repositories.
 - `scripts/material_symbols.json`, `scripts/vendor_material_symbols.py` & `NOTICE`: Vendored Material Symbols outlines (Apache-2.0), the script that refreshes them, and their attribution.
-- `icons/dark/*.svg` & `icons/light/*.svg`: Generated file and folder icons, used by both editors.
+- `icon-theme/icons/dark/*.svg` & `icon-theme/icons/light/*.svg`: Generated file and folder icons, used by both editors.
 - `vscode-themes/DevoraBB-icon-theme.json`, `vscode-themes/DevoraBB-product-icon-theme.json` & `vscode-themes/DevoraBB-product-icons.woff`: Generated VS Code file icon theme, product icon theme, and icon font.
-- `icon_themes/devorabb-icons.json`: Generated Zed icon theme family (`v0.3.0` schema).
-- `.vscodeignore`: Excludes Zed-specific files (`extension.toml`, `themes/**`, `icon_themes/**`), build scripts, preview images, and `.vsix` bundles when packaging via `vsce`.
+- `icon-theme/extension.toml` & `icon-theme/icon_themes/devorabb-icons.json`: Generated manifest and icon theme family (`v0.3.0` schema) of the separate Zed icon extension `devorabb-icons`; Zed does not allow themes and icon themes in one extension.
+- `.vscodeignore`: Excludes Zed-specific files (`extension.toml`, `themes/**`, `icon-theme/extension.toml`, `icon-theme/icon_themes/**`), build scripts, preview images, and `.vsix` bundles when packaging via `vsce`.
 - `extension.toml` & `themes/devorabb.json`: Zed extension manifest and official Zed `v0.2.0` theme family definition.
 
 ## License
