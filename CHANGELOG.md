@@ -1,5 +1,9 @@
 # Change Log
 
+## [Version 0.0.10 - 18.12.2026]
+
+- **Language Logos:** 58 file icons (Swift, C#, Objective-C, C, C++, Python, Kotlin, Dart, TypeScript, JavaScript, Go, Rust, Java, Ruby, PHP, Clojure, D, Elixir, Q#, COBOL, Groovy, LaTeX, Protobuf, and more) now use logos from Devicon, Developer Icons, Material Icon Theme, and the Microsoft QDK (all MIT, see `NOTICE`) recoloured from the palette instead of letter monograms.
+
 ## [Version 0.0.9 - 18.12.2026]
 
 - **Separate Zed Icon Extension:** The Zed icon theme moved to `icon-theme/` and is published as its own extension (`devorabb-icons`), because Zed does not accept themes and icon themes in one extension. The SVG files moved with it to `icon-theme/icons/`; the VS Code icon themes are unchanged for users.
