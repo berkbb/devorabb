@@ -2,7 +2,7 @@
     "name": "devorabb-vscode-theme",
     "displayName": "DevoraBB",
     "description": "Custom VS Code & Zed theme by BB.",
-    "version": "0.0.8",
+    "version": "0.0.9",
     "publisher": "berkbb",
     "engines": {
         "vscode": "^1.54.0"
