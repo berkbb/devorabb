@@ -2,7 +2,7 @@
 
 ## [Version 0.0.10 - 18.12.2026]
 
-- **Language Logos:** 58 file icons (Swift, C#, Objective-C, C, C++, Python, Kotlin, Dart, TypeScript, JavaScript, Go, Rust, Java, Ruby, PHP, Clojure, D, Elixir, Q#, COBOL, Groovy, LaTeX, Protobuf, and more) now use logos from Devicon, Developer Icons, Material Icon Theme, and the Microsoft QDK (all MIT, see `NOTICE`) recoloured from the palette instead of letter monograms.
+- **Language Logos:** 63 file icons (Swift, C#, Objective-C, C, C++, Python, Kotlin, Dart, TypeScript, JavaScript, Go, Rust, Java, Ruby, PHP, Clojure, D, Elixir, Q#, COBOL, Groovy, LaTeX, Protobuf, Pascal, Typst, and more) now use logos from Devicon, Developer Icons, Material Icon Theme, and the Microsoft QDK (all MIT, see `NOTICE`) recoloured from the palette instead of letter monograms.
 
 ## [Version 0.0.9 - 18.12.2026]
 
